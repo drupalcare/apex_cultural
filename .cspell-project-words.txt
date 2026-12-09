@@ -1,0 +1,15 @@
+# cspell dictionary for this theme.
+#
+# The drupal.org cspell job reads this file from the project root.
+# Add real product words and APEX machine names only. A misspelling is fixed
+# in the source, not added here. American English is the house style.
+analyse
+autorun
+loginoverlay
+mainnavigation
+mglaman
+offcanvas
+searchoverlay
+socialicons
+srgb
+useraccountmenu

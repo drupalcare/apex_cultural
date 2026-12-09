@@ -1,0 +1,16 @@
+# Config schema for the APEX Cultural theme.
+#
+# A theme's `<theme>.settings` object gets no schema unless the theme declares
+# one: core has no `*.settings` wildcard. Core's own themes (olivero, claro,
+# stark) declare theirs the same way.
+#
+# `type: apex_theme.settings`, not `theme_settings`: once the settings form is
+# saved under this sub-theme the object holds the same key set as apex_theme's,
+# so inheriting the assembled mapping declares the APEX keys in one place.
+# `theme_settings` alone would leave every APEX key without a schema.
+#
+# Add keys below only if they belong to this vertical alone; shared keys
+# belong in their owning module's fragment.
+apex_cultural.settings:
+  type: apex_theme.settings
+  label: 'APEX Cultural theme settings'

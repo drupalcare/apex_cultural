@@ -1,0 +1,7 @@
+# Keep development files out of the packaged release tarball.
+#
+# `export-ignore` affects only the tarball drupal.org builds from a tag.
+# `tests/`, phpcs.xml, phpstan.neon and .gitlab-ci.yml stay in the package
+# because the drupal.org jobs read them from the project root.
+/.gitattributes    export-ignore
+/.DS_Store         export-ignore

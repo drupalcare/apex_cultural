@@ -1,0 +1,23 @@
+# APEX Cultural theme settings.
+#
+# Must live in config/install/, not config/optional/: core installs only config
+# entities from optional, so simple config there is silently skipped. The
+# block.block.*.yml entities stay in config/optional, as in core's Olivero.
+#
+# Every key this theme needs must be declared here: there is no base-theme
+# fallback; only system.theme.global and <theme>.settings are read.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true

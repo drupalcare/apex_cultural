@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  APEX Cultural coding standards (Drupal and DrupalPractice). Self-contained:
+  every path resolves from inside this directory, so the ruleset works in a
+  drupal.org release tarball.
+
+    - `extensions` is limited to PHP files, so PHPCS does not read css/ or js/.
+    - LineLength is excluded for tests/ and *.md, as in Drupal core.
+    - @author tags are allowed.
+    - `ValidFunctionName` strict is off: strict mode rejects two adjacent
+      capitals, so a test named testRendersACard would fail. snake_case method
+      names are still flagged.
+-->
+<ruleset name="APEX Cultural">
+  <description>APEX Cultural sub-theme coding standards - Drupal + DrupalPractice.</description>
+
+  <file>.</file>
+
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme"/>
+
+  <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+
+  <rule ref="Drupal.Commenting.DocComment.AuthorTag">
+    <severity>0</severity>
+  </rule>
+  <rule ref="DrupalPractice.Commenting.AuthorTag">
+    <severity>0</severity>
+  </rule>
+
+  <rule ref="Drupal.Files.LineLength.TooLong">
+    <exclude-pattern>*.md</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+  </rule>
+
+  <rule ref="Drupal.NamingConventions.ValidFunctionName">
+    <properties>
+      <property name="strict" value="false"/>
+    </properties>
+  </rule>
+</ruleset>

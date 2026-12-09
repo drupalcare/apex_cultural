@@ -1,0 +1,21 @@
+# PHPStan for the APEX Cultural sub-theme.
+#
+# No baseline: a baseline shipped with a release is a list of problems a
+# contributor is told to ignore. Suppressions, if ever needed, go in
+# `ignoreErrors` with a reason.
+#
+# tests/ is excluded because the test class extends a class from the
+# apex_theme project, which PHPStan cannot resolve when it analyzes this
+# package alone. Needs checking: on drupal.org the base theme is installed as
+# a dependency, so this exclusion may be unnecessary there.
+parameters:
+  level: 6
+  paths:
+    - .
+  excludePaths:
+    - '*/node_modules/*'
+    - 'tests/*'
+  # .theme is not a PHP extension PHPStan knows about by default.
+  fileExtensions:
+    - php
+    - theme
