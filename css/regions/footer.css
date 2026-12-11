@@ -13,7 +13,7 @@
 
 @layer apex.subtheme {
   /* Column headings: the heading font at the APEX lg text size (20px at desktop), 8px above the lines, as in the mockup. */
-  :where(nav-visit, nav-programs, nav-support, .hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) h2 {
+  :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) h2 {
     margin: 0 0 var(--apex-px8);
     font-family: var(--apex-font-heading, inherit);
     font-size: var(--apex-text-lg);
@@ -39,5 +39,13 @@
   .hx-sc-social-links .apex-social__icon {
     inline-size: var(--apex-px16);
     block-size: var(--apex-px16);
+  }
+
+  /* Collection and programs beside Support and about in the wide third column, so the footer reads as four columns, one under another on narrow screens, as in the mockup. */
+  .apex-region:has(> .hx-sc-menu-block-nav-programs) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: var(--apex-container-gap);
+    align-items: start;
   }
 }
