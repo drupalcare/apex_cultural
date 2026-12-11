@@ -1,0 +1,29 @@
+/**
+ * @file
+ * APEX Cultural: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/cultural/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Cultural's own look; APEX has no setting for the logo
+ * size or the branding gap. The fonts and the site name size are APEX settings,
+ * written by mockup-to-spec.py.
+ * The mockup draws the header as a left column (logo, hours, menu); APEX has
+ * no side header, so it stays a top bar (BLOCKERS.md).
+ */
+
+@layer apex.subtheme {
+  /* Logo 50px high, 10px before the name, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px2));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px10);
+  }
+
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+  }
+}
