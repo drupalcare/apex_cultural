@@ -1,0 +1,41 @@
+/**
+ * @file
+ * APEX Cultural: the left rail and the two-column shell, layout only.
+ *
+ * Source: the approved mockup, mockups/view/cultural/v001/home.html (.shell,
+ * .rail). Markup: templates/layout/page.html.twig and partials/_rail.html.twig.
+ * Colors are in css/scheme/apex_cultural-scheme.css (CSS-87).
+ * The rail sits beside the page from 62rem (992px), the main menu's own
+ * breakpoint setting, so the menu stops folding at the same width the rail
+ * opens (CSS-61). Below it the rail stacks above the page.
+ */
+
+@layer apex.subtheme {
+  .apex-cultural-rail__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--apex-px16);
+    padding-block: var(--apex-px16);
+  }
+
+  @media (min-width: 62rem) {
+    /* 288px rail, the page beside it. */
+    .apex-cultural-shell {
+      display: grid;
+      grid-template-columns: 18rem minmax(0, 1fr);
+      align-items: start;
+    }
+
+    /* The rail stays in view while the page scrolls, and scrolls itself when taller than the screen. */
+    .apex-cultural-rail {
+      position: sticky;
+      inset-block-start: 0;
+      max-block-size: 100vh;
+      overflow-y: auto;
+    }
+
+    .apex-cultural-rail__inner {
+      padding: var(--apex-px24) var(--apex-px20);
+    }
+  }
+}

@@ -7,8 +7,7 @@
  * Verdicts (CSS-10): SUB, Cultural's own look; APEX has no setting for the logo
  * size or the branding gap. The fonts and the site name size are APEX settings,
  * written by mockup-to-spec.py.
- * The mockup draws the header as a left column (logo, hours, menu); APEX has
- * no side header, so it stays a top bar (BLOCKERS.md).
+ * The logo sits in the left rail (css/regions/rail.css).
  */
 
 @layer apex.subtheme {

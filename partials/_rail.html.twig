@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * APEX Cultural: the nav_offcanvas region as an always-open left rail.
+ *
+ * Holds the logo, the opening hours with "Plan your visit", and the main menu
+ * (a sidebar menu that folds behind its own "Menu" button on small screens,
+ * an APEX menu setting). Not the APEX off-canvas panel: no off-canvas script,
+ * nothing hidden, so every link is reachable at every width.
+ *
+ * Variables:
+ * - page.nav_offcanvas: The region's blocks.
+ */
+#}
+<div class="apex-container apex-region--single apex-cultural-rail">
+  <div class="apex-container__inner apex-cultural-rail__inner">
+    {{ page.nav_offcanvas }}
+  </div>
+</div>

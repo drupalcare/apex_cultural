@@ -2,8 +2,18 @@ global:
   css:
     theme:
       css/regions/header.css: {}
+      css/regions/rail.css: {}
       css/regions/footer.css: {}
       css/regions/footer-menu.css: {}
       css/pb/highlight-alert.css: {}
   dependencies:
     - apex_theme/global
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_cultural.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_cultural-scheme.css: {}
+  dependencies:
+    - apex_cultural/global

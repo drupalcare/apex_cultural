@@ -1,0 +1,24 @@
+/**
+ * @file
+ * APEX Cultural: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_cultural/scheme library.
+ */
+
+/* The rail: the off-canvas region's colors, a rule on its page side. */
+.apex-cultural-rail {
+  color: var(--r-text);
+  border-inline-end: var(--apex-border-thin) solid var(--r-border);
+  background-color: var(--r-background);
+}
+
+/* The footer logo chip: the scheme's light ink, as in the mockup. */
+.hx-sc-footer-logo .apex-branding__logo-svg {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+.hx-sc-footer-logo .site-name-link {
+  color: var(--r-heading);
+}
