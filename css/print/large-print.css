@@ -1,0 +1,96 @@
+/**
+ * @file
+ * APEX Cultural: "Large-print guide", a printed story page as a large-print handout (print only).
+ *
+ * Applies only on a full story page (body.apex-article-page) and only in print:
+ * the site chrome is hidden, the story is set in 16pt type on lines of at most
+ * 65 characters, black on white.
+ *
+ * Source of the figures: UK government, "Accessible communication formats",
+ * https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats
+ * (read 2026-12-12): large print is "a point size of 16 and above"; "Allow 50 to
+ * 65 characters, including spaces, per line." That page gives no line-spacing
+ * figure, so the 1.5 line height below is a design choice, not a cited number.
+ *
+ * Already in apex_theme print rules (not repeated here): colors reset to
+ * --apex-print-text on a transparent ground, headings kept with their text,
+ * images and blockquotes kept whole, the main menu and overlays hidden
+ * (css/base/apex-base.css, css/layout/apex-layout.css).
+ *
+ * The audio guide is built by js/audio-guide.js; its class is hidden here.
+ * Colors: none beyond the theme's print text color.
+ */
+
+@layer apex.subtheme {
+  @media print {
+    /* Site chrome off: the rail (logo, menu), alert bar, breadcrumb, footer menus, copyright, messages, login overlay. */
+    body.apex-article-page .apex-cultural-rail,
+    body.apex-article-page .apex-highlight,
+    body.apex-article-page .apex-breadcrumb,
+    body.apex-article-page .apex-messages,
+    body.apex-article-page .apex-overlay,
+    body.apex-article-page .apex-footer,
+    body.apex-article-page .apex-nav-footer,
+    body.apex-article-page .apex-copyright,
+    body.apex-article-page .apex-skip-link,
+    body.apex-article-page .apex-cultural-audio-guide,
+    body.apex-article-page [class*="apex-share"],
+    body.apex-article-page [class*="print-button"],
+    body.apex-article-page [class*="carousel"],
+    body.apex-article-page [class*="slider"],
+    body.apex-article-page article.node--type-apex-article form,
+    body.apex-article-page article.node--type-apex-article button,
+    body.apex-article-page article.node--type-apex-article video,
+    body.apex-article-page article.node--type-apex-article audio,
+    body.apex-article-page article.node--type-apex-article iframe {
+      display: none !important;
+    }
+
+    /* The story: 16pt, 1.5 line height, lines of at most 65 characters. */
+    body.apex-article-page {
+      font-size: 16pt;
+      line-height: 1.5;
+    }
+
+    body.apex-article-page .apex-title h1,
+    body.apex-article-page article.node--type-apex-article h1 {
+      font-size: 24pt;
+      line-height: 1.25;
+    }
+
+    body.apex-article-page article.node--type-apex-article h2 {
+      font-size: 20pt;
+      line-height: 1.3;
+    }
+
+    body.apex-article-page article.node--type-apex-article h3,
+    body.apex-article-page article.node--type-apex-article h4 {
+      font-size: 18pt;
+      line-height: 1.3;
+    }
+
+    body.apex-article-page article.node--type-apex-article p,
+    body.apex-article-page article.node--type-apex-article li,
+    body.apex-article-page article.node--type-apex-article blockquote,
+    body.apex-article-page article.node--type-apex-article figcaption {
+      max-inline-size: 65ch;
+      font-size: 16pt;
+      line-height: 1.5;
+    }
+
+    /* Images stay, whole and inside the page; the caption follows its picture. */
+    body.apex-article-page article.node--type-apex-article img {
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    body.apex-article-page article.node--type-apex-article figure {
+      break-inside: avoid;
+    }
+
+    /* Links print as plain underlined words: a web address on paper cannot be followed, and CSS cannot test an address's length, so none is printed. */
+    body.apex-article-page a[href]::after {
+      content: none;
+    }
+  }
+}

@@ -17,3 +17,21 @@ scheme:
       css/scheme/apex_cultural-scheme.css: {}
   dependencies:
     - apex_cultural/global
+
+# Large-print handout when a story is printed (feature R-CU2); rules apply only on article pages.
+large_print:
+  css:
+    theme:
+      css/print/large-print.css: { media: print }
+
+# Audio guide on story pages: read-aloud with chapters from the h2 headings (feature CU-AG, the theme's main feature).
+audio_guide:
+  css:
+    component:
+      css/components/audio-guide.css: {}
+  js:
+    js/audio-guide.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_cultural/global
