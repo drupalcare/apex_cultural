@@ -1,0 +1,52 @@
+{#
+/**
+ * @file
+ * APEX Cultural page: a left rail beside the page, as in the mockup.
+ *
+ * Extends apex_theme's page.html.twig. The nav_offcanvas region (logo,
+ * opening hours, Plan your visit, main menu) is printed as an always-open
+ * rail by partials/_rail.html.twig, inside a two-column shell that holds the
+ * whole page after the highlight band:
+ * - flow: the highlight band, then the shell opens with the rail; every other
+ *   slot of the parent's flow is printed in the parent's order. The parent's
+ *   off-canvas slot is not printed: the rail replaces it.
+ * - slot_header_nav: the parent's header without its off-canvas button (the
+ *   rail is always open).
+ * - tail: the parent's tail, then the shell closes.
+ * If apex_theme adds a slot to flow, add it here too (parent: apex_git
+ * 16fd3af4).
+ */
+#}
+{% extends '@apex_theme/layout/page.html.twig' %}
+
+{% block flow %}
+  {{ block('slot_highlight') }}
+  <div class="apex-cultural-shell">
+  {% if page.nav_offcanvas %}
+    {{ include('@apex_cultural/partials/_rail.html.twig') }}
+  {% endif %}
+  <div class="apex-cultural-shell__page">
+  {{ block('slot_header_nav') }}
+  {{ block('slot_hero') }}
+  {{ block('slot_top_container') }}
+  {{ block('slot_messages') }}
+  {{ block('slot_title_breadcrumb') }}
+  {{ block('slot_content_above') }}
+{% endblock %}
+
+{% block slot_header_nav %}
+  {% set page_no_trigger = page|merge({nav_offcanvas: []}) %}
+  {% if style__flip_header_menu_on %}
+    {{ include('@apex_theme/partials/_nav-primary.html.twig', {page: page_no_trigger}) }}
+    {{ include('@apex_theme/partials/_header.html.twig', {page: page_no_trigger}) }}
+  {% else %}
+    {{ include('@apex_theme/partials/_header.html.twig', {page: page_no_trigger}) }}
+    {{ include('@apex_theme/partials/_nav-primary.html.twig', {page: page_no_trigger}) }}
+  {% endif %}
+{% endblock %}
+
+{% block tail %}
+  {{ parent() }}
+  </div>
+  </div>
+{% endblock %}
