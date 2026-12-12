@@ -25,4 +25,9 @@
   .hx-sc-site-logo .site-name {
     margin: 0;
   }
+
+  /* The name is a plain heading-colored word, not an underlined link, as in the mockup (.brand). */
+  .hx-sc-site-logo .site-name-link {
+    text-decoration: none;
+  }
 }

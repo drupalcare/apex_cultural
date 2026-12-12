@@ -37,3 +37,8 @@
   color: var(--r-link-hover);
   background-color: transparent;
 }
+
+/* The site name in the rail: the region's heading color, as in the mockup (.brand__name). */
+.hx-sc-site-logo .site-name-link {
+  color: var(--r-heading);
+}
