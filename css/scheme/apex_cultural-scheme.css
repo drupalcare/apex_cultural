@@ -22,3 +22,18 @@
 .hx-sc-footer-logo .site-name-link {
   color: var(--r-heading);
 }
+
+/* Audio guide (css/components/audio-guide.css sets its layout): framed panel, chapters as links. */
+.apex-cultural-audio-guide {
+  border-color: var(--r-border);
+}
+
+.apex-cultural-audio-guide__chapter {
+  color: var(--r-link);
+  background-color: transparent;
+}
+
+.apex-cultural-audio-guide__chapter:hover {
+  color: var(--r-link-hover);
+  background-color: transparent;
+}

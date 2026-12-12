@@ -11,13 +11,16 @@
  */
 
 @layer apex.subtheme {
-  /* The guide sits above the story, set apart by space only. */
+  /* The guide sits above the story as one framed panel (frame color in the scheme file). */
   .apex-cultural-audio-guide {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: var(--apex-space-2xs);
     margin-block-end: var(--apex-space-s);
+    padding: var(--apex-px16);
+    gap: var(--apex-space-2xs);
+    border: var(--apex-border-thin) solid;
+    max-inline-size: 42rem;
   }
 
   /* The "Audio guide" and "Chapters" labels: short, bold lines. */
@@ -34,13 +37,32 @@
     gap: var(--apex-space-2xs);
   }
 
-  /* The chapters as a numbered list, one per line. */
+  /* The chapters as one numbered row that wraps; the numbers come from a counter. */
   .apex-cultural-audio-guide__chapters {
     display: flex;
-    flex-direction: column;
-    gap: var(--apex-space-2xs);
+    flex-wrap: wrap;
     margin: 0;
-    padding-inline-start: var(--apex-px24);
+    padding: 0;
+    list-style: none;
+    counter-reset: apex-cultural-chapter;
+    gap: var(--apex-px4) var(--apex-px16);
+  }
+
+  .apex-cultural-audio-guide__chapters > li {
+    counter-increment: apex-cultural-chapter;
+  }
+
+  /* Chapter buttons read as quiet text links, not filled buttons (colors in the scheme file). */
+  .apex-cultural-audio-guide__chapter {
+    text-decoration: underline;
+    border: 0;
+    padding-inline: 0;
+    text-underline-offset: 0.2em;
+  }
+
+  .apex-cultural-audio-guide__chapter::before {
+    margin-inline-end: var(--apex-px4);
+    content: counter(apex-cultural-chapter) ".";
   }
 
   /* Each button is a 44px target. */
@@ -52,7 +74,6 @@
   /* The chapter being read carries a play glyph before its name; the glyph
      has empty alternative text, aria-current already says it. */
   .apex-cultural-audio-guide__chapter[aria-current]::before {
-    margin-inline-end: var(--apex-px8);
     content: "\25B6" / "";
   }
 
