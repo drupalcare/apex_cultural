@@ -18,6 +18,38 @@
     padding-block: var(--apex-px16);
   }
 
+  /* apex_theme gives .apex-offcanvas a drawer shadow; the rail is not a drawer. */
+  .apex-cultural-rail {
+    box-shadow: none;
+  }
+
+  /* Opening hours between two 2px rules, 12px inside them, as in the mockup (.today). */
+  .hx-sc-header-block {
+    border-block: var(--apex-border-medium) solid;
+    padding-block: var(--apex-px12);
+  }
+
+  /* Main menu: heading font at the large text step (about 21px at 1440), links
+     flush with the rail edge, a rule above each item, as in the mockup (.nav). */
+  .hx-sc-main-menu {
+    --apex-menu-padding-inline: 0;
+  }
+
+  .hx-sc-main-menu .apex-menu__link--main {
+    font-family: var(--apex-font-heading);
+    font-size: var(--apex-text-lg);
+    font-weight: 400;
+  }
+
+  /* The title span carries APEX's menu size; it takes the link's. */
+  .hx-sc-main-menu .apex-menu__link--main > :where(span) {
+    font-size: inherit;
+  }
+
+  .hx-sc-main-menu .apex-menu__item--menubar {
+    border-block-start: var(--apex-border-thin) solid;
+  }
+
   @media (min-width: 62rem) {
     /* 288px rail, the page beside it. */
     .apex-cultural-shell {

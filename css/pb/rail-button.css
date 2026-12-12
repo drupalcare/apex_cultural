@@ -1,0 +1,25 @@
+/**
+ * @file
+ * APEX Cultural: "Plan your visit" in the rail's opening hours, a bold 44px pill.
+ *
+ * Source: the approved mockup, mockups/view/cultural/v001/home.html (.today .btn).
+ * The link sits in a Paragraphs Bundles text paragraph (header block, class
+ * button from the fw_basic format). Paragraphs Bundles resets every link in its
+ * paragraphs outside any cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
+ * `all: unset`), so a layered rule cannot shape it; this file is outside a layer
+ * and names the PB class (CSS-88 exception, never above 0,2,0).
+ * The prose-link underline (.paragraphs-bundles p a[href], 0,2,2) sets only the
+ * line; the pill hides it with a transparent line color, since its shape, not
+ * an underline, marks it as a control.
+ * Colors: the region's button roles, from APEX's .button rule.
+ */
+
+.hx-sc-header-block :where(.paragraphs-bundles) .button {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: calc(var(--apex-px40) + var(--apex-px4));
+  padding: var(--apex-px4) calc(var(--apex-px20) + var(--apex-px2));
+  text-decoration-color: transparent;
+  border-radius: var(--apex-radius-full);
+  font-weight: var(--apex-font-bold);
+}

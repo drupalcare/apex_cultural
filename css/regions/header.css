@@ -17,7 +17,10 @@
     block-size: calc(var(--apex-px48) + var(--apex-px2));
   }
 
+  /* Logo and name side by side: apex_theme's header CSS, which makes the
+     wrapper a row, is not attached when the branding sits in the rail. */
   .hx-sc-site-logo .apex-branding__wrapper {
+    display: flex;
     align-items: center;
     gap: var(--apex-px10);
   }
@@ -27,7 +30,10 @@
   }
 
   /* The name is a plain heading-colored word, not an underlined link, as in the mockup (.brand). */
+  /* DM Serif Display (the heading font) is not in APEX's site-name font list,
+     so the name takes the heading font here, as in the mockup (.brand__name). */
   .hx-sc-site-logo .site-name-link {
     text-decoration: none;
+    font-family: var(--apex-font-heading);
   }
 }

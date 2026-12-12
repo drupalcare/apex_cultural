@@ -38,7 +38,26 @@
   background-color: transparent;
 }
 
-/* The site name in the rail: the region's heading color, as in the mockup (.brand__name). */
-.hx-sc-site-logo .site-name-link {
+/* The site name in the rail: the region's heading color, as in the mockup (.brand__name).
+   Set on the wrapper: apex_theme makes the link inherit at (1,1,1). */
+.hx-sc-site-logo .site-name {
+  color: var(--r-heading);
+}
+
+/* Opening hours: gold rules (the region's button color) and a heading-colored first line, as in the mockup (.today). */
+.hx-sc-header-block {
+  border-color: var(--r-button-background);
+}
+
+.hx-sc-header-block strong {
+  color: var(--r-heading);
+}
+
+/* Main menu: a border-colored rule above each item; the current page in the heading color. */
+.hx-sc-main-menu .apex-menu__item--menubar {
+  border-color: var(--r-border);
+}
+
+.hx-sc-main-menu :where(.is-active) > .apex-menu__link--main {
   color: var(--r-heading);
 }
