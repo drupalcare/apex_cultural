@@ -1,0 +1,31 @@
+/**
+ * @file
+ * APEX Cultural: the breadcrumb row on inner pages, layout and type only.
+ * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/c/cultural/_work, .cu-crumbs, every inner page).
+ */
+
+@layer apex.subtheme {
+  /* 17px text on a 1.55 line at every width, 10px between the links and the "/" between them, as in the mockup. */
+  .apex-breadcrumb .apex-breadcrumb__nav {
+    --apex-breadcrumb-font-size: 1.0625rem;
+    --apex-text-2xs: 1.0625rem;
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__menu :is(a, span) {
+    line-height: 1.55;
+  }
+
+  /* 16px above the row and none below, 20px at the sides; 20px above and 40px at the start from the rail width, as in the
+     mockup (.cu-crumbs padding). */
+  .apex-breadcrumb > .apex-container__inner {
+    padding-block: var(--apex-px16) 0;
+    padding-inline: var(--apex-px20);
+  }
+
+  @media (min-width: 62rem) {
+    .apex-breadcrumb > .apex-container__inner {
+      padding-block-start: var(--apex-px20);
+      padding-inline-start: calc(var(--apex-px32) + var(--apex-px8));
+    }
+  }
+}

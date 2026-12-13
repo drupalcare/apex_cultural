@@ -12,7 +12,10 @@
  *   off-canvas slot is not printed: the rail replaces it.
  * - slot_header_nav: the parent's header without its off-canvas button (the
  *   rail is always open).
- * - tail: the parent's tail, then the shell closes.
+ * - tail: the bottom slots, then the shell closes, then the footer, footer
+ *   menu and copyright at full width under the rail, as in the mockup (its
+ *   rail ends where the footer starts). Every slot of the parent's tail is
+ *   printed in the parent's order.
  * If apex_theme adds a slot to flow, add it here too (parent: apex_git
  * 16fd3af4).
  */
@@ -46,7 +49,10 @@
 {% endblock %}
 
 {% block tail %}
-  {{ parent() }}
+  {{ block('slot_bottom_container') }}
   </div>
   </div>
+  {{ block('slot_footer_container') }}
+  {{ block('slot_nav_footer') }}
+  {{ block('slot_copyright') }}
 {% endblock %}

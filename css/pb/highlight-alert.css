@@ -58,3 +58,33 @@
 .apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
   padding-block: 0;
 }
+
+/* The notice row: 38px high, 16px semibold on one line, no inner inset, the text at the page gutter and the arrow ending at
+ * it, as in the mockup (its summary: full width, 38px, 1rem/600; the frame clamp(1.25rem, 4vw, 4rem)). */
+.apex-highlight .apex-container__inner {
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.apex-highlight .paragraphs-bundles.pb-alert .pb-ui-inner {
+  max-inline-size: none;
+  padding-inline: 0;
+}
+
+.apex-highlight .pb-alert__content > .paragraphs-bundles {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+.apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button {
+  min-block-size: calc(var(--apex-px32) + var(--apex-px6));
+  padding-block: 0;
+  padding-inline: 0;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button > span:first-child {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

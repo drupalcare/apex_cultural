@@ -14,7 +14,7 @@
   .apex-cultural-rail__inner {
     display: flex;
     flex-direction: column;
-    gap: var(--apex-px16);
+    gap: calc(var(--apex-px12) + var(--apex-px2));
     padding-block: var(--apex-px16);
   }
 
@@ -72,6 +72,37 @@
     inline-size: auto;
     min-block-size: calc(var(--apex-px48) - var(--apex-px4));
     padding-inline: var(--apex-px16);
+  }
+
+  /* The rail's text is 17px at every width (APEX's fluid base and the off-canvas region shrink it to 14px on phones), as
+   * in the mockup (.rail). */
+  .apex-cultural-rail {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
+  /* Phone: the "Menu" button sits at the right of the logo row, 20px from the edge, as in the mockup (.rail__top);
+   * its list opens below the rail's other parts. */
+  @media (max-width: 61.99rem) {
+    .apex-cultural-rail__inner {
+      position: relative;
+    }
+
+    .hx-sc-main-menu .apex-menu__inner {
+      position: static;
+    }
+
+    /* With its button moved up and its list closed, the menu adds no row of its own (the rail's 14px gap). */
+    .apex-cultural-rail__inner > .hx-sc-main-menu {
+      margin-block-start: calc(-1 * (var(--apex-px12) + var(--apex-px2)));
+    }
+
+    .hx-sc-main-menu .apex-menu__fold-toggle {
+      position: absolute;
+      inset-block-start: calc(var(--apex-px16) + var(--apex-px2) + var(--apex-border-thin));
+      inset-inline-end: var(--apex-container-padding, var(--apex-px20));
+    }
   }
 
   @media (min-width: 62rem) {

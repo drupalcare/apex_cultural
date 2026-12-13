@@ -12,83 +12,77 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX lg text size (20px at desktop), 8px above the lines, as in the mockup. */
+  /* 17px text at every width (APEX's fluid base shrinks it on phones), as in the mockup. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
+  /* 40px above and 28px below the columns, 32px between them, none inside each column, as in the mockup (.foot). */
+  .apex-footer__inner {
+    gap: var(--apex-px32);
+    padding-block: calc(var(--apex-px32) + var(--apex-px8)) calc(var(--apex-px24) + var(--apex-px4));
+  }
+
+  .apex-footer .apex-region-slot__inner {
+    padding-block: 0;
+  }
+
+  /* Column headings: 22px heading font, line 1.1, 8px above the lines, as in the mockup (.foot h2). */
   :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) h2 {
     margin: 0 0 var(--apex-px8);
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: 1.375rem;
     font-weight: var(--apex-font-normal);
+    line-height: 1.1;
   }
-  /* The footer menus: one link per line, 36px lines, the icon right before its words, as in the mockup. */
+
+  /* The footer menus: no link padding (the APEX menu's own variables, set on the menu itself), one link per 36px line from
+     the column edge, the 21px icon 7.65px before its words, as in the mockup (.foot li a, [data-icon]::before). */
+  :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support).apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
   :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
-    gap: 0;
+    gap: var(--apex-border-thin);
   }
 
   :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
   }
 
-  /* Social links: small icons beside their names, side by side from the left, as in the mockup. The 8px gap plus APEX's own link padding draws the mockup's 24px between names, so the three fit one line. */
-  .hx-sc-social-links .apex-social__list {
-    justify-content: flex-start;
-    gap: var(--apex-px8);
-    padding-inline: 0;
+  :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) .apex-menu__link > span {
+    font-size: inherit;
   }
 
-  .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px16);
-    block-size: var(--apex-px16);
+  :where(.hx-sc-menu-block-nav-visit, .hx-sc-menu-block-nav-programs, .hx-sc-menu-block-nav-support) .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    margin-inline-end: 0.45em;
   }
 
-  /* Collection and programs beside Support and about in the wide third column, so the footer reads as four columns, one under another on narrow screens, as in the mockup. */
+  /* Collection and programs beside Support and about in the wide third column, 40px apart, so the footer reads as four
+     columns, one under another on narrow screens, as in the mockup. */
   .apex-region:has(> .hx-sc-menu-block-nav-programs) {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
-    gap: var(--apex-container-gap);
+    gap: var(--apex-px32);
     align-items: start;
   }
 
-  /* Footer logo: 40px high on a light chip, as in the mockup (chip color: css/scheme/apex_cultural-scheme.css). */
-  .hx-sc-footer-logo .apex-branding__logo-svg {
-    display: inline-flex;
-    padding: var(--apex-px6) var(--apex-px10);
-  }
-
-  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
-    inline-size: auto;
-    block-size: calc(var(--apex-px32) + var(--apex-px8));
-  }
-
-  /* Footer brand: the logo and the site name in one row, the name 26px heading font on one line, 10px after the chip, 12px above the text below, as in the mockup (name color: the scheme file). */
-  .hx-sc-footer-logo {
-    margin-block-end: var(--apex-px12);
-  }
-
-  .hx-sc-footer-logo .apex-branding__wrapper {
-    display: flex;
-    align-items: center;
-    gap: var(--apex-px10);
-  }
-
-  .hx-sc-footer-logo .site-name {
-    margin: 0;
-    white-space: nowrap;
-    font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-xl);
-    font-weight: var(--apex-font-normal);
-    line-height: var(--apex-leading-display);
-  }
-
-  .hx-sc-footer-logo .site-name-link {
-    text-decoration: none;
-  }
-
-  /* Footer columns 1.3fr, 1fr and 2fr from APEX's 992px footer breakpoint, as in the mockup; APEX's presets are whole numbers. */
+  /* Footer columns 1.3fr, 1fr and 2fr, 40px apart, from APEX's 992px footer breakpoint, as in the mockup. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 2fr);
+      gap: calc(var(--apex-px32) + var(--apex-px8));
+    }
+
+    .apex-region:has(> .hx-sc-menu-block-nav-programs) {
+      gap: calc(var(--apex-px32) + var(--apex-px8));
     }
   }
 }

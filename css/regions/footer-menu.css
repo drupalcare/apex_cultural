@@ -7,9 +7,68 @@
  */
 
 @layer apex.subtheme {
-  /* One row from the left, 24px between links, as in the mockup. */
+  /* The footer menu band: a line above, 10px above and below the row, no inner padding of its own (mockup .base). */
+  .apex-nav-footer .apex-container__inner {
+    padding-block: var(--apex-px10);
+    border-block-start: var(--apex-border-thin) solid var(--r-border);
+  }
+
+  /* One row from the left, 24px between links, no link padding (the APEX menu's own variables, set on the menu itself),
+     36px rows, the 21px icon 7.65px before its words, as in the mockup (.base ul, .base a, [data-icon]::before). */
+  .hx-sc-menu-block-footer-menu.apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
     gap: 0 var(--apex-px24);
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link > span {
+    font-size: inherit;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    margin-inline-end: 0.45em;
+  }
+
+  /* The copyright line: 16px, 14px above and below, the credit pushed to the right, 6px by 32px between parts (mockup .copy). */
+  .apex-copyright__inner {
+    padding-block: calc(var(--apex-px12) + var(--apex-px2));
+  }
+
+  .hx-sc-copyright .apex-copyright-block {
+    font-size: 1rem;
+  }
+
+  .hx-sc-copyright :where(a, span) {
+    font-size: inherit;
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
+    }
   }
 }

@@ -3,23 +3,48 @@
  * APEX Cultural: "Plan your visit" in the rail's opening hours, a bold 44px pill.
  *
  * Source: the approved mockup, mockups/view/cultural/v001/home.html (.today .btn).
- * The link sits in a Paragraphs Bundles text paragraph (header block, class
- * button from the fw_basic format). Paragraphs Bundles resets every link in its
+ * The link is the last paragraph of a Paragraphs Bundles text paragraph in the
+ * opening-hours block (fw_basic strips link classes, so it is named by place).
+ * Paragraphs Bundles resets every link in its
  * paragraphs outside any cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
  * `all: unset`), so a layered rule cannot shape it; this file is outside a layer
  * and names the PB class (CSS-88 exception, never above 0,2,0).
  * The prose-link underline (.paragraphs-bundles p a[href], 0,2,2) sets only the
  * line; the pill hides it with a transparent line color, since its shape, not
  * an underline, marks it as a control.
- * Colors: the region's button roles, from APEX's .button rule.
+ * Colors: the region's button roles (--r-button-*), as the mockup's .btn.
  */
 
-.hx-sc-header-block :where(.paragraphs-bundles) .button {
+.hx-sc-header-block .paragraphs-bundles p:last-child > a[href] {
   display: inline-flex;
   align-items: center;
   min-block-size: calc(var(--apex-px48) - var(--apex-px4));
   padding: var(--apex-px4) calc(var(--apex-px20) + var(--apex-px2));
   text-decoration-color: transparent;
+  color: var(--r-button-text);
   border-radius: var(--apex-radius-full);
+  background-color: var(--r-button-background);
   font-weight: var(--apex-font-bold);
+}
+
+.hx-sc-header-block .paragraphs-bundles p:last-child > a[href]:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+/* The opening hours: no paragraph spacing of Paragraphs Bundles' own; the line and the button 10px apart between the
+ * block's rules, as in the mockup (.today: gap 10px; .today p: margin 0). */
+.hx-sc-header-block .paragraphs-bundles,
+.hx-sc-header-block .paragraphs-bundles .pb-ui-inner,
+.hx-sc-header-block .paragraphs-bundles .pb-content__full {
+  margin: 0;
+  padding: 0;
+}
+
+.hx-sc-header-block .paragraphs-bundles p {
+  margin: 0;
+}
+
+.hx-sc-header-block .paragraphs-bundles p + p {
+  margin-block-start: 10px;
 }

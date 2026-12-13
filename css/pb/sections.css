@@ -17,14 +17,14 @@
  * The left rail (css/regions/rail.css) is not touched here.
  */
 
-/* Section heads: the room head of the mockup (.room, .room__head): a rule above, the heading and its "more" link on one line, a gold rule below. */
-.hx-pg-home .hx-sc-prose-simple {
+/* Section heads (page body only; the rail and the footer use the same text section): the room head of the mockup (.room, .room__head): a rule above, the heading and its "more" link on one line, a gold rule below. */
+.hx-pg-home .apex-main .hx-sc-prose-simple {
   margin-block: var(--apex-px48) var(--apex-px20);
   padding-block-start: var(--apex-px32);
   border-block-start: var(--apex-border-thin) solid;
 }
 
-.hx-pg-home .hx-sc-prose-simple :where(.pb-content__full) {
+.hx-pg-home .apex-main .hx-sc-prose-simple :where(.pb-content__full) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -34,7 +34,7 @@
   border-block-end: var(--apex-border-medium) solid;
 }
 
-.hx-pg-home .hx-sc-prose-simple :where(h2) {
+.hx-pg-home .apex-main .hx-sc-prose-simple :where(h2) {
   margin: 0;
   font-family: var(--apex-font-heading, inherit);
   font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
@@ -42,13 +42,13 @@
   line-height: 1.1;
 }
 
-.hx-pg-home .hx-sc-prose-simple :where(a) {
+.hx-pg-home .apex-main .hx-sc-prose-simple :where(a) {
   text-decoration: underline;
   font-weight: var(--apex-font-bold);
   text-underline-offset: 0.2em;
 }
 
-.hx-pg-home .hx-sc-prose-simple :where(a)::after {
+.hx-pg-home .apex-main .hx-sc-prose-simple :where(a)::after {
   content: " \2192" / "";
 }
 
@@ -458,7 +458,7 @@
  * heads use the heading role. Dark bands set --r-heading in the scheme file,
  * and their own title rules there use the same variable.
  */
-.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+.hx-pg-home .apex-main .paragraphs-bundles .pb-ui-inner h2 {
   color: var(--r-heading);
 }
 
@@ -470,20 +470,20 @@
  */
 /* min-block-size 0 and overflow hidden let the ratio set the height: without them the 900x900 art kept the
    box square (1093px at 1440, measured by the lead 2026-12-12). */
-.hx-pg-home .hx-sc-band-image .pb-image__wrapper {
+.hx-pg-home .apex-main .hx-sc-band-image .pb-image__wrapper {
   overflow: hidden;
   aspect-ratio: 1;
   min-block-size: 0;
 }
 
-.hx-pg-home .hx-sc-band-image .pb-image__wrapper :is(.pb-svg--art, svg) {
+.hx-pg-home .apex-main .hx-sc-band-image .pb-image__wrapper :is(.pb-svg--art, svg) {
   display: block;
   inline-size: 100%;
   block-size: 100%;
 }
 
 @media (min-width: 40rem) {
-  .hx-pg-home .hx-sc-band-image .pb-image__wrapper {
+  .hx-pg-home .apex-main .hx-sc-band-image .pb-image__wrapper {
     aspect-ratio: 3 / 2;
   }
 }
@@ -521,19 +521,19 @@
  * section property), so each gets the ground; the band's side padding is 40px as in the mockup.
  * The heading section is found by what follows it.
  */
-.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube),
+.hx-pg-home .apex-main .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube),
 .hx-pg-home .hx-sc-band-three-d-flip-box-cube {
   padding-inline: var(--apex-px20);
   background-color: var(--apex-scheme-secondary);
 }
 
-.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) {
+.hx-pg-home .apex-main .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) {
   margin-block-end: 0;
   padding-block: var(--apex-px32) var(--apex-px20);
   border-block-start: 0;
 }
 
-.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) .pb-ui-inner h2 {
+.hx-pg-home .apex-main .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) .pb-ui-inner h2 {
   color: var(--apex-scheme-ink-light);
 }
 
