@@ -42,9 +42,10 @@
     --apex-menu-toggler-size: calc(var(--apex-px48) - var(--apex-px4));
   }
 
+  /* Section links: 21px at every width, as in the mockup (.nav__link); APEX's fluid large size drops to 16px on phones. */
   .hx-sc-main-menu .apex-menu__link--main {
     font-family: var(--apex-font-heading);
-    font-size: var(--apex-text-lg);
+    font-size: 1.3125rem;
     font-weight: 400;
     line-height: var(--apex-leading-display);
     min-block-size: calc(var(--apex-px48) - var(--apex-px2));
@@ -96,6 +97,11 @@
     /* With its button moved up and its list closed, the menu adds no row of its own (the rail's 14px gap). */
     .apex-cultural-rail__inner > .hx-sc-main-menu {
       margin-block-start: calc(-1 * (var(--apex-px12) + var(--apex-px2)));
+    }
+
+    /* Open, the list starts 13px under the rail's other parts, as in the mockup (.nav margin-top). */
+    .hx-sc-main-menu:has(.apex-menu__fold-toggle[aria-expanded="true"]) .apex-menu__fold {
+      margin-block-start: calc(var(--apex-px12) + var(--apex-border-thin));
     }
 
     .hx-sc-main-menu .apex-menu__fold-toggle {
