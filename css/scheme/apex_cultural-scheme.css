@@ -61,3 +61,85 @@
 .hx-sc-main-menu :where(.is-active) > .apex-menu__link--main {
   color: var(--r-heading);
 }
+
+/* Home page content sections (css/pb/sections.css sets their layout). Rules are the border color; gold rules the button color, as in the mockup. */
+.hx-pg-home .hx-sc-prose-simple,
+.hx-sc-links-link-quick-links,
+.hx-sc-band-one-column,
+.hx-sc-features-two-columns-signup,
+.hx-sc-features-three-columns-layout :where(dt, dd),
+.hx-sc-features-three-columns-layout :where(.pb-col-middle, .pb-col-right) {
+  border-color: var(--r-border);
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(.pb-content__full),
+.hx-sc-features-two-columns-picture-text .pb-col-left,
+.hx-sc-features-two-columns-layout .pb-layout-col__content {
+  border-color: var(--r-button-background);
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(a),
+.hx-sc-features-two-columns-layout a,
+.hx-sc-band-alert-docket a {
+  color: var(--r-link);
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(a):hover,
+.hx-sc-features-two-columns-layout a:hover,
+.hx-sc-band-alert-docket a:hover {
+  color: var(--r-link-hover);
+}
+
+/* Quick links: pills in the heading color with a border-colored frame. */
+.hx-sc-links-link-quick-links a {
+  color: var(--r-heading);
+  border-color: var(--r-border);
+}
+
+.hx-sc-links-link-quick-links a:hover {
+  border-color: currentColor;
+}
+
+/* Lead exhibition: kicker and figures in the heading color, a pill button, a plate framed in the text color. */
+.hx-it-content-home-hero-weather-i1 :where(p):first-child,
+.hx-it-content-home-hero-weather-i1 b {
+  color: var(--r-heading);
+}
+
+.hx-it-content-home-hero-weather-i1 a {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.hx-it-content-home-hero-weather-i1 a:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.hx-sc-features-two-columns-picture-text .pb-col-right {
+  border-color: var(--r-text);
+  background-color: var(--r-form-background);
+}
+
+/* Stage grounds and the notice's state mark: the heading color (the palette oxblood), as in the mockup. */
+.hx-sc-band-alert-docket {
+  --pb-alert-state-color: var(--r-heading);
+}
+
+.hx-sc-band-slideshow-tide {
+  --pb-pattern-stage-bg: var(--r-heading);
+}
+
+.hx-sc-band-alert-docket .pb-content__title,
+.hx-sc-band-slideshow-tide .pb-content__title,
+.hx-sc-band-one-column .pb-content__title,
+.hx-sc-band-one-column h3 {
+  color: var(--r-heading);
+}
+
+.hx-sc-features-two-columns-signup input:where([type="email"], [type="text"]) {
+  color: var(--r-text);
+  border-color: var(--r-text);
+  background-color: var(--r-form-background);
+}

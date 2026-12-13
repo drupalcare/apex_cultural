@@ -1,0 +1,489 @@
+/**
+ * @file
+ * APEX Cultural: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/cultural/v001/home.html, section 3 and 4 of its inline
+ * style (.dates, .lead, .plate, .room, .placard, .reads, .signup, the Tide
+ * slideshow and the 3D carousel) and their @media blocks (40rem and 60rem).
+ * Colors are in css/scheme/apex_cultural-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles CSS sits outside any
+ * layer and resets links and buttons inside `.paragraphs-bundles` with
+ * `all: unset` (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99).
+ * Selectors name the hx-sc section class and stay at 0,2,0 (CSS-88): a
+ * descendant goes in :where(), which adds no weight. Page rhythm is scoped to
+ * the home page article (`.hx-pg-home`). The mockup's literal lengths with no
+ * token in apex_theme (apex-variables.css:102-114 has only 2 to 48px steps)
+ * are written as calc() of those tokens or kept as the mockup's own clamp().
+ * The left rail (css/regions/rail.css) is not touched here.
+ */
+
+/* Section heads: the room head of the mockup (.room, .room__head): a rule above, the heading and its "more" link on one line, a gold rule below. */
+.hx-pg-home .hx-sc-prose-simple {
+  margin-block: var(--apex-px48) var(--apex-px20);
+  padding-block-start: var(--apex-px32);
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(.pb-content__full) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--apex-px8) var(--apex-px24);
+  padding-block-end: var(--apex-px14);
+  border-block-end: var(--apex-border-medium) solid;
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(h2) {
+  margin: 0;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.1;
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(a) {
+  text-decoration: underline;
+  font-weight: var(--apex-font-bold);
+  text-underline-offset: 0.2em;
+}
+
+.hx-pg-home .hx-sc-prose-simple :where(a)::after {
+  content: " \2192" / "";
+}
+
+/* Quick links: the title and five pill links on one line; stacked on a phone. */
+.hx-sc-links-link-quick-links {
+  padding-block: var(--apex-px14);
+  border-block-end: var(--apex-border-thin) solid;
+}
+
+.hx-sc-links-link-quick-links :where(.pb-content__full) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--apex-px8);
+}
+
+.hx-sc-links-link-quick-links .pb-content__title {
+  margin: 0 var(--apex-px16) 0 0;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: var(--apex-text-xl);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.1;
+}
+
+.hx-sc-links-link-quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: var(--apex-border-thin) solid;
+  border-radius: var(--apex-radius-full);
+  font-weight: var(--apex-font-bold);
+  min-block-size: var(--apex-interactive-min-size);
+  padding-inline: calc(var(--apex-px16) + var(--apex-px2));
+}
+
+@media (max-width: 39.99rem) {
+  .hx-sc-links-link-quick-links :where(.pb-content__full) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--apex-px10);
+  }
+
+  .hx-sc-links-link-quick-links .pb-content__title {
+    margin: 0;
+  }
+}
+
+/* Closure notice (Docket pattern): the heading at 22px, links underlined. */
+.hx-sc-band-alert-docket {
+  margin-block-start: var(--apex-px16);
+}
+
+.hx-sc-band-alert-docket .pb-content__title {
+  font-size: calc(var(--apex-px16) + var(--apex-px6));
+}
+
+.hx-sc-band-alert-docket a {
+  text-decoration: underline;
+}
+
+/* Lead exhibition: a gold rule over the text, the picture in a framed plate. */
+.hx-sc-features-two-columns-picture-text {
+  margin-block-start: var(--apex-px32);
+}
+
+.hx-sc-features-two-columns-picture-text .pb-two-columns {
+  gap: calc(var(--apex-px24) + var(--apex-px4));
+}
+
+.hx-sc-features-two-columns-picture-text .pb-col-left {
+  display: grid;
+  align-content: space-between;
+  justify-items: start;
+  gap: var(--apex-px12);
+  padding-block-start: calc(var(--apex-px24) - var(--apex-px2));
+  border-block-start: var(--apex-border-medium) solid;
+}
+
+.hx-sc-features-two-columns-picture-text .pb-col-right {
+  display: flex;
+  flex-direction: column;
+  padding: var(--apex-px14);
+  border: var(--apex-border-medium) solid;
+}
+
+.hx-it-content-home-hero-weather-i1 h1 {
+  margin: 0;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(3.25rem, 2rem + 5vw, 5.5rem);
+  font-weight: var(--apex-font-normal);
+  line-height: 0.98;
+}
+
+/* The kicker (first line), the lede (third) and the two figures (last two). */
+.hx-it-content-home-hero-weather-i1 :where(p):first-child {
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: var(--apex-px16);
+  font-weight: var(--apex-font-bold);
+}
+
+.hx-it-content-home-hero-weather-i1 :where(p):nth-child(3) {
+  font-size: var(--apex-px20);
+  line-height: 1.4;
+}
+
+.hx-it-content-home-hero-weather-i1 :where(p):nth-child(n + 6) {
+  display: inline-block;
+  margin-inline-end: calc(var(--apex-px32) + var(--apex-px8));
+}
+
+.hx-it-content-home-hero-weather-i1 b {
+  display: block;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: calc(var(--apex-px32) + var(--apex-px8));
+  font-weight: var(--apex-font-normal);
+  line-height: 1.1;
+}
+
+/* The hero button: a pill. */
+.hx-it-content-home-hero-weather-i1 a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: var(--apex-border-thin) solid;
+  border-radius: var(--apex-radius-full);
+  font-weight: var(--apex-font-bold);
+  min-block-size: var(--apex-px48);
+  padding-inline: calc(var(--apex-px20) + var(--apex-px2));
+}
+
+.hx-it-content-home-hero-weather-i3 {
+  padding-block-start: var(--apex-px10);
+  font-size: var(--apex-px16);
+  line-height: 1.3;
+}
+
+/* Now and next (Tide slideshow): the picture ratio and the slide title of the mockup. */
+.hx-sc-band-slideshow-tide {
+  --pb-pattern-tide-ratio: 3/2;
+}
+
+.hx-sc-band-slideshow-tide > .pb-ui-inner {
+  padding: 0;
+}
+
+.hx-sc-band-slideshow-tide .pb-content__title {
+  font-size: calc(var(--apex-px16) + var(--apex-px10));
+  font-weight: var(--apex-font-normal);
+  line-height: 1.2;
+}
+
+@media (min-width: 48rem) {
+  .hx-sc-band-slideshow-tide {
+    --pb-pattern-tide-ratio: 7/3;
+  }
+}
+
+/* Visit facts (placard): three columns split by thin rules from 60rem, stacked with a rule between on a phone. */
+.hx-sc-features-three-columns-layout .pb-three-columns {
+  gap: var(--apex-px24);
+}
+
+.hx-sc-features-three-columns-layout .pb-col-middle,
+.hx-sc-features-three-columns-layout .pb-col-right {
+  padding-block-start: var(--apex-px20);
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-sc-features-three-columns-layout .pb-content__title {
+  margin-block: 0 var(--apex-px8);
+  font-family: var(--apex-font-heading, inherit);
+  font-size: var(--apex-px24);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.2;
+}
+
+.hx-sc-features-three-columns-layout dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 var(--apex-px16);
+  margin: 0;
+}
+
+.hx-sc-features-three-columns-layout dt,
+.hx-sc-features-three-columns-layout dd {
+  margin: 0;
+  padding-block: var(--apex-px8);
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-sc-features-three-columns-layout dt {
+  font-weight: var(--apex-font-bold);
+}
+
+.hx-sc-features-three-columns-layout dd {
+  text-align: end;
+}
+
+@media (min-width: 60rem) {
+  .hx-sc-features-three-columns-layout .pb-three-columns {
+    gap: 0;
+  }
+
+  .hx-sc-features-three-columns-layout .pb-col-left {
+    padding-inline: 0 var(--apex-px20);
+  }
+
+  .hx-sc-features-three-columns-layout .pb-col-middle,
+  .hx-sc-features-three-columns-layout .pb-col-right {
+    padding-block-start: 0;
+    padding-inline: var(--apex-px20);
+    border-block-start: 0;
+    border-inline-start: var(--apex-border-thin) solid;
+  }
+
+  .hx-sc-features-three-columns-layout .pb-col-right {
+    padding-inline-end: 0;
+  }
+}
+
+/* Collection carousel: the ring is 500px wide at most. */
+.hx-sc-gallery-carousel-three-d-salon .pb-3d-carousel__inner {
+  max-inline-size: 31.25rem;
+}
+
+/* Stories: the room rule over the quote, a gold rule over each link. */
+.hx-sc-band-one-column {
+  margin-block-start: var(--apex-px48);
+  padding-block-start: var(--apex-px32);
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-sc-band-one-column .pb-content__title {
+  margin: 0;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.1;
+}
+
+.hx-sc-band-one-column h3 {
+  font-family: var(--apex-font-heading, inherit);
+  font-size: var(--apex-px24);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.2;
+}
+
+.hx-sc-features-two-columns-layout {
+  margin-block-start: var(--apex-px24);
+}
+
+.hx-sc-features-two-columns-layout .pb-layout-col__content {
+  padding-block-start: var(--apex-px14);
+  border-block-start: var(--apex-border-medium) solid;
+}
+
+.hx-sc-features-two-columns-layout .pb-two-columns {
+  gap: var(--apex-px24);
+}
+
+.hx-sc-features-two-columns-layout a {
+  text-decoration: underline;
+  font-weight: var(--apex-font-bold);
+  text-underline-offset: 0.2em;
+}
+
+@media (min-width: 40rem) {
+  .hx-sc-features-two-columns-layout .pb-two-columns,
+  .hx-sc-features-two-columns-signup .pb-two-columns {
+    gap: calc(var(--apex-px32) + var(--apex-px8));
+  }
+}
+
+/* Monthly sign-up: the room rule, the heading at the room size, pill fields. */
+.hx-sc-features-two-columns-signup {
+  margin-block-start: var(--apex-px48);
+  padding-block-start: var(--apex-px32);
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-sc-features-two-columns-signup h2 {
+  margin-block: 0 var(--apex-px12);
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
+  font-weight: var(--apex-font-normal);
+  line-height: 1.1;
+}
+
+.hx-sc-features-two-columns-signup label {
+  font-weight: var(--apex-font-bold);
+}
+
+.hx-sc-features-two-columns-signup input:where([type="email"], [type="text"]) {
+  min-block-size: var(--apex-interactive-min-size);
+  padding-inline: var(--apex-px14);
+  border: var(--apex-border-thin) solid;
+  border-radius: var(--apex-radius-full);
+}
+
+/*
+ * Round 2: make the round-1 rules win over Paragraphs Bundles and the APEX
+ * pattern CSS (CSS-88 exception for css/pb/).
+ *
+ * Sizes and weights: the pattern rules read variables (font-size:
+ * var(--apex-text-xl) and var(--apex-text-2xl) at apex_patterns/css/
+ * pb-sl-base.css:141 and :148, pb-sl-two-col.css:37 and :168,
+ * pb-sl-three-col.css:40, pb-sl-text.css:73, pb-sl-alert.css:26;
+ * font-weight: var(--apex-font-bold) at pb-sl-two-col.css:38 and
+ * pb-sl-three-col.css:41). A custom property set on the heading element
+ * itself wins over any selector that reads it, so the heading is re-sized
+ * without a stronger selector.
+ */
+
+/* Room size (2.375rem at most): section heads, the stories heading, the sign-up heading. */
+.hx-sc-prose-simple :is(h2, .pb-content__title),
+.hx-sc-band-one-column :is(h2, .pb-content__title),
+.hx-sc-features-two-columns-signup :is(h2, .pb-content__title) {
+  --apex-text-xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
+  --apex-text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
+  --apex-font-bold: var(--apex-font-normal);
+}
+
+/* 24px headings: the placard columns and the story link heads. */
+.hx-sc-features-three-columns-layout .pb-content__title,
+.hx-sc-band-one-column h3 {
+  --apex-text-xl: var(--apex-px24);
+  --apex-text-2xl: var(--apex-px24);
+  --apex-font-bold: var(--apex-font-normal);
+}
+
+/* Slide title of the Tide slideshow, 26px. */
+.hx-sc-band-slideshow-tide .pb-content__title {
+  --apex-text-xl: calc(var(--apex-px16) + var(--apex-px10));
+  --apex-text-2xl: calc(var(--apex-px16) + var(--apex-px10));
+  --apex-font-bold: var(--apex-font-normal);
+}
+
+/* Closure notice title, 22px (pb-sl-alert.css:26 reads --apex-text-base). */
+.hx-sc-band-alert-docket .pb-content__title {
+  --apex-text-base: calc(var(--apex-px16) + var(--apex-px6));
+}
+
+/* Hero kicker and lede: the two-column pattern sets paragraphs from --apex-text-base (pb-sl-two-col.css:44). */
+.hx-it-content-home-hero-weather-i1 :where(p):first-child {
+  --apex-text-base: var(--apex-px16);
+}
+
+.hx-it-content-home-hero-weather-i1 :where(p):nth-child(3) {
+  --apex-text-base: var(--apex-px20);
+}
+
+/*
+ * Margins and links need a stronger selector. Each one adds .hx-pg-home
+ * (one class) to the PB selector it beats, so it reaches only the home page.
+ */
+
+/* Beats .paragraphs-bundles.pb-sl :is(h2, h2.pb-content__title) margin (pb-sl-base.css:139 and :146, 0,3,1). */
+.hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-one-col--stack :is(h2, h2.pb-content__title, .pb-content__title) {
+  margin: 0;
+}
+
+/* Beats pb-sl-two-col.css:30 (margin-block: 0, 0,5,0). */
+.hx-pg-home .paragraphs-bundles.pb-sl-two-col--signup.pb-sl-two-col .pb-simple__inner :is(h2, .pb-content__title) {
+  margin-block: 0 var(--apex-px12);
+}
+
+/* Beats pb-sl-three-col.css:35 (margin-block: 0, 0,4,0). */
+.hx-pg-home .paragraphs-bundles.pb-sl-three-col.pb-sl .pb-simple__inner .pb-content__title {
+  margin-block: 0 var(--apex-px8);
+}
+
+/* Quick-link pills: beat pb-sl-links.css:26-37 (a: full width, space-between, 48px, 0,4,1) and :21-24 (rule above each link, 0,4,0). */
+.hx-pg-home .paragraphs-bundles.pb-sl-links.pb-link .pb-link-section a {
+  --apex-font-semibold: var(--apex-font-bold);
+
+  justify-content: center;
+  min-block-size: var(--apex-interactive-min-size);
+  inline-size: auto;
+}
+
+.hx-pg-home .paragraphs-bundles.pb-sl-links.pb-link .pb-link-section {
+  margin-block-start: 0;
+  border-block-start: 0;
+}
+
+/*
+ * Round 3.
+ *
+ * Quick-links title, 24px as in the mockup (.dates h2). The pattern reads
+ * --apex-text-2xl for h2 at pb-sl-base.css:148 (0,3,1), which beats the
+ * 0,2,0 size rule above; a variable set on the heading wins without a
+ * stronger selector.
+ */
+.hx-sc-links-link-quick-links .pb-content__title {
+  --apex-text-xl: var(--apex-px24);
+  --apex-text-2xl: var(--apex-px24);
+  --apex-font-bold: var(--apex-font-normal);
+}
+
+/*
+ * Heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121
+ * (.paragraphs-bundles .pb-ui-inner :where(h1..h6), 0,2,0, outside any layer) makes
+ * every heading inherit the text color; the mockup's room heads and sign-up
+ * heads use the heading role. Dark bands set --r-heading in the scheme file,
+ * and their own title rules there use the same variable.
+ */
+.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/*
+ * The two picture bands: the mockup's .cu-side__art holds the picture at 1:1
+ * on a phone and 3:2 from 40rem (home.html line 193); the site stacked a
+ * square 900x900 picture across the full column (1093px tall each). The
+ * mockup beside-the-agenda grid from 64rem needs a PB wrapper (lead item).
+ */
+/* min-block-size 0 and overflow hidden let the ratio set the height: without them the 900x900 art kept the
+   box square (1093px at 1440, measured by the lead 2026-12-12). */
+.hx-pg-home .hx-sc-band-image .pb-image__wrapper {
+  overflow: hidden;
+  aspect-ratio: 1;
+  min-block-size: 0;
+}
+
+.hx-pg-home .hx-sc-band-image .pb-image__wrapper :is(.pb-svg--art, svg) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+@media (min-width: 40rem) {
+  .hx-pg-home .hx-sc-band-image .pb-image__wrapper {
+    aspect-ratio: 3 / 2;
+  }
+}
