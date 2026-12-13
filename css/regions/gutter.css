@@ -1,0 +1,16 @@
+/**
+ * @file
+ * APEX Cultural: the side gutter of every region, as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/cultural/v001/home.html (.wrap:
+ * padding-inline 20px at every width). Verdict (CSS-10): SUB; APEX's fluid
+ * region padding is about 10px on a phone. This sets the variable APEX's
+ * regions read (--apex-region-padding-inline, apex_theme/css/base/apex-tokens.css:191),
+ * inside the page only (.apex-page), as apex_government/css/regions/gutter.css does.
+ */
+
+@layer apex.subtheme {
+  .apex-page {
+    --apex-region-padding-inline: var(--apex-px20);
+  }
+}

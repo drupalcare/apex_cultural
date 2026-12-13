@@ -27,6 +27,8 @@
 
   .hx-sc-site-logo .site-name {
     margin: 0;
+    letter-spacing: normal;
+    line-height: var(--apex-leading-display);
   }
 
   /* The name is a plain heading-colored word, not an underlined link, as in the mockup (.brand). */

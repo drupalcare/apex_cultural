@@ -17,7 +17,7 @@
 .hx-sc-header-block :where(.paragraphs-bundles) .button {
   display: inline-flex;
   align-items: center;
-  min-block-size: calc(var(--apex-px40) + var(--apex-px4));
+  min-block-size: calc(var(--apex-px48) - var(--apex-px4));
   padding: var(--apex-px4) calc(var(--apex-px20) + var(--apex-px2));
   text-decoration-color: transparent;
   border-radius: var(--apex-radius-full);

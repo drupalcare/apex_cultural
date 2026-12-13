@@ -29,16 +29,31 @@
     padding-block: var(--apex-px12);
   }
 
+  /* Opening-hours line: 1.35 leading (23px at 17px), as in the mockup (.today p). */
+  .hx-sc-header-block p {
+    line-height: var(--apex-leading-xl);
+  }
+
   /* Main menu: heading font at the large text step (about 21px at 1440), links
      flush with the rail edge, a rule above each item, as in the mockup (.nav). */
   .hx-sc-main-menu {
     --apex-menu-padding-inline: 0;
+    --apex-menu-padding-block: 0;
+    --apex-menu-toggler-size: calc(var(--apex-px48) - var(--apex-px4));
   }
 
   .hx-sc-main-menu .apex-menu__link--main {
     font-family: var(--apex-font-heading);
     font-size: var(--apex-text-lg);
     font-weight: 400;
+    line-height: var(--apex-leading-display);
+    min-block-size: calc(var(--apex-px48) - var(--apex-px2));
+  }
+
+  /* Submenu toggle 44x44, as in the mockup (.nav__tog). */
+  .hx-sc-main-menu .apex-menu__toggler {
+    block-size: calc(var(--apex-px48) - var(--apex-px4));
+    padding: 0;
   }
 
   /* The title span carries APEX's menu size; it takes the link's. */
@@ -48,6 +63,15 @@
 
   .hx-sc-main-menu .apex-menu__item--menubar {
     border-block-start: var(--apex-border-thin) solid;
+  }
+
+  /* The phone "Menu" fold button: 44px high (the rail's menu padding is 0, which left it 23px) and only as wide as its
+   * label, as in the mockup (97x44). Look: apex_menu css/theme/apex-menu-side-base.css:267. */
+  .hx-sc-main-menu .apex-menu__fold-toggle {
+    align-self: flex-start;
+    inline-size: auto;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+    padding-inline: var(--apex-px16);
   }
 
   @media (min-width: 62rem) {
