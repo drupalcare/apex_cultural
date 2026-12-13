@@ -1,6 +1,7 @@
 global:
   css:
     theme:
+      css/regions/region-padding.css: {}
       css/regions/gutter.css: {}
       css/regions/header.css: {}
       css/regions/rail.css: {}

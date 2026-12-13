@@ -1,6 +1,6 @@
 name: 'APEX Cultural'
 type: theme
-description: 'Sub-theme of APEX Theme for museums and cultural organizations.'
+description: 'Sub-theme of APEX Theme for museums and cultural organizations. <a href="https://docs.flashwebcenter.com/apex-cultural">Documentation</a>, <a href="https://cultural.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

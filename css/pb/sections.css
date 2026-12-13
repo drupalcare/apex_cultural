@@ -487,3 +487,63 @@
     aspect-ratio: 3 / 2;
   }
 }
+
+/*
+ * Round 5. The two side-by-side pairs of the mockup (.cu-side, home.html:193) are now two-column
+ * sections (home.yml: rows-week l4_l8, tabs-membership l8_l4), so their pictures are no longer
+ * hx-sc-band-image sections: the same 1:1 / 3:2 ratio is set on the two-column section's picture
+ * (the only two-column section with a picture besides the hero, which is picture-text). The
+ * mockup lets the picture fill the row height from 64rem; that needs the column height and is not
+ * written (needs checking at 1440).
+ */
+.hx-pg-home .hx-sc-features-two-columns-layout .pb-image__wrapper {
+  overflow: hidden;
+  aspect-ratio: 1;
+  min-block-size: 0;
+}
+
+.hx-pg-home .hx-sc-features-two-columns-layout .pb-image__wrapper :is(.pb-svg--art, svg) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+@media (min-width: 40rem) {
+  .hx-pg-home .hx-sc-features-two-columns-layout .pb-image__wrapper {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+/*
+ * The dark band "For families and schools" (mockup .cu-band, home.html:54, 107): the palette's
+ * secondary role as ground, light ink for the heading. The site has the heading and the two flip
+ * boxes as three sibling sections (the flip boxes cannot be nested: their cube pattern is a
+ * section property), so each gets the ground; the band's side padding is 40px as in the mockup.
+ * The heading section is found by what follows it.
+ */
+.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube),
+.hx-pg-home .hx-sc-band-three-d-flip-box-cube {
+  padding-inline: var(--apex-px20);
+  background-color: var(--apex-scheme-secondary);
+}
+
+.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) {
+  margin-block-end: 0;
+  padding-block: var(--apex-px32) var(--apex-px20);
+  border-block-start: 0;
+}
+
+.hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube) .pb-ui-inner h2 {
+  color: var(--apex-scheme-ink-light);
+}
+
+.hx-pg-home .hx-sc-band-three-d-flip-box-cube {
+  padding-block-end: calc(var(--apex-px24) + var(--apex-px4));
+}
+
+@media (min-width: 64rem) {
+  .hx-pg-home .hx-sc-prose-simple:has(+ .hx-sc-band-three-d-flip-box-cube),
+  .hx-pg-home .hx-sc-band-three-d-flip-box-cube {
+    padding-inline: calc(var(--apex-px20) * 2);
+  }
+}
