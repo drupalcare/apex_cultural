@@ -25,4 +25,26 @@
   .apex-nav-primary__inner {
     padding-block: 0;
   }
+
+  /* The main content column: none above, 20px at the sides and 48px below; from the rail width 40px at the start and
+     56px below, as in the mockup (.rooms padding, every page). APEX pads both the main container and the content slot
+     (24px and 20px each, apex.layout) on other pages, and Paragraphs Bundles empties them with !important on its own
+     (paragraph_bundle_content/css/paragraph-bundle-content-apex.css), so both are emptied here and the padding is set
+     once, on the content region. */
+  .apex-cultural-shell__page .apex-main > .apex-main__inner,
+  .apex-cultural-shell__page .apex-main .apex-main__slot-inner--content {
+    padding: 0;
+  }
+
+  .apex-cultural-shell__page .apex-main .apex-region--content {
+    padding-block: 0 var(--apex-px48);
+    padding-inline: var(--apex-px20);
+  }
+
+  @media (min-width: 62rem) {
+    .apex-cultural-shell__page .apex-main .apex-region--content {
+      padding-block-end: calc(var(--apex-px48) + var(--apex-px8));
+      padding-inline-start: calc(var(--apex-px32) + var(--apex-px8));
+    }
+  }
 }

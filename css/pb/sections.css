@@ -97,6 +97,11 @@
   }
 }
 
+/* Inner-page heroes (Aperture, Masthead, Capsule): 32px below the page title rule, as in the mockup (.cu-hero). */
+:is(.hx-sc-hero-aperture, .hx-sc-hero-masthead, .hx-sc-hero-capsule) {
+  margin-block-start: var(--apex-px32);
+}
+
 /* Closure notice (Docket pattern): the heading at 22px, links underlined. */
 .hx-sc-band-alert-docket {
   margin-block-start: var(--apex-px16);

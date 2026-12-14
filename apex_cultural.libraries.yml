@@ -7,11 +7,13 @@ global:
       css/regions/rail.css: {}
       css/regions/footer.css: {}
       css/regions/breadcrumb.css: {}
+      css/regions/page-title.css: {}
       css/regions/footer-menu.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/rail-button.css: {}
       css/pb/footer.css: {}
       css/pb/sections.css: {}
+      css/pb/page-title.css: {}
   dependencies:
     - apex_theme/global
 

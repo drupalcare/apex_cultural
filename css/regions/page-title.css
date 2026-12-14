@@ -1,0 +1,37 @@
+/**
+ * @file
+ * APEX Cultural: the page title row on inner pages, layout and type only.
+ * Values from the mockup's own title rules (hatchout_eggs/mockups/sites/c/cultural/_work, .cu-title, every inner page).
+ */
+
+@layer apex.subtheme {
+  /* 16px above the title and none below, 20px at the sides; 20px above and 40px at the start from the rail width, as
+     in the mockup (.cu-title padding). Same breakpoint as the breadcrumb row above it. */
+  .apex-title > .apex-title__inner {
+    padding-block: var(--apex-px16) 0;
+    padding-inline: var(--apex-px20);
+  }
+
+  /* 44px on a phone growing to 72px. APEX sizes the title from its theme setting with a rule outside any cascade layer
+     (h1.title-text: --apex-title-sm below 62rem, --apex-title-lg above), so the size is set through those two values. */
+  .apex-title {
+    --apex-title-sm: clamp(2.75rem, 2rem + 3.4vw, 4.5rem);
+    --apex-title-lg: clamp(2.75rem, 2rem + 3.4vw, 4.5rem);
+  }
+
+  /* Regular weight on a 1.1 line, with a 14px gap above a 2px accent rule. */
+  .apex-title .apex-region--title h1.title-text {
+    margin: 0;
+    padding-block-end: 0.875rem;
+    border-block-end: 2px solid var(--apex-scheme-accent);
+    font-weight: 400;
+    line-height: 1.1;
+  }
+
+  @media (min-width: 62rem) {
+    .apex-title > .apex-title__inner {
+      padding-block-start: var(--apex-px20);
+      padding-inline-start: calc(var(--apex-px32) + var(--apex-px8));
+    }
+  }
+}
