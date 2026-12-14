@@ -9,6 +9,7 @@ global:
       css/regions/breadcrumb.css: {}
       css/regions/page-title.css: {}
       css/regions/footer-menu.css: {}
+      css/regions/search-page.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/rail-button.css: {}
       css/pb/footer.css: {}
