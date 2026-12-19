@@ -4167,3 +4167,84 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .parag
     line-height: 1.55;
   }
 }
+
+/* Round 40, phone: the "Look closer" dots stay on one row, 32px targets. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-collection-object .paragraphs-bundles.hx-sc-band-carousel-swatch.hx-sc-band-carousel-swatch .pb-carousel__dots.pb-carousel__dots {
+    --pb-pattern-target: 32px;
+
+    flex-wrap: nowrap;
+  }
+}
+
+/* Round 41, access services: icon-card words sit right under the title, as in the mockup. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__inner .apex-field--text-formatted {
+    margin-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__inner .apex-field--text-formatted > p {
+    margin-block-start: 6px;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+/* Round 41, access services, phone: opening picture cropped to its full height, tighter words. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    position: relative;
+    overflow: hidden;
+    block-size: 340px;
+    min-block-size: 340px;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full > .pb-svg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full > .pb-svg > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .apex-field--text-formatted > p:not(.pb-hero__action) {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+    padding-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .pb-hero__action {
+    margin-block-start: 8px;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__inner .apex-field--text-formatted {
+    margin-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__inner .apex-field--text-formatted > p {
+    margin-block-start: 6px;
+  }
+}
+
+/* Round 41, access services, phone: the numbered steps sit closer together. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body > ol {
+    gap: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body > ol > li {
+    margin-block-end: 0;
+  }
+}
