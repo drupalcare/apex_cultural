@@ -4304,3 +4304,127 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .parag
     margin-block: 0;
   }
 }
+
+/* Round 44, pages by their mockups: access services, phone. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-access .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body > ol {
+    gap: 13px;
+  }
+}
+
+/* Round 44, pages by their mockups: support landing. */
+body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
+  padding-block-end: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars {
+  padding-block-end: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars .apex-wg-bars__source > p {
+  margin-block: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner .field--name-pb-content-body > p {
+  margin-block: 0;
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-hero__text-inner .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+}
+
+/* Round 45, pages by their mockups: guide. The tab picture is cropped 2:1 like the mockup. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2 / 1;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+
+  /* Go further: a plain left heading over a gold rule, the links fill row by row. */
+  body .apex-page .apex-main .hx-pg-guide .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-count: auto;
+    column-gap: 40px;
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
+    display: block;
+    margin-block-end: 20px;
+    padding-block-end: 14px;
+    letter-spacing: normal;
+    text-transform: none;
+    border-block-end: 2px solid;
+    font-variant: normal;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title::before,
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title::after {
+    display: none;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
+    display: block;
+    margin-block-end: 16px;
+    padding-block-end: 12px;
+    letter-spacing: normal;
+    text-transform: none;
+    border-block-end: 2px solid;
+    font-variant: normal;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title::before,
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title::after {
+    display: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2 / 1;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-tabs__panel .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}

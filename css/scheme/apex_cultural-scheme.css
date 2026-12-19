@@ -504,3 +504,13 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 .apex-page .apex-main .hx-sc-links-link-quick-links.hx-sc-links-link-quick-links a {
   color: var(--r-heading);
 }
+
+/* Round 44, pages by their mockups: the support bars table has no row stripe. */
+body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars tbody tr:nth-child(even) > :is(th, td) {
+  background: none;
+}
+
+/* Round 45, guide: the gold rule under the "Go further" heading. */
+.apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
+  border-block-end-color: #7d6121;
+}
