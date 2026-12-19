@@ -4136,3 +4136,34 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .parag
     line-height: 1.55;
   }
 }
+
+/* Round 39, pages by their mockups: collection object at phone width, intro text sizes and the ruled object rows. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p {
+    margin: 0 0 1rem;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p:first-child {
+    font-size: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p:nth-of-type(2) {
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body > dl > dt {
+    margin: 0;
+    padding-block: 10px;
+    border-block-start: 1px solid var(--r-border);
+    line-height: 1.55;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body > dl > dd {
+    margin: 0;
+    padding-block: 0 10px;
+    line-height: 1.55;
+  }
+}
