@@ -3849,3 +3849,290 @@ body .apex-page .apex-main .hx-pg-guide .paragraphs-bundles.paragraphs-bundles.p
   margin-inline: 0;
   padding-inline: 0;
 }
+
+/* Round 38, pages by their mockups */
+
+/* Story page: the opening has no inner padding, the quote runs the full column, the story cards crop 45:32 like the mockup. */
+.apex-page .apex-main .hx-pg-article .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+  padding: 0;
+}
+
+.apex-page .apex-main .hx-pg-article .hx-sc-intro-simple-quote.hx-sc-intro-simple-quote blockquote {
+  max-inline-size: none;
+}
+
+.apex-page .apex-main .hx-pg-article .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+  display: block;
+}
+
+.apex-page .apex-main .hx-pg-article .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-svg--art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 45 / 32;
+}
+
+.apex-page .apex-main .hx-pg-article .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-svg--art > svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+}
+
+/* Collection object: the intro text runs 19px with a 24px byline and a 35px gap; the pair of cards shows square pictures. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner .pb-content__full,
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner .field--name-pb-content-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p {
+    margin: 0;
+    max-inline-size: none;
+    font-size: 1.1875rem;
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p:first-child {
+    font-size: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-collection-object .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left .pb-simple__inner p:nth-of-type(2) {
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-card__image a .pb-svg--art {
+  aspect-ratio: 1;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-card__image a .pb-svg--art > svg {
+  inset-block-start: 50%;
+  inset-inline-start: 0;
+  translate: 0 -50%;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+/* Round 38b, pages by their mockups */
+
+/* Home opening: 32px between the text and the plate, plain words with 12px rhythm, a 20px lede, a tight caption. */
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .hx-it-content-home-hero-weather-i1 .field--name-pb-content-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .hx-it-content-home-hero-weather-i1 .field--name-pb-content-body > * {
+  flex: 0 0 100%;
+  margin: 0;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .hx-it-content-home-hero-weather-i1 .field--name-pb-content-body > p:nth-child(n + 6) {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .hx-it-content-home-hero-weather-i1 .field--name-pb-content-body > p:nth-child(3) {
+  font-size: var(--apex-px20);
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .hx-it-content-home-hero-weather-i3 p {
+  margin: 0;
+  line-height: 1.3;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-two-columns {
+    gap: 32px;
+  }
+}
+
+/* Alert docket: no trailing paragraph margin, so the band is 121px tall like the mockup. */
+.apex-page .apex-main .hx-pg-home .hx-sc-band-alert-docket.hx-sc-band-alert-docket .pb-alert__content p {
+  margin: 0;
+}
+
+/* Lead story: the panel is 360px tall (the picture ratio must not size it), padding 56px 48px, words 27rem wide, the drawing covers the panel and shows its right half. */
+@media (min-width: 62rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text:has(.hx-it-content-home-feature-stories-lead-i1) .pb-col-right .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: auto;
+    block-size: 100%;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text:has(.hx-it-content-home-feature-stories-lead-i1) .pb-col-left .pb-simple__inner.pb-simple__inner {
+    padding: 56px 48px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text:has(.hx-it-content-home-feature-stories-lead-i1) .pb-col-left .pb-content__full {
+    max-inline-size: 27rem;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text:has(.hx-it-content-home-feature-stories-lead-i1) .pb-col-right .pb-svg svg {
+    inset-block: 50% auto;
+    inset-inline: auto 0;
+    translate: 0 -50%;
+    transform: none;
+    inline-size: 200%;
+    block-size: auto;
+    aspect-ratio: 2;
+  }
+}
+
+/* Story links pair: 40px between the columns, no paragraph margins, 24px titles. */
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-links-stories-i1) .pb-two-columns {
+  column-gap: 40px;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-links-stories-i1) .field--name-pb-content-body :is(p, h3) {
+  margin-block: 0;
+}
+
+.apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-links-stories-i1) .field--name-pb-content-body h3 {
+  font-size: var(--apex-px24);
+}
+
+/* Round 38c: the left rail's ground runs the full page height (mockup .apex-page gradient column); the rail
+   cell stretches, the menu stays in view inside it. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-cultural-shell > .apex-cultural-rail {
+    position: static;
+    overflow: visible;
+    align-self: stretch;
+    max-block-size: none;
+  }
+
+  body .apex-page .apex-cultural-shell > .apex-cultural-rail > .apex-cultural-rail__inner {
+    position: sticky;
+    inset-block-start: 0;
+    max-block-size: 100vh;
+    overflow-y: auto;
+  }
+}
+
+/* Round 38c, report page: the opening essay is a title over two plain text columns (mockup .pb-sl-text--essay). */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    margin-block-start: 32px;
+    padding: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full:has(.pb-content__title) {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full:has(.pb-content__title)::before {
+    display: none;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body {
+    column-count: 2;
+    column-gap: 40px;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p {
+    margin-block: 0 20px;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p::first-letter {
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-link {
+    max-inline-size: 36rem;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full:has(.pb-content__title) > * {
+    grid-area: auto;
+    grid-column: 1;
+    margin-block-start: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body {
+    max-inline-size: none;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p::first-line {
+    letter-spacing: normal;
+    text-transform: none;
+    font-variant: normal;
+  }
+}
+
+/* Round 38d, report page at phone width: the essay has plain text (no drop cap, no small caps), 32px side padding like the mockup; stat cards and the closing table lose the extra bottom space. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-inline: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p::first-letter {
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p::first-line {
+    letter-spacing: normal;
+    text-transform: none;
+    font-variant: normal;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner .apex-field--text-formatted p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table {
+    padding-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-intro-simple-table .apex-table__wrapper {
+    margin-block-end: 0;
+  }
+}
+
+/* Round 38d, report page at 1440: the stat card text has no paragraph margin. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner .apex-field--text-formatted p {
+    margin-block: 0;
+  }
+}
+
+/* Round 38d, report page: the two bar tables sit in their columns with no band padding (mockup widgets have none), at 1440 and at phone width. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-widget.pb-sl-widget {
+    padding-block: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-widget.pb-sl-widget {
+    padding-block: 0;
+  }
+}
+
+/* Round 38d, report page at phone width: the bar tables read at the mockup's 18px. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-report .hx-sc-band-two-columns.hx-sc-band-two-columns .apex-wg-bars__table {
+    font-size: 18px;
+    line-height: 1.55;
+  }
+}

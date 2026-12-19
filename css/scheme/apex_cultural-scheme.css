@@ -492,3 +492,15 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles .vvj-pattern.v
   border-color: var(--r-heading);
   background: var(--r-heading);
 }
+
+/* Round 38b, pages by their mockups */
+
+/* The notice's state mark is the heading color (oxblood), as in the mockup; the rule above it is a stronger literal, so repeat its selector. */
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-alert-docket.hx-sc-band-alert-docket.hx-sc-band-alert-docket .pb-alert--top > .pb-alert__state-icon.pb-alert__state-icon.pb-alert__state-icon {
+  background: var(--r-heading);
+}
+
+/* Home date pills read in the heading color, as in the mockup (the link rule of the page region is stronger). */
+.apex-page .apex-main .hx-sc-links-link-quick-links.hx-sc-links-link-quick-links a {
+  color: var(--r-heading);
+}
