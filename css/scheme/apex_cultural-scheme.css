@@ -514,3 +514,8 @@ body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-fact
 .apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
   border-block-end-color: #7d6121;
 }
+
+/* Round 46, guide rule: the gold rule under the tab section heading. */
+body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-content__full > .pb-content__title {
+  border-block-end-color: #7d6121;
+}

@@ -4428,3 +4428,9 @@ body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-feat
     block-size: auto;
   }
 }
+
+/* Round 46, guide rule and flip cards. The tab section heading sits over a gold rule, like the mockup. */
+body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-content__full > .pb-content__title {
+  padding-block-end: 6px;
+  border-block-end: 2px solid transparent;
+}
