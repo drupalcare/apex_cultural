@@ -4248,3 +4248,59 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-collection-object .parag
     margin-block-end: 0;
   }
 }
+
+/* Round 42, lunchtime look: equal halves for the opening, the dates sit close to their place line. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-two-columns--l8-l4 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: 436px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-facts-widget-dates.hx-sc-facts-widget-dates {
+    padding-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-facts-widget-dates.hx-sc-facts-widget-dates + .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+}
+
+/* Round 42, lunchtime look: the question rows pack as the mockup draws them. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+/* Round 42, lunchtime look, phone: larger date numbers, the place line close under the dates. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-facts-widget-dates.hx-sc-facts-widget-dates {
+    padding-block-end: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-facts-widget-dates.hx-sc-facts-widget-dates .apex-wg-date-tiles__number {
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event-program .paragraphs-bundles.hx-sc-facts-widget-dates.hx-sc-facts-widget-dates + .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+}
