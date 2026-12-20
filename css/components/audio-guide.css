@@ -94,3 +94,40 @@
     }
   }
 }
+
+/* Round 68, pages by their mockups: the guide takes less room above the story. Wide screens set it as one row; phones scroll the chapters sideways in one line. */
+@layer apex.subtheme {
+  @media (min-width: 62rem) {
+    .apex-page .apex-main .apex-cultural-audio-guide {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      padding-block: var(--apex-space-2xs);
+      gap: var(--apex-space-xs) var(--apex-space-s);
+      max-inline-size: none;
+    }
+
+    .apex-page .apex-main .apex-cultural-audio-guide__chapters {
+      flex: 1 1 20rem;
+    }
+  }
+
+  @media (max-width: 47.9375rem) {
+    .apex-page .apex-main .apex-cultural-audio-guide {
+      box-sizing: border-box;
+      inline-size: 100%;
+    }
+
+    .apex-page .apex-main .apex-cultural-audio-guide__chapters {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      inline-size: 100%;
+      max-inline-size: 100%;
+      scroll-snap-type: x proximity;
+    }
+
+    .apex-page .apex-main .apex-cultural-audio-guide__chapters > li {
+      flex: none;
+    }
+  }
+}
