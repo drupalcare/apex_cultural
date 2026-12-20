@@ -3854,7 +3854,7 @@ body .apex-page .apex-main .hx-pg-guide .paragraphs-bundles.paragraphs-bundles.p
 
 /* Story page: the opening has no inner padding, the quote runs the full column, the story cards crop 45:32 like the mockup. */
 .apex-page .apex-main .hx-pg-article .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
-  padding: 0;
+  padding-inline: 0;
 }
 
 .apex-page .apex-main .hx-pg-article .hx-sc-intro-simple-quote.hx-sc-intro-simple-quote blockquote {
@@ -4540,5 +4540,46 @@ body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents
   /* Renewal band: the 56px gap above it, like the mockup. */
   body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta.hx-sc-band-image-background-cta {
     margin-block-start: 56px;
+  }
+}
+
+/* Round 61, pages by their mockups */
+
+/* Person page: 48px between the gallery and the quote, a box around each link. */
+.apex-page .apex-main .hx-pg-page-person .hx-sc-intro-simple-quote.hx-sc-intro-simple-quote {
+  margin-block-start: 3rem;
+}
+
+.apex-page .apex-main .hx-pg-page-person .hx-sc-links-link-more.hx-sc-links-link-more .pb-link-section {
+  padding-block: 1rem;
+}
+
+/* FAQ page: the accordion has no block padding and the question rows are 56px. */
+.apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo .pb-accordion {
+  padding-block: 0;
+}
+
+.apex-page .apex-main .hx-pg-page-faq .pb-accordion .pb-accordion__heading {
+  margin-block-end: 0;
+}
+
+.apex-page .apex-main .hx-pg-page-faq .pb-accordion .pb-accordion__heading .pb-accordion__button {
+  padding-block: 12px;
+}
+
+/* Story page: the opening band keeps its block padding and the lede runs the full width. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-article .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+    padding-block: clamp(1.25rem, 4cqi, 3rem);
+  }
+
+  .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-lead .pb-content__full > .field {
+    max-inline-size: none;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-article .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+    padding-block: 1.25rem;
   }
 }
