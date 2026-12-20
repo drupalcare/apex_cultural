@@ -4434,3 +4434,111 @@ body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents
   padding-block-end: 6px;
   border-block-end: 2px solid transparent;
 }
+
+/* Round 50, pages by their mockups. */
+@media (max-width: 47.9375rem) {
+  /* Season table: cells stay on one line and the table scrolls, like the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table table :is(th, td) {
+    white-space: nowrap;
+  }
+}
+
+/* Round 51, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Season renewal band: taller ground, centered heading, tighter panel like the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta.hx-sc-band-image-background-cta {
+    padding-block: 9rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta.hx-sc-band-image-background-cta .pb-content__title > .field--name-pb-content-title {
+    text-align: center;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta.hx-sc-band-image-background-cta .pb-simple__inner .field--name-pb-content-body p {
+    margin-block: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* Article story rows: the picture keeps its 16 by 9 shape and sets the row height, like the mockup. */
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper {
+    min-block-size: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-end: 20px;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* Article story rows: a 12px gap under each story heading, like the mockup. */
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+/* Round 52, season page */
+@media (min-width: 62rem) {
+  /* Opening words: paragraph gaps like the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .field--name-pb-content-body > p + p {
+    margin-block-start: 8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .pb-hero__action {
+    margin-block-start: 8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner.hero-bundle-inner {
+    padding-block: 43px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    min-block-size: 460px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner {
+    row-gap: 0;
+  }
+
+  /* Letter attribution: the dash sits beside the name, not above it. */
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-simple__inner .pb-content__full > .pb-content__title {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Slideshow, flip boxes, picture and agenda pair, table: no extra space under them. */
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
+    padding-block-end: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .paragraphs-bundles.hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda {
+    padding-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table .apex-table__wrapper table {
+    margin-block-end: 0;
+  }
+
+  /* Renewal band: the 56px gap above it, like the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-season .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta.hx-sc-band-image-background-cta {
+    margin-block-start: 56px;
+  }
+}
