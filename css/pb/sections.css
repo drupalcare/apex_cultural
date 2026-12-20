@@ -4583,3 +4583,28 @@ body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents
     padding-block: 1.25rem;
   }
 }
+
+/* Round 65, pages by their mockups */
+@media (min-width: 62rem) {
+  .hx-pg-listing-collection .pb-tabs__panel .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 21 / 9;
+  }
+
+  .hx-pg-listing-collection .pb-tabs__panel .pb-image__wrapper .pb-svg--art {
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+
+  .hx-pg-listing-collection .pb-tabs__panel .pb-image__wrapper .pb-svg--art > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: auto;
+    min-block-size: 100%;
+    transform: translateY(-50%);
+  }
+}
