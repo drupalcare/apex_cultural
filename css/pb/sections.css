@@ -4608,3 +4608,12 @@ body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents
     transform: translateY(-50%);
   }
 }
+
+/* Round 66, pages by their mockups */
+
+/* Person page on a phone: 12px between the link boxes, so the pitch is 92px. */
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .hx-pg-page-person .hx-sc-links-link-more.hx-sc-links-link-more .pb-content__full {
+    row-gap: 12px;
+  }
+}
