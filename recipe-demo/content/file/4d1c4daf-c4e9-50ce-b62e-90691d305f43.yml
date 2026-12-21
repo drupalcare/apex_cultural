@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4d1c4daf-c4e9-50ce-b62e-90691d305f43
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-give-partnership-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-give-partnership-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24975
+  status:
+    -
+      value: true

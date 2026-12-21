@@ -1,0 +1,836 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ac6491f8-f875-5ea0-8919-69f15db77577
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    6b30f4df-f3d9-5016-9df9-ddf029e398a8: file
+    f2813e32-0384-5768-a050-0951b1ed1045: node
+    16b5a840-0167-57c6-8e7d-416132141683: node
+    adc07c39-1245-5d34-bdfe-f9d5d0494315: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Families and young people'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-families-people
+  path:
+    -
+      alias: /families-and-young-people
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A family makes art with an artist in the Learning Studio'
+      title: ''
+      width: 1600
+      height: 1138
+      entity: 6b30f4df-f3d9-5016-9df9-ddf029e398a8
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ebee7f97-6afd-5454-bae4-a79b3e832713
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Drop in on Saturday or Sunday morning. The paint, the paper and the aprons are ready, and so is an artist.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Learning Studio, 400 Harbor Street'
+          pb_content_link:
+            -
+              title: 'See Paint the Weather'
+              options: {  }
+              target_uuid: f2813e32-0384-5768-a050-0951b1ed1045
+              uri: 'internal:/events/paint-the-weather'
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-learning-studio-7407ac'
+          pb_content_title:
+            -
+              value: 'Make something with an artist'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a93424d3-2cf1-5ddf-943a-a91460bde42d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Most of it is free, and none of it needs a booking.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What families can do here'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b95bbfe-45ee-5307-b2b9-932b665e2619
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 820cb266-f92f-5a6f-9933-bd754e691caa
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Saturday and Sunday, 10:30am to 12:30pm in the Learning Studio. Free, for ages 3 and up.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: palette
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_title:
+                    -
+                      value: 'Drop-in art'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-families-people-cards-service-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 43f3becd-dae3-59b8-a3eb-ef31f992c257
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The museum after hours on April 9, with music, talks and activities chosen by teens. Free.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: groups
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_title:
+                    -
+                      value: 'Teen Council Late'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-families-people-cards-service-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 46f8edd7-b741-59eb-9505-2855f3ed63e2
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A 45-minute tour from the Level 1 desk, on Thursday at 3pm and on Sunday at 11:30am and 3pm.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: museum
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_title:
+                    -
+                      value: 'Introductory tours'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-families-people-cards-service-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3c9faaa4-49a5-58a3-acd3-e8325ce36928
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Anyone under 18 comes into the museum free, so a visit can be as short as you like.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: child_care
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_title:
+                    -
+                      value: 'Under 18, always free'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-families-people-cards-service-2-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7025b6f2-e1cf-532f-9664-0a96e546f611
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>How a drop-in morning works</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fa963a4e-6806-5977-bb98-9ea7127d1dc2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Come to Level 1<p>The Learning Studio is at the far end of the floor, beyond the cafe and the shop.</p></li><li>Put on an apron<p>Aprons, paint and paper are on the table. Children need an adult with them.</p></li><li>Make something<p>An artist helps you start. The session runs from 10:30am to 12:30pm, and you can leave when you like.</p></li><li>Take it home or leave it on the wall<p>Take it home, or ask the artist where it can dry.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d52b747d-8aaf-54db-b31b-06fc4fa905cb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Questions from families</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Visitor questions'
+              options: {  }
+              target_uuid: 16b5a840-0167-57c6-8e7d-416132141683
+              uri: 'internal:/visitor-guidelines-and-faq'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f59cb56d-02ee-5227-9f9a-a210824cb787
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce802002-0ff7-5fee-9ecf-ffcc535288dc
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1b5a7fe3-4789-5fb2-a2af-1f8fbc1fbee0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>No. Drop in any Saturday or Sunday between 10:30am and 12:30pm.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-families-people-faq-service-2-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Do we need to book?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fe085b1b-3028-5cb8-96b6-34ec9e71879b
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 044aea02-48a2-5092-bffc-212c69d0713e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Three and up. Children need an adult with them the whole time.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-families-people-faq-service-2-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How old do children need to be?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 97e3f163-1775-5009-a383-5fb57a9d0a44
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b3878ccd-9075-5f4a-a3e7-bf628e860af5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Nothing. The session is free, and anyone under 18 comes into the museum free.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-families-people-faq-service-2-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'What does it cost?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c9c56e9a-ff97-5b68-a3d2-0e687459fe7f
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5bbdc2c7-9326-5239-b714-244ce47a14f8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: "<p>In the Learning Studio, yes. In the galleries, stay an arm's length from the work.</p>"
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-families-people-faq-service-2-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Can children touch things in the museum?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e89e285-b52b-5d82-a287-f47cfcb28b03
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7211f1a5-2c0d-5c98-ac27-15bf505ad314
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Yes, in the cafe on Level 1. Keep food and drinks out of the galleries.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-families-people-faq-service-2-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Is there somewhere to eat?'
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6cb8be91-7447-5f6b-9e16-e6a2ab41479c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us what would make a visit easier for your family, and we will talk it through with you.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: adc07c39-1245-5d34-bdfe-f9d5d0494315
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'Plan your visit'
+              options: {  }
+              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+              uri: 'internal:/visit-plan-your-visit'
+          pb_content_title:
+            -
+              value: 'Is something missing?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'Drop in on Saturday or Sunday morning. The paint, the paper and the aprons are ready, and so is an artist.'
+  field_meta_tags:
+    -
+      value: '{"description":"Free drop-in art every Saturday and Sunday morning in the Learning Studio, for ages 3 and up, with paint, paper and aprons on the table."}'

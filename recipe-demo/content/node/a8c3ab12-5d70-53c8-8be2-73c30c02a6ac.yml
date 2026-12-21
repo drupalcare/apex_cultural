@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a8c3ab12-5d70-53c8-8be2-73c30c02a6ac
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f2813e32-0384-5768-a050-0951b1ed1045: node
+    0139fbb4-2db7-5862-b2ac-20326759da5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Drop in and make a storm'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-drop-in-and-make-a-storm
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '10:30am Saturday and Sunday, Families, free'
+  fw_row_link:
+    -
+      title: 'Paint the Weather'
+      options: {  }
+      target_uuid: f2813e32-0384-5768-a050-0951b1ed1045
+      uri: 'internal:/events/paint-the-weather'
+  fw_row_list:
+    -
+      entity: 0139fbb4-2db7-5862-b2ac-20326759da5d
+  fw_row_tab:
+    -
+      value: 'Paint the Weather'
+  fw_row_text:
+    -
+      value: '<p>Two hours in the Learning Studio with an artist. Paint, paper and aprons are on the table. Ages 3 and up, with an adult.</p>'
+      format: fw_basic

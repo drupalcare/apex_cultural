@@ -1,0 +1,916 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    d3b1013f-19ed-5cc9-9b40-b5671a50e4f6: node
+    84ffdb8a-af71-5a7d-8264-de42965e5cc8: node
+    ff5696fc-68f1-5c4e-84c0-afb62b848fe6: node
+    65711e4a-f667-5bd4-bd15-09012c28c2d8: node
+    78cbed38-b24f-5361-bbc2-093720b37b55: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Stories
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-stories
+  path:
+    -
+      alias: /stories-magazine
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Stories from the APEX Cultural museum and theater: the scene shop, the conservation studio, artists at work and exhibition guides."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0bbb649d-7126-5f3d-9e2b-69d023867765
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Our writers spend time in the scene shop, the conservation studio and the foundry, and tell you what they saw.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'The museum and theater magazine'
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-stories-desk-78b4f9'
+          pb_content_title:
+            -
+              value: 'How the work gets made'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 88ff560a-04ee-53e8-bb5f-6d98b2e768f8
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 244e36ad-e708-5a44-9cab-3774f8dbf3b3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Six weeks in the theater scene shop, from bare flats to a stage full of blossom. By Esther Vane, 2 minutes.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-scene-shop-a94753'
+                  pb_content_title:
+                    -
+                      value: 'How a Cherry Orchard Gets Built'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f07cd340-6217-572d-8d86-b6835f19bd36
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What forty years of varnish hid in Squall Line over Fairport. By Halina Brodsky, 3 minutes.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 84ffdb8a-af71-5a7d-8264-de42965e5cc8
+                      uri: 'internal:/stories/the-varnish-question'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-story-conservation-aef16e'
+                  pb_content_title:
+                    -
+                      value: 'The Varnish Question'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c8047f55-a2da-58c7-bc38-3de4b333d887
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>An interview in the Kiln Lane foundry. By Rosa Delgado-Fenn, 4 minutes.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ff5696fc-68f1-5c4e-84c0-afb62b848fe6
+                      uri: 'internal:/stories/welding-at-night'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-story-welding-72a7f3'
+                  pb_content_title:
+                    -
+                      value: 'Nnenna Achebe on Welding at Night'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i3
+          pb_content_title:
+            -
+              value: 'Latest stories'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 87a4014f-1add-5410-b400-b0b9a0980765
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7360230-ce4d-5246-9a47-2a7a0c927611
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d6887120-1557-525e-9c55-067d08f929df
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Flats, paint, ropes and rehearsals. We follow a production from the first drawing to the last night, and talk to the people you never see.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'The Cherry Orchard'
+                              options: {  }
+                              target_uuid: 65711e4a-f667-5bd4-bd15-09012c28c2d8
+                              uri: 'internal:/events/the-cherry-orchard'
+                          pb_content_title:
+                            -
+                              value: 'How a play gets to the stage'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2ce0f277-5796-5e45-983b-30d4d55381ce
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-cherry-orchard-04ae29'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Theater
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 167ba7fa-c198-5986-bb34-2a315a5cb6f3
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a4fb3484-4bcf-57fc-8d34-49c1493fab9e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A painting changes as it ages. Conservators explain what they clean, what they leave alone, and how they decide.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'The Varnish Question'
+                              options: {  }
+                              target_uuid: 84ffdb8a-af71-5a7d-8264-de42965e5cc8
+                              uri: 'internal:/stories/the-varnish-question'
+                          pb_content_title:
+                            -
+                              value: 'What is under the varnish'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d32b9e1c-8e9d-568c-af50-be9e29a0cb2e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-story-conservation-aef16e'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Conservation
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ff195dc2-ac02-596f-9cf5-34b71948d987
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4cf82b95-e015-5450-8ca3-88d48c6d5a50
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Interviews where the work is made: a foundry after dark, a darkroom, a rehearsal hall with tape on the floor.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Welding at Night'
+                              options: {  }
+                              target_uuid: ff5696fc-68f1-5c4e-84c0-afb62b848fe6
+                              uri: 'internal:/stories/welding-at-night'
+                          pb_content_title:
+                            -
+                              value: 'In the room where it happens'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f601ca2f-f3aa-553f-877f-ac87bf2ce7ac
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-story-welding-72a7f3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Artists
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1545fe58-8d07-5927-9734-f77405b61676
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4fc9486f-ca58-578c-bbb6-5fedad44e03c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Two short guides help you get more from your visit: one for the paintings, and one for the play.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Weather Systems guide'
+                              options: {  }
+                              target_uuid: 78cbed38-b24f-5361-bbc2-093720b37b55
+                              uri: 'internal:/guides/weather-systems'
+                          pb_content_title:
+                            -
+                              value: 'Read before you come'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 87600b7b-c279-5b32-b56c-41be2515ac22
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-storm-gallery-90299f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-stories-tabs-topics-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Guides
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Topics we keep coming back to'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--signal hx-sc-tabs-signal'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1a8d7e13-4e49-54a2-a361-c71d87439046
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3f5f04b7-4f3f-5488-88c6-bc5603a2f970
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Exhibition openings, on-sale dates and free events, in one email on the first Tuesday of the month.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What is on, monthly'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-form-monthly-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9d433859-18ae-5128-b04a-d492e72ec7db
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_monthly
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-form-monthly-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: caa00c00-353b-5069-b67d-0198f89b37e4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>This is a demo, so the form sends nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-form-monthly-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a8049179-96f2-5751-b34e-3824d066b01b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Members and public arts grants pay for what you see here.</p><dl><dt>Exhibitions</dt><dd>Patrons and Benefactors</dd><dt>Learning and access</dt><dd>Member gifts</dd><dt>School buses</dt><dd>Public arts grants</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who makes this possible'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-form-monthly-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

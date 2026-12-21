@@ -1,0 +1,1076 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 65711e4a-f667-5bd4-bd15-09012c28c2d8
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    1bad426c-11b3-5603-82f7-302083ad2eea: file
+    e3a28e69-a1c7-5ac4-98dc-595d80a308f7: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Cherry Orchard'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-production
+  path:
+    -
+      alias: /events/the-cherry-orchard
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_start:
+    -
+      value: '2027-03-20T00:30:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: performance
+  apex_featured_image:
+    -
+      alt: 'A woman in white waves by a tall window with blossom outside'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 1bad426c-11b3-5603-82f7-302083ad2eea
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e17723d7-4818-5fcc-8f19-9a3e88f84511
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>By Anton Chekhov, in a new version by Imani Sole.</p><p>An estate goes on the market and everyone talks about anything else.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'March 19 to April 25, 2027, Kiln Lane Theater'
+          pb_content_link:
+            -
+              uri: 'internal:#dates'
+              title: 'Book tickets'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:drawing-c7c874f4-d427df'
+          pb_content_title:
+            -
+              value: 'Everything must go'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cca9a51e-54a6-5ba7-9cac-0ef21af1de45
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e84b1dcb-bcd3-5df2-a9f5-b603ac3c26c3
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Performances, March 19 to April 25</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/theater_comedy-d89bab02'
+                  pb_content_title:
+                    -
+                      value: '34'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-stats-production-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6fd0099d-6377-547e-aee7-88e7beee2e8c
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Running time, with intermission</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/history-fill-4f3ed877'
+                  pb_content_title:
+                    -
+                      value: '2h 40'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-stats-production-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce3eff4b-2ab1-5f11-950c-008c074a7737
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Our age guidance for this play</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/person-4c02b42c'
+                  pb_content_title:
+                    -
+                      value: 12+
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-stats-production-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f3e71d18-b070-59bb-857d-04837a9ab33c
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Lowest-price seat</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/card_membership-93383649'
+                  pb_content_title:
+                    -
+                      value: $29
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-stats-production-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--stats hx-sc-features-grid-icon-stats'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ae7ed0ea-ce6b-519d-a6ea-89f0dad0384f
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7f83adf1-9db8-50f4-b5f9-c2faece197cf
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a06bf9f9-7598-5942-b664-a66378ffd512
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Lyubov Ranevskaya owns the orchard and cannot look at the bill. Her brother Gaev makes speeches to a bookcase. Lopakhin, whose father worked this land, has a plan to save it that nobody wants to hear.</p><p>Around them are Anya and Varya, the daughters; Trofimov, who is still a student; and Firs, who has worked in the house longer than anyone.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'A family, its household and one buyer'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-production-tabs-people-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Cast
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2369ff4b-0d4f-5c06-9efd-2592792cdc49
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ca88afb0-67ca-59e3-8922-0ca356f5ce14
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Anton Chekhov wrote the play. Imani Sole wrote this version of it. Ines Marchetti, the Artistic Director, chose it to open the 2027 season in a shipyard town.</p><p>The theater scene shop spent six weeks on the orchard, from bare flats to a stage full of blossom. <a href="/stories/how-a-cherry-orchard-gets-built">Read how it was built</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'A new version, built on Kiln Lane'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-production-tabs-people-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Creative team'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 13604244-5f9f-5591-8592-7f5436059210
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6f0d53d2-28cb-5c23-9e4b-25d085d1f575
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Same cast and same set at every one of them. Seats are held back from general sale until March 16, so they are still there for the people who need them.</p><p>Companion seats are free. Call <a href="tel:+12165550168">216-555-0168</a> to book one, or read about <a href="/access-services">access services</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'One captioned, one described, one ASL, one relaxed'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-production-tabs-people-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Access performances'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Who is on the stage and behind it'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5f6083b1-a810-5947-9eef-7b973737eb60
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 488d433a-4ddf-5ef6-a82e-5dee8f1ea5d1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ranevskaya comes home at dawn, in May.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-nursery-807c6b'
+                  pb_content_title:
+                    -
+                      value: 'Act one, the nursery'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0314402a-5d4b-5b0b-a36e-afa8d7784180
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>An afternoon of talk, and no decision.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-in-bloom-bf291b'
+                  pb_content_title:
+                    -
+                      value: 'Act two, in the open'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7f571f91-7d15-5c04-aa41-13732b8e22c6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>They dance while the auction goes on.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-party-332228'
+                  pb_content_title:
+                    -
+                      value: 'Act three, the party'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ce3c6bb-b41a-50fb-b7d7-0dc7474e3c12
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Lopakhin comes back with the key.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-the-sale-4f7f2d'
+                  pb_content_title:
+                    -
+                      value: 'Act three, the news'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 70673847-fd9b-501c-9bc7-28e419f35e20
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The pictures are down and the train is due.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-packed-f35137'
+                  pb_content_title:
+                    -
+                      value: 'Act four, the trunks'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: be7dcb47-0cda-5675-8e17-34fe87837572
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everyone has gone, except for Firs.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-orchard-last-night-eaffb2'
+                  pb_content_title:
+                    -
+                      value: 'Act four, the last tree'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-production-gallery-scenes-i6
+          pb_content_title:
+            -
+              value: 'Scenes from the production'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: true
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__768
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--shelf hx-sc-gallery-carousel-shelf'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe0b9f52-97cd-5f47-a276-064e08f53648
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="dates">Performance dates and tickets</h2><p>Box office <a href="tel:+12165550155">216-555-0155</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 47f9d2bc-f680-5b2a-8470-5e8a326da6b3
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_cultural:cultural-box-office-7fd29f'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 41356667-e3e1-5f46-8e80-3f05ffc7fe7b
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_timeline_performances
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-agenda
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 081abd34-008b-5ed3-9dac-3bf6c5c0c901
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>34 performances, March 19 to April 25, 2027. Members book from February 16, and everyone else from March 2 at 10am.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#dates'
+              title: 'Dates and tickets'
+              options: {  }
+          pb_content_link_secondary:
+            -
+              title: 'Season overview'
+              options: {  }
+              target_uuid: e3a28e69-a1c7-5ac4-98dc-595d80a308f7
+              uri: 'internal:/season-overview'
+          pb_content_title:
+            -
+              value: 'Book before the orchard is gone'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'By Anton Chekhov, in a new version by Imani Sole.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Cherry Orchard at Kiln Lane Theater, March 19 to April 25, 2027. Cast, scenes, access performances and tickets from 29 dollars."}'

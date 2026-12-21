@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dc87e280-195e-5389-8c79-5b3fa7e6ef83
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    29931c65-9f98-5bf2-8277-d588dd86b47f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Family drop-in: Paint the Weather'
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-family-drop-in-paint-the-weather
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Saturday
+  fw_row_kicker:
+    -
+      value: 'Families, free'
+  fw_row_list:
+    -
+      entity: 29931c65-9f98-5bf2-8277-d588dd86b47f
+  fw_row_text:
+    -
+      value: '<p>10:30am to 12:30pm in the Learning Studio, with an artist. Ages 3 and up.</p>'
+      format: fw_basic

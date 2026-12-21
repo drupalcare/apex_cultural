@@ -1,0 +1,876 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ff5696fc-68f1-5c4e-84c0-afb62b848fe6
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    ef6e3206-92db-5b06-8c1d-400a908a3680: file
+    faed1282-7aeb-534b-a4fe-f1fc41669c63: node
+    d3b1013f-19ed-5cc9-9b40-b5671a50e4f6: node
+    84ffdb8a-af71-5a7d-8264-de42965e5cc8: node
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nnenna Achebe on Welding at Night'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-welding-at-night
+  path:
+    -
+      alias: /stories/welding-at-night
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Nnenna Achebe starts work when the foundry empties out. We went at ten at night, and stayed until the first weld of the shift.</p><h2>The foundry after dark</h2><p>The Kiln Lane foundry is on the same street as the theater. By ten at night the day crew has gone, the lights over the floor are off and the only brightness is a clamp light on a bench.</p><p>Achebe puts on a mask, pulls the goggles down from her hair and says she has been doing this since the 1980s. It still takes her a minute to believe the dark.</p><h2>What you can see</h2><p>In daylight you see the steel. At night you see only the weld pool, a small white-orange eye that moves along the join.</p><p>She says it is the best way to draw. The line you make is the line you see, and nothing else in the room can argue with it.</p><h2>Leaving the seam</h2><p>She leaves the weld showing. The bright line along each edge of Iron Season No. 2, from 1986, is where the plates were joined, and she has never ground it down.</p><p>In her new show, Iron Season, in the Bridge Gallery from April 3, the seams are the first thing visitors will see.</p><h2>Knowing when to stop</h2><p>Near dawn she steps back and looks at the work from the doorway. A piece is done when she cannot find the place to put the next weld.</p><p>Then she turns on the lights. By then the first people of the day shift are at the gate, and the steel is the same steel it was all night.</p><p>In daylight you see the steel. At night you only see the join, and the join is the whole drawing.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A sculptor welds a red steel form, with sparks flying'
+      title: ''
+      width: 1600
+      height: 1440
+      entity: ef6e3206-92db-5b06-8c1d-400a908a3680
+  apex_published_date:
+    -
+      value: '2027-02-19T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a39653d-dd1b-58cf-bacc-6d03b83269b0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>When the torch is the only light</p><p>Nnenna Achebe starts work when the foundry empties out. We went at ten at night, and stayed until the first weld of the shift.</p><p>By Rosa Delgado-Fenn. February 19, 2027, 4 minutes</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9a3ff3ea-4b00-52a3-80ce-cbce0402d05f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7e951c59-adaa-5310-b576-059d0cfe88af
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-foundry-b3a093'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-1-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0f287a55-210d-5ea4-a1dc-572ae41c250a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The Kiln Lane foundry is on the same street as the theater. By ten at night the day crew has gone, the lights over the floor are off and the only brightness is a clamp light on a bench.</p><p>Achebe puts on a mask, pulls the goggles down from her hair and says she has been doing this since the 1980s. It still takes her a minute to believe the dark.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The foundry after dark'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-1-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a22b5c90-3a01-518d-8ef9-413e5f0b4757
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 327b8122-20fb-5460-b0d0-f1922bf46266
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>In daylight you see the steel. At night you see only the weld pool, a small white-orange eye that moves along the join.</p><p>She says it is the best way to draw. The line you make is the line you see, and nothing else in the room can argue with it.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you can see'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4ecd3eef-5832-5ee7-af0e-ce13e4f86749
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-story-welding-72a7f3'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-2-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 22eb59df-b79a-5b0d-8f4d-6041570b2126
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2ff46f31-0f72-5a09-8e9c-bfa752ce0956
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-seam-db0429'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-3-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4983fdfd-e661-55c1-b350-292f2266597e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>She leaves the weld showing. The bright line along each edge of Iron Season No. 2, from 1986, is where the plates were joined, and she has never ground it down.</p><p>In her new show, Iron Season, in the Bridge Gallery from April 3, the seams are the first thing visitors will see.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Leaving the seam'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-3-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aa6083c0-e9c6-508b-8cc8-35f66217cf40
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: faa29f16-37ad-5952-a639-f214bc06318e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Near dawn she steps back and looks at the work from the doorway. A piece is done when she cannot find the place to put the next weld.</p><p>Then she turns on the lights. By then the first people of the day shift are at the gate, and the steel is the same steel it was all night.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Knowing when to stop'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-4-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 930d7d92-8b3b-5e6e-befa-8df24bc552e6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-crown-60efb0'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-prose-week-4-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 264aaf17-a097-5121-b07e-058bfa27d978
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>In daylight you see the steel. At night you only see the join, and the join is the whole drawing.</p>Nnenna Achebe, sculptor</blockquote>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 754fb50d-9bd3-53f3-824c-b32ad99a7935
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More stories</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+              uri: 'internal:/stories-magazine'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c717f28b-f171-5f78-97aa-b792fe594ade
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4224dfa8-961f-5780-a0f6-06e5c8722893
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Six weeks in the theater scene shop, from bare flats to blossom.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-build-hang-89910a'
+                  pb_content_title:
+                    -
+                      value: 'How a Cherry Orchard Gets Built'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-cards-more-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f3cf5ee-8192-5f1c-ae30-eb49ca7ea0cc
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What forty years of varnish hid in Squall Line over Fairport.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 84ffdb8a-af71-5a7d-8264-de42965e5cc8
+                      uri: 'internal:/stories/the-varnish-question'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-story-conservation-aef16e'
+                  pb_content_title:
+                    -
+                      value: 'The Varnish Question'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-cards-more-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc16b3e5-0900-57b5-be0a-17ea52199b9d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>April 3 to September 5, 2027, in the Bridge Gallery.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                      uri: 'internal:/events/iron-season'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-58b24d'
+                  pb_content_title:
+                    -
+                      value: 'Nnenna Achebe: Iron Season'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-welding-at-night-cards-more-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+  apex_summary:
+    -
+      value: 'Nnenna Achebe starts work when the foundry empties out. We went at ten at night, and stayed until the first weld of the shift.'
+  field_meta_tags:
+    -
+      value: '{"description":"An interview in the Kiln Lane foundry with sculptor Nnenna Achebe, who welds after dark, when the torch is the only light in the room."}'

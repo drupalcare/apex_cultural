@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2d4b93bc-a086-5bf7-b07b-f0fc10fe25de
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-hurricane-season-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-hurricane-season-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 9736
+  status:
+    -
+      value: true

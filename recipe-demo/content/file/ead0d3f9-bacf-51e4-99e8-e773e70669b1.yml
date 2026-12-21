@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ead0d3f9-bacf-51e4-99e8-e773e70669b1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-person-ntumba-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-person-ntumba-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18801
+  status:
+    -
+      value: true

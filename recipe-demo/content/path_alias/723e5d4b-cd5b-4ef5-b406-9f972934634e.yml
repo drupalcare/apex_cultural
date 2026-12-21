@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 723e5d4b-cd5b-4ef5-b406-9f972934634e
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/contact
+  alias:
+    -
+      value: /form/contact
+  status:
+    -
+      value: true

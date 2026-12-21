@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 0f1d499a-ef9c-54d4-b63b-849b412a2d1f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-build-model-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-build-model-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15079
+  status:
+    -
+      value: true

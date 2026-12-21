@@ -1,0 +1,1135 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    3c14fcf9-9256-5508-927f-e1cc25d2e54f: node
+    cfa17ece-123b-51ef-98a2-1d9d11ea1db8: node
+    a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4: node
+    8e33d0bd-975a-5a35-9a0e-92ecfa21fb17: node
+    e6b018aa-d5b9-5656-baeb-87fa60217390: node
+    aa84e6d4-5d01-519c-8d9c-00241c1ca02c: node
+    25a6848b-969a-52c9-9d43-162f5a9b4bf5: node
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+    18b18aab-aacc-56b7-b7f9-ed9881cd016c: node
+    bf8de2a2-0308-532c-9d24-532b8b2f0688: node
+    eb93ae8f-49b6-5f93-9195-a2f0bf9c1e6e: node
+    9c6d93a7-e44d-52cd-83c1-789798a14dcd: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Collection
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-collection
+  path:
+    -
+      alias: /collection-art-and-artists
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Paintings, sculpture, photographs and working objects from the Eastport harbor: browse six works from the APEX Cultural collection."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 777721dc-5c3c-5e86-b3c2-85f1e932dde4
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Paintings of the lake, sculpture from the foundry, photographs, and the tools people here worked with. Start with six.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Museum, 400 Harbor Street'
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-gallery-wall-dc255a'
+          pb_content_title:
+            -
+              value: 'Made on the harbor, kept on Harbor Street'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c5d5cbe7-a301-506c-bb59-15775a7f19b2
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6ca3c562-da29-5b1c-8e6d-b1a1b77e984c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Maker unrecorded, black ash, c. 1910</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3c14fcf9-9256-5508-927f-e1cc25d2e54f
+                      uri: 'internal:/collection/ash-splint-basket'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ash-basket-05993f'
+                  pb_content_title:
+                    -
+                      value: 'Ash splint basket'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f0fe67af-e04d-5d15-ae44-79a87dd1da54
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Kenji Aro, silver print, 2019</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: cfa17ece-123b-51ef-98a2-1d9d11ea1db8
+                      uri: 'internal:/collection/harbor-mouth'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-harbor-mouth-69b1d3'
+                  pb_content_title:
+                    -
+                      value: 'Harbor Mouth'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5041981b-d04d-5698-aed9-5244ce80947e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Nnenna Achebe, welded steel, 1986</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-no-2-e2f96a'
+                  pb_content_title:
+                    -
+                      value: 'Iron Season No. 2'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ade4315e-ecde-5a30-a997-9367241d14e4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Kiln Lane Iron Works, painted pine, c. 1908</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 8e33d0bd-975a-5a35-9a0e-92ecfa21fb17
+                      uri: 'internal:/collection/ships-knee-pattern'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-875135'
+                  pb_content_title:
+                    -
+                      value: 'Ship’s knee pattern'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa3d623c-edad-5b8a-a046-df952f751206
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ellen Marsh Cutler, 41 leaves, 1928</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: e6b018aa-d5b9-5656-baeb-87fa60217390
+                      uri: 'internal:/collection/sketchbook-1928'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-5267ec'
+                  pb_content_title:
+                    -
+                      value: Sketchbook
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 80fd8442-ec9d-58f1-8aad-c43264c50e18
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Gray whale, bone, c. 1909</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: aa84e6d4-5d01-519c-8d9c-00241c1ca02c
+                      uri: 'internal:/collection/whale-vertebra'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-whale-vertebra-25444a'
+                  pb_content_title:
+                    -
+                      value: 'Whale vertebra'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-gallery-works-i6
+          pb_content_title:
+            -
+              value: 'Six works to know'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: true
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__768
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--shelf hx-sc-gallery-carousel-shelf'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7d9d2f54-505e-54ff-bef5-a1bd3f38dd76
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7a06c9d9-8db2-56bb-a50d-a262c2928497
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5d298eea-d928-515d-a809-1cb609a95396
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Ellen Marsh Cutler painted Squall Line over Fairport in 1929. Her sketchbook from the year before, 41 leaves, shows how she watched a storm come in.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Weather Systems'
+                              options: {  }
+                              target_uuid: 25a6848b-969a-52c9-9d43-162f5a9b4bf5
+                              uri: 'internal:/events/weather-systems'
+                          pb_content_title:
+                            -
+                              value: 'The lake, in every kind of weather'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 95dc4ef8-485f-5207-b39a-9a3408da9469
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-work-squall-line-6734ad'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Paintings
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a320ee11-ea1e-5998-b73e-c1cf2fad94f6
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6d454db8-41d1-50f1-909c-864d8555c07e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Nnenna Achebe works in the Kiln Lane foundry. Iron Season No. 2, from 1986, is her early welded steel, and her new show opens in the Bridge Gallery on April 3.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Iron Season'
+                              options: {  }
+                              target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                              uri: 'internal:/events/iron-season'
+                          pb_content_title:
+                            -
+                              value: 'Steel, welded a few streets away'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2a30699a-883e-5d87-a53e-23e59022d690
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-iron-season-58b24d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Sculpture
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f46932db-0fab-5bd9-a12a-510de0ec3a2b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1b271613-3461-524a-80d3-0d6890bd1330
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Kenji Aro made Harbor Mouth as a silver print in 2019. His exhibition Long Exposure opens in the Photography Gallery on May 15.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Long Exposure'
+                              options: {  }
+                              target_uuid: 18b18aab-aacc-56b7-b7f9-ed9881cd016c
+                              uri: 'internal:/events/long-exposure'
+                          pb_content_title:
+                            -
+                              value: 'One harbor, seen slowly'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 08a0e662-2a6d-5adb-a7dd-a48687bbc8c0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-long-exposure-c19148'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Photographs
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 49023d4f-1dd4-527c-b013-936843ab471c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 83f58c1b-6082-5324-be22-a271e4aabb92
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A pine pattern for a ship’s knee, a basket of split black ash, and a gray whale vertebra. Each one says how people here lived beside the water.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the ship’s knee pattern'
+                              options: {  }
+                              target_uuid: 8e33d0bd-975a-5a35-9a0e-92ecfa21fb17
+                              uri: 'internal:/collection/ships-knee-pattern'
+                          pb_content_title:
+                            -
+                              value: 'Things that did a job first'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ab09f3a1-82e9-5d2d-8fd2-f7b7ed9d485c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-collection-objects-f0e380'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-collection-tabs-kinds-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Objects
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'By kind of work'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--signal hx-sc-tabs-signal'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 91b8f98e-c05d-5153-b42d-f354765ea637
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99508745-41f5-5ffe-96d7-f982a60dba3c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sculptor. She welds at night in the Kiln Lane foundry, when the light of the torch is the only light.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: bf8de2a2-0308-532c-9d24-532b8b2f0688
+                      uri: 'internal:/people/nnenna-achebe'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-artist-achebe-b3a093'
+                  pb_content_title:
+                    -
+                      value: 'Nnenna Achebe'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-cards-artists-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1270a75a-0208-5d8f-8fa1-e32a4f05fdcd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Photographer. He sets a tripod by the water, opens the shutter and waits for the harbor to slow down.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: eb93ae8f-49b6-5f93-9195-a2f0bf9c1e6e
+                      uri: 'internal:/people/kenji-aro'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-artist-aro-90f01a'
+                  pb_content_title:
+                    -
+                      value: 'Kenji Aro'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-cards-artists-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc77a15e-9df7-58c4-a1da-84c81d922d87
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Meet the artists, the curators and the theater company who work in our two buildings.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 9c6d93a7-e44d-52cd-83c1-789798a14dcd
+                      uri: 'internal:/artists-curators-and-company'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-artists-company-c37f15'
+                  pb_content_title:
+                    -
+                      value: 'Artists and company'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-collection-cards-artists-i3
+          pb_content_title:
+            -
+              value: 'The artists behind the works'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 30788fab-0cc1-5fe9-9beb-aaa13fc572af
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The museum is open Tuesday to Sunday from 10am. Entry is free for everyone on Fridays after 5pm.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Plan your visit'
+              options: {  }
+              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+              uri: 'internal:/visit-plan-your-visit'
+          pb_content_link_secondary:
+            -
+              title: 'What’s On'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_content_title:
+            -
+              value: 'See them in the galleries'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

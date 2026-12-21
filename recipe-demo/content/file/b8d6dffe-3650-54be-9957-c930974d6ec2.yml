@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b8d6dffe-3650-54be-9957-c930974d6ec2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-sketchbook-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-sketchbook-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22043
+  status:
+    -
+      value: true

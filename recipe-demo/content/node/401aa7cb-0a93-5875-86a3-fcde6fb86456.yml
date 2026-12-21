@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 401aa7cb-0a93-5875-86a3-fcde6fb86456
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    29931c65-9f98-5bf2-8277-d588dd86b47f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Free entry for everyone'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-free-entry-for-everyone
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Friday
+  fw_row_kicker:
+    -
+      value: 'After 5pm'
+  fw_row_list:
+    -
+      entity: 29931c65-9f98-5bf2-8277-d588dd86b47f
+  fw_row_text:
+    -
+      value: '<p>The building stays open until 9pm, and admission is free from 5pm.</p>'
+      format: fw_basic

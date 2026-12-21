@@ -1,0 +1,243 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 142a6ea1-2ac0-5ba7-9ea5-9bf0ad42bc5a
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-info
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Cultural is a free Drupal theme, shown here as an invented museum and theater. See how it is made and how to make it yours."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0988af7a-2478-5985-a08d-ab9d43f65a60
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>This site shows APEX Cultural, a free Drupal theme for museums, theaters and arts groups. We made up a museum and a theater in Eastport, Ohio, so that you can judge the theme on real pages. The people, prices, dates and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A real theme, an invented museum'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d24bb457-e330-5467-8350-039e489cfbdb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Make it your own</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5ec4677b-d763-5780-8a85-249648af8f57
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Get the theme<p>Download <a href="https://www.drupal.org/project/apex_cultural">APEX Cultural</a>, free, from Drupal.org.</p></li><li>Set your colors<p>Trade our oxblood, harbor blue and ochre for your own.</p></li><li>Choose your sections<p>Pick the tabs, slideshows, cards and timetables you need.</p></li><li>Add your program<p>Put in your exhibitions, plays, people and opening hours.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 16c9e18e-3ab9-5aae-8042-05791adeb621
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What this site is made of</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9be0940a-81a3-59b5-a43e-a80b805f3d86
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Theme</dt><dd><a href="https://www.drupal.org/project/apex_cultural">APEX Cultural</a>, for museums, theaters and arts groups</dd><dt>Made by</dt><dd><a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this</dd><dt>Colors</dt><dd>Oxblood red, harbor blue and ochre, the three colors of the logo</dd><dt>Letters</dt><dd>DM Serif Display for headings, Source Sans 3 for everything else</dd><dt>Pictures</dt><dd>Drawn for this demo: the harbor, the stage and the storms over the lake</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b37d2096-7a74-5f72-a3c0-4be94db9bc6f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Pretend you have a free Friday evening in Eastport, and see what you would do with it.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'What’s On'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_content_link_secondary:
+            -
+              title: 'Plan your visit'
+              options: {  }
+              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+              uri: 'internal:/visit-plan-your-visit'
+          pb_content_title:
+            -
+              value: 'Try it as a visitor would'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e753a71a-b099-5b37-a415-2becba9e706b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+    582a3dfd-daf5-585a-9e10-84b98d0acac3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Patron
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-patron
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '500 dollars a year, Opening nights'
+  fw_row_link:
+    -
+      title: 'See membership'
+      options: {  }
+      target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+      uri: 'internal:/membership'
+  fw_row_list:
+    -
+      entity: 582a3dfd-daf5-585a-9e10-84b98d0acac3
+  fw_row_tab:
+    -
+      value: Patron
+  fw_row_text:
+    -
+      value: '<p>Opening nights, private views and reciprocal admission at 340 museums.</p>'
+      format: fw_basic

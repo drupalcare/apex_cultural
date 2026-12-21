@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ea2b6b61-237d-5823-a2e2-54f469a67332
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-harbor-mouth-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-harbor-mouth-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 25109
+  status:
+    -
+      value: true

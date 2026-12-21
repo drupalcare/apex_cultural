@@ -1,0 +1,208 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 506feb85-2472-5c97-ad57-7b41ca2d2342
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Subscribe to the calendar'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-whats-on-calendar
+  path:
+    -
+      alias: /whats-on-calendar
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Add What\u0027s On to the calendar on your phone or computer, so every new exhibition, play and talk appears there. A demo page: no feed is published."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe9645ef-3f13-5ddb-9e26-3e48dccb78ae
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Subscribe once, and the museum and the theater show up next to your own plans. When a date changes, your calendar changes with it. This is a demo, so no live calendar feed is published.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Every event in your own calendar'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0c7e150d-beda-54ea-b148-5bbf3244dbbc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>How subscribing works</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a05f193e-cd0b-5bc4-a6a9-4e5ee0695413
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Copy the calendar address<p>On a real site this page shows one address, ending in a file type your calendar app reads.</p></li><li>Add it to your calendar<p>In your calendar app, choose to subscribe from an address, and paste the one you copied.</p></li><li>Pick how often it checks<p>Most calendar apps check once a day. Changes appear the next time yours does.</p></li><li>Check before you travel<p>The calendar lists dates and places. For access dates and tickets, open the event page.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fa329658-60f7-5cb0-8576-dda5e2dda286
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What the calendar holds</h2><dl><dt>Covers</dt><dd>Exhibitions, plays, talks, tours and family workshops in both buildings</dd><dt>Format</dt><dd>A standard calendar file that phone and computer apps read</dd><dt>Cost</dt><dd>Free</dd><dt>Updates</dt><dd>New events and changed dates, when your calendar app next checks</dd><dt>This demo</dt><dd>No feed exists, and the page sends nothing</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efeb6ae2-117a-52c5-aaf9-30a366ae88dc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>The full list is on What's On.</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: "What's On"
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_content_title:
+            -
+              value: 'Rather read than subscribe?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

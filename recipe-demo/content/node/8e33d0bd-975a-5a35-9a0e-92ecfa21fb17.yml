@@ -1,0 +1,703 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8e33d0bd-975a-5a35-9a0e-92ecfa21fb17
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    311fc0c3-1529-53f1-9acb-4cb1bea13353: file
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+    a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4: node
+    aa84e6d4-5d01-519c-8d9c-00241c1ca02c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: "Ship's knee pattern"
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-ships-knee-pattern
+  path:
+    -
+      alias: /collection/ships-knee-pattern
+      langcode: en
+  apex_featured_image:
+    -
+      alt: "A painted pine pattern for a ship's knee"
+      title: ''
+      width: 1600
+      height: 2133
+      entity: 311fc0c3-1529-53f1-9acb-4cb1bea13353
+  apex_resource_type:
+    -
+      value: other
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 870d0a0d-6aaa-5289-8289-814bb7599ab6
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6b579ae6-1553-5ca7-9c29-b5b4c7bd3c7e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Object</p><h2>The shape a ship was cut from</h2><p>Kiln Lane Iron Works, painted pine, c. 1908</p><p>A knee is the bent piece that joins a ship's beam to its frame. This is the pine pattern the iron works used to cut the real one, painted so the foundry could read it in poor light.</p><p>The Kiln Lane Iron Works cut patterns like this for ships built in Eastport. A pattern had to be right the first time, because the iron was poured from it.</p><p>Look at the bracket's inside curve. It is the only line on the pattern that has to be exact.</p>"
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the other objects'
+                      options: {  }
+                      target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+                      uri: 'internal:/collection-art-and-artists'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-intro-work-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9bcb4016-fa47-5978-92ff-135e7d03d56e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-31bd2d'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-intro-work-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: afaecdd2-ced5-5fb3-8578-d6a17ebba163
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>About this object</h2><dl><dt>Maker</dt><dd>Kiln Lane Iron Works</dd><dt>Date</dt><dd>About 1908</dd><dt>Material</dt><dd>Painted pine</dd><dt>Credit</dt><dd>Museum collection</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 21cb0bcd-a0f6-55d0-b137-38e7f5d9440b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h3>Where it was made</h3>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Iron Season, by Nnenna Achebe, in the Bridge Gallery from April 3'
+              options: {  }
+              target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+              uri: 'internal:/events/iron-season'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eabcdd3d-e0a4-595b-99fb-ccb179989012
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2d33613-8e20-529c-852a-0d3a5f8baf6c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The inside line that has to be exact.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-1-d5626b'
+                  pb_content_title:
+                    -
+                      value: 'The curve'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9ab0cbc7-bb5f-5f26-96c6-443615c431dd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Red for the part to be cast, black for the rest.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-2-18f05d'
+                  pb_content_title:
+                    -
+                      value: 'The paint'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b780f222-5846-555c-b33e-fa58ef5e504c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A foundry mark in white paint.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-3-b21582'
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7292a34f-a61a-5f39-9b59-33af81eaf40d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Pine, chosen because it does not warp.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-4-50ccd9'
+                  pb_content_title:
+                    -
+                      value: 'The grain'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c4f83644-97b7-5069-961e-8b85d4af13fa
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Rounded by hand so the iron would pour clean.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-5-c77ebc'
+                  pb_content_title:
+                    -
+                      value: 'The corner'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5401114f-5ec5-54e5-b1ef-5f42d34f7666
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Flat, so it lay on the sand.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-pattern-detail-6-733383'
+                  pb_content_title:
+                    -
+                      value: 'The back'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ships-knee-pattern-gallery-details-i6
+          pb_content_title:
+            -
+              value: 'Look closer'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__768
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-swatch hx-sc-band-carousel-swatch'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 872261af-5ad3-533b-a21b-2d9689c56ee0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the collection</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The collection'
+              options: {  }
+              target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+              uri: 'internal:/collection-art-and-artists'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a2a69008-0a3c-5621-8998-1a5da20acab8
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 45bf2259-8ea3-5483-bfac-5a10c72a7b24
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-no-2-e2f96a'
+                  pb_content_title:
+                    -
+                      value: 'Iron Season No. 2: Nnenna Achebe, welded steel, 1986'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0f19948b-9a96-5b1f-b579-87333f180b51
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: aa84e6d4-5d01-519c-8d9c-00241c1ca02c
+                      uri: 'internal:/collection/whale-vertebra'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-whale-vertebra-25444a'
+                  pb_content_title:
+                    -
+                      value: 'Whale vertebra: Gray whale, bone, c. 1909'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+  apex_summary:
+    -
+      value: 'Kiln Lane Iron Works, painted pine, c. 1908'
+  field_meta_tags:
+    -
+      value: '{"description":"A painted pine pattern for a ship\u0027s knee, about 1908, from the Kiln Lane Iron Works: the shape a ship\u0027s iron bracket was cast from. In the museum collection."}'

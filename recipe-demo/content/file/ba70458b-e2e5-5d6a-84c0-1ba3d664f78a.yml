@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ba70458b-e2e5-5d6a-84c0-1ba3d664f78a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-museum-court-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-museum-court-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18777
+  status:
+    -
+      value: true

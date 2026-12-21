@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e6601c11-300b-5069-b521-fd175a665895
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-paper-room-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-paper-room-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14768
+  status:
+    -
+      value: true

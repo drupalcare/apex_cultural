@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 3609ae7c-c6d6-5698-b29d-07169c5d67a2
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    a2dd4ec4-e0eb-5960-8aa2-52d9b687d426: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Annual report'
+  menu_name:
+    -
+      value: fw-support
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M180-120q-24 0-42-18t-18-42v-660h60v660h660v60H180Zm75-135v-334h119v334H255Zm198 0v-540h119v540H453Zm194 0v-170h119v170H647Z"/></svg>'
+          position: before
+      target_uuid: a2dd4ec4-e0eb-5960-8aa2-52d9b687d426
+      uri: 'internal:/annual-report-and-financials'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 3
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

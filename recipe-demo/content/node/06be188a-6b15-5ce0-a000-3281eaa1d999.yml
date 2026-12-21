@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 06be188a-6b15-5ce0-a000-3281eaa1d999
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1494e6cb-bbc1-5bb4-9952-0447d1269a27: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The fall plays'
+  created:
+    -
+      value: 1796004000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-fall-plays
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Jul 6'
+  fw_row_list:
+    -
+      entity: 1494e6cb-bbc1-5bb4-9952-0447d1269a27
+  fw_row_text:
+    -
+      value: '<p>Single tickets for Salt Water Ballads and The Quiet Loud go on sale on Tuesday, July 6, 2027 at 10am.</p>'
+      format: fw_basic

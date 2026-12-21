@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8073c5c1-356d-5dd7-851e-1d33e1244023
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    db15c111-4f4c-5c58-8fd2-ef2b328e90ca: node
+    a8b87059-6f27-5ec6-b5d8-d6a19fdbaf6e: file
+    96a79f7d-53cc-51fe-ac27-09b678f7b035: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: "The Winter's Tale closes"
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-winter-s-tale-closes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: "The Winter's Tale closes"
+      options: {  }
+      target_uuid: db15c111-4f4c-5c58-8fd2-ef2b328e90ca
+      uri: 'internal:/past-exhibitions-and-production-archive'
+  fw_row_image:
+    -
+      alt: 'A statue on a plinth in the snow, and a woman in red reaching toward it'
+      title: ''
+      width: 1600
+      height: 1091
+      entity: a8b87059-6f27-5ec6-b5d8-d6a19fdbaf6e
+  fw_row_kicker:
+    -
+      value: 'December 15, 2026'
+  fw_row_label:
+    -
+      value: News
+  fw_row_list:
+    -
+      entity: 96a79f7d-53cc-51fe-ac27-09b678f7b035
+  fw_row_text:
+    -
+      value: "<p>Shakespeare's statue left Kiln Lane on December 13 after five weeks in the snow.</p>"
+      format: fw_basic

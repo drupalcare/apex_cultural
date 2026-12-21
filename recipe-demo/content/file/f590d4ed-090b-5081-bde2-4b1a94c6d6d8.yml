@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f590d4ed-090b-5081-bde2-4b1a94c6d6d8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-person-aro-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-person-aro-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18465
+  status:
+    -
+      value: true

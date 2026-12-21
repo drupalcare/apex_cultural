@@ -1,0 +1,243 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: aefa91ba-f20d-5216-a879-4f1eb99d0e2d
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer first text'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2b034759-f1a9-5a54-8452-9632b5eb22c8
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_cultural:logo-80d0fa'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9155b106-8427-5532-8437-1d8ca4316fe2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/">APEX Cultural</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a30c62b-8b28-558c-b82a-aff43c3b523b
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/harbor-street-building">400 Harbor Street, Eastport, Ohio</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_cultural:material/location_on-f019b477'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8d19f684-236a-5436-8f04-268d2c2ea89c
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/kiln-lane-theater">Kiln Lane Theater, 88 Kiln Lane</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_cultural:material/theater_comedy-35a28c38'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a490c72b-a146-577a-8c59-9bcf2d3838db
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="tel:+12165550100">Switchboard 216-555-0100</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_cultural:material/call-66f4919c'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon

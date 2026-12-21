@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: bb2837ca-e7d2-5165-b47c-053e46ca8661
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-whale-vertebra-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-whale-vertebra-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 34978
+  status:
+    -
+      value: true

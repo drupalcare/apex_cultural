@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 10d29d54-5900-5fdb-bc1d-55bc32e8efae
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-iron-season-no-2-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-iron-season-no-2-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23316
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4a951b95-ffb3-5730-8174-ddffc644fa1d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-cherry-orchard-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-cherry-orchard-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17525
+  status:
+    -
+      value: true

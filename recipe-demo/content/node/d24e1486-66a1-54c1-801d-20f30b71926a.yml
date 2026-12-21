@@ -1,0 +1,1266 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d24e1486-66a1-54c1-801d-20f30b71926a
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    e6601c11-300b-5069-b521-fd175a665895: file
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    6ba1aef0-2fe5-5e2a-a131-ea437402a128: node
+    78cbed38-b24f-5361-bbc2-093720b37b55: node
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+    a0eb5b09-3499-5ba0-91b6-dd182fc5c2ff: node
+    25a6848b-969a-52c9-9d43-162f5a9b4bf5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Harbor Street Building'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-location
+  path:
+    -
+      alias: /harbor-street-building
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Works on paper from the museum vault'
+      title: ''
+      width: 1600
+      height: 686
+      entity: e6601c11-300b-5069-b521-fd175a665895
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ab3d49ba-c894-5ddb-82b2-4073fa497855
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>400 Harbor Street, Eastport, Ohio</p><p>Switchboard: <a href="tel:+12165550100">216-555-0100</a></p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: Museum
+          pb_content_link:
+            -
+              uri: 'internal:#hours'
+              title: 'Get directions'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:drawing-9ee813bc-186562'
+          pb_content_title:
+            -
+              value: 'Right beside the water'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c7e7cded-5daf-5cc1-9239-c35dff3d7594
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="hours">Hours and how to get here</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Plan your visit'
+              options: {  }
+              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+              uri: 'internal:/visit-plan-your-visit'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6420da26-91c0-54b0-9b3f-72cb1b9bfd8a
+          bundle: three_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 077c07ea-d347-5260-b9d0-a486667ec4d7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Monday</dt><dd>Closed</dd><dt>Tuesday to Thursday</dt><dd>10am to 6pm</dd><dt>Friday</dt><dd>10am to 9pm</dd><dt>Saturday and Sunday</dt><dd>10am to 6pm</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Opening hours'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-location-facts-location-2-i1
+          pb_content_middle_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 531bd5c4-c9a4-5c34-b2d9-39be1495713f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Train</dt><dd>Harbor Street station</dd><dt>From the theater</dt><dd>4 minutes on foot</dd><dt>Way in</dt><dd>Level 1</dd><dt>Start at</dt><dd>The Level 1 desk</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Getting here'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-location-facts-location-2-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 370306cc-ea2f-5725-84e5-3d49995a4052
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Galleries</dt><dd>Levels 2 and 3</dd><dt>Learning Studio</dt><dd>Level 1</dd><dt>Cafe and shop</dt><dd>Level 1</dd><dt>Elevator</dt><dd>Levels 1 to 3</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'In the building'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-location-facts-location-2-i3
+          pb_display_3c_anim:
+            -
+              value: slide
+          pb_display_3c_anim_ms:
+            -
+              value: 300
+          pb_display_3c_expand:
+            -
+              value: true
+          pb_display_3c_icn:
+            -
+              value: chevron
+          pb_display_3c_icn_pos:
+            -
+              value: edge
+          pb_display_3c_l_def:
+            -
+              value: open
+          pb_display_3c_l_stk:
+            -
+              value: false
+          pb_display_3c_l_tgl:
+            -
+              value: false
+          pb_display_3c_m_def:
+            -
+              value: open
+          pb_display_3c_m_stk:
+            -
+              value: false
+          pb_display_3c_m_tgl:
+            -
+              value: false
+          pb_display_3c_r_def:
+            -
+              value: open
+          pb_display_3c_r_stk:
+            -
+              value: false
+          pb_display_3c_r_tgl:
+            -
+              value: false
+          pb_display_3c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-three-col pb-sl-three-col--layout hx-sc-features-three-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_three_columns:
+            -
+              value: l4_l4_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 783e98da-548b-5b9f-a72d-a0b053b93137
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a9fdc1b0-d5bf-56ac-98ac-b760a832f20b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2e18e147-fbc2-52f8-a773-3f2d71f2c6b1
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 11f82d8a-c7b2-5537-bf28-b1caf5942716
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_cultural:drawing-c1c92d32-fc589a'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: edabf2bd-1c44-5c94-936d-dacb8151ac65
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The desk faces the door. The cafe and the shop are behind it, and the Learning Studio is at the far end, with the paint.</p><ul><li>Introductory tours start at the desk</li><li>Coats and large bags go to the desk</li><li>Family drop-in: Saturday and Sunday, 10:30am</li></ul>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'What is on in the studio'
+                                      options: {  }
+                                      target_uuid: 6ba1aef0-2fe5-5e2a-a131-ea437402a128
+                                      uri: 'internal:/learn'
+                                  pb_content_title:
+                                    -
+                                      value: 'Come in, sit down, make something'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-location-tabs-floors-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Level 1'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7ed16dbd-f6bb-5712-8255-a4eae4c39ce5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e38011b8-dc0b-5ff0-a4b8-cdd05026322a
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d7854a8b-751c-521f-86fb-e7dab20e4105
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_cultural:drawing-6e90f959-c0ab5e'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d764a15b-cc41-5a37-b3d3-243853fb4d35
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The North Galleries take up the whole floor. From March 13 to July 18, 2027 they hold Weather Systems.</p><ul><li>Ninety paintings, from 1870 to now</li><li>Start with Calm and end in November</li><li>The elevator opens by the first room</li></ul>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the room guide'
+                                      options: {  }
+                                      target_uuid: 78cbed38-b24f-5361-bbc2-093720b37b55
+                                      uri: 'internal:/guides/weather-systems'
+                                  pb_content_title:
+                                    -
+                                      value: 'Five rooms of weather'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-location-tabs-floors-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Level 2'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7913dfdb-b299-5a86-aca2-43966767e1b1
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 54c33b5c-2b07-5b81-ba9b-a02e7234a41e
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: a165df9f-a422-5868-ab7b-9df281e37869
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_cultural:drawing-a1aa437e-0ca385'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d69e946d-7988-5813-bcbc-1837660781ea
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The Photography Gallery has Kenji Aro from May 15. Lunchtime Look meets in the Study Room at 1pm, from Tuesday to Sunday.</p><ul><li>The Paper Room, to February 28</li><li>Long Exposure, May 15 to October 10</li><li>The way to the Bridge Gallery</li></ul>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'See what’s on'
+                                      options: {  }
+                                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                                      uri: 'internal:/what-s-on'
+                                  pb_content_title:
+                                    -
+                                      value: 'Photographs and works on paper'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-location-tabs-floors-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Level 3'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9a6ad465-3882-5cdd-bb33-e1dd828e975c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9cd803e7-02b9-594b-b583-c65beb64f172
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 836107fa-d820-5bb1-ad26-55a2956e33d6
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_cultural:drawing-148b8ea2-1461b9'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i4-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e6bf6995-7e0a-5a0c-9349-e3095ca738d7
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The Bridge Gallery stands across the service road, and it has no working elevator. Iron Season opens there on April 3.</p><ul><li>One large room, for sculpture</li><li>Iron Season, to September 5</li><li>Call <a href="tel:+12165550168">216-555-0168</a> before you travel</li></ul>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'See Iron Season'
+                                      options: {  }
+                                      target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                                      uri: 'internal:/events/iron-season'
+                                  pb_content_title:
+                                    -
+                                      value: 'Twenty-two steps to the steel'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-location-tabs-floors-i4-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-location-tabs-floors-i4-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Bridge Gallery'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Floor by floor'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6760b972-402d-523a-98ee-8be4199c07d0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>On in this building</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'What’s On'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4a8021fe-9b36-50c9-bf68-d58e36817e02
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5829af01-9ee9-59de-be09-ebd2acf6f03c
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a0eb5b09-3499-5ba0-91b6-dd182fc5c2ff
+                      uri: 'internal:/events/the-paper-room'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-paper-room-3971b9'
+                  pb_content_title:
+                    -
+                      value: 'The Paper Room: Study Room, to February 28'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3e6071b1-218e-53b5-8ea7-f21f11032363
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 25a6848b-969a-52c9-9d43-162f5a9b4bf5
+                      uri: 'internal:/events/weather-systems'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-weather-systems-8bf4b8'
+                  pb_content_title:
+                    -
+                      value: 'Weather Systems: North Galleries, from March 13'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 572a2f1d-23b3-52f6-b3f9-7983e5513114
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09c347c9-2783-5413-b91c-3ba7166bfaf3
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The elevator reaches Level 3, and the gallery is 22 steps further. Call <a href="tel:+12165550168">216-555-0168</a> before you travel, or read about <a href="/access-services">access services</a>.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-location-callout-access-i1
+          pb_content_title:
+            -
+              value: 'The Bridge Gallery has no working elevator'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: info
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--alert-docket hx-sc-band-alert-docket'
+          pb_display_show_close_button:
+            -
+              value: true
+  apex_summary:
+    -
+      value: '400 Harbor Street, Eastport, Ohio'
+  field_meta_tags:
+    -
+      value: '{"description":"The museum at 400 Harbor Street in Eastport, Ohio: opening hours, how to get there, what is on each floor and step-free access."}'

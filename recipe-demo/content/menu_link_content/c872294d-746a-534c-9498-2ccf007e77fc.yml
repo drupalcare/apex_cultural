@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: c872294d-746a-534c-9498-2ccf007e77fc
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    f9bb6940-f6a0-572d-94e8-9f87e55c07df: menu_link_content
+    e3a28e69-a1c7-5ac4-98dc-595d80a308f7: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Season overview'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: e3a28e69-a1c7-5ac4-98dc-595d80a308f7
+      uri: 'internal:/season-overview'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:f9bb6940-f6a0-572d-94e8-9f87e55c07df'
+  revision_translation_affected:
+    -
+      value: true

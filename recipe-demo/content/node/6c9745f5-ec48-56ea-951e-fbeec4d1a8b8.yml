@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6c9745f5-ec48-56ea-951e-fbeec4d1a8b8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8b51f05d-b25f-5745-ac5c-da5a135af86f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Teen Council Late'
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-teen-council-late
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Apr 9'
+  fw_row_kicker:
+    -
+      value: 'Teens, free'
+  fw_row_label:
+    -
+      value: 'Friday, 6pm to 10pm'
+  fw_row_list:
+    -
+      entity: 8b51f05d-b25f-5745-ac5c-da5a135af86f
+  fw_row_text:
+    -
+      value: '<p>The museum after hours. The Teen Council chooses the music, the talks and the activities.</p><p><a href="/events/teen-council-late">Dates</a></p>'
+      format: fw_basic

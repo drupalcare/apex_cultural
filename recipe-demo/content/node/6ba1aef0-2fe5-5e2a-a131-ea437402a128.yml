@@ -1,0 +1,579 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6ba1aef0-2fe5-5e2a-a131-ea437402a128
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ac6491f8-f875-5ea0-8919-69f15db77577: node
+    917abb3d-dfa5-5986-aece-3931d251d4c8: node
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    faed1282-7aeb-534b-a4fe-f1fc41669c63: node
+    d3b1013f-19ed-5cc9-9b40-b5671a50e4f6: node
+    5d3d0ce9-db49-5211-b049-31429dc6ba9e: node
+    07c3536c-391c-5a91-92ed-1fe2d26e6cea: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Learn
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-learn
+  path:
+    -
+      alias: /learn
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Family workshops, school visits, talks and tours at APEX Cultural in Eastport, with times, ages and how to take part."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 65c5e80d-a7c0-5f79-9412-0926e3642592
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Workshops, school visits, talks and tours for people of every age. The artists are here, and so is the paint.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'The Learning Studio, 400 Harbor Street'
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-learn-studio-wide-d49c0e'
+          pb_content_title:
+            -
+              value: 'Paint it, ask about it, take it apart'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2fe1c8df-8c7d-5ac1-8b77-7fe505b449b5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1abaf821-fa25-5cd8-b8f8-e203da9fbac5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-learning-studio-7407ac'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-learn-intro-audiences-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6209fa26-f97b-579c-9f55-a1f658dcb1a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Drop in on Saturday or Sunday, 10:30am to 12:30pm, and make something with an artist. It is free, for ages 3 and up.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Plan a family visit'
+                      options: {  }
+                      target_uuid: ac6491f8-f875-5ea0-8919-69f15db77577
+                      uri: 'internal:/families-and-young-people'
+                  pb_content_title:
+                    -
+                      value: 'Families and young people'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-learn-intro-audiences-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce55000f-5b10-5066-b605-12ce63950436
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-school-visit-48927d'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-learn-intro-audiences-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6393ca33-5da0-5279-aab9-1eee00523e32
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A led visit lasts 90 minutes and costs 90 dollars a class. A self-guided visit is free. Ask us about the cost of the bus.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Plan a school visit'
+                      options: {  }
+                      target_uuid: 917abb3d-dfa5-5986-aece-3931d251d4c8
+                      uri: 'internal:/schools-and-educators'
+                  pb_content_title:
+                    -
+                      value: 'Schools and educators'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-learn-intro-audiences-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--halves hx-sc-features-two-columns-halves'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 63c83cc3-36e3-508e-a74c-731de1be020a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What is on for learners</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'What’s On'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c03b86ce-9ee8-5e12-8008-fdcbed319c4c
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_programs
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 00215075-1aae-5664-9bf7-157aac54496e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>A story to read before you come</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+              uri: 'internal:/stories-magazine'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e6147385-8a19-5d5f-8b3f-9252290b572b
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7164e7fd-d09a-5799-8188-38de6292efec
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-scene-shop-a94753'
+                  pb_content_title:
+                    -
+                      value: 'The scene shop behind Kiln Lane Theater'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 71ad37b7-aee1-563a-b25f-3ef4194e07bf
+                  bundle: card_text_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Six weeks in the scene shop, from bare flats to a stage full of blossom.</p><p>By Esther Vane, 2 minutes. A good one to read aloud before a theater visit: it shows who draws, saws, paints and hangs an orchard.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_content_link_new_tab:
+                    -
+                      value: false
+                  pb_content_title:
+                    -
+                      value: 'How a Cherry Orchard Gets Built'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_card_link_mode:
+                    -
+                      value: title
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l8_l4
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--spread hx-sc-cards-card-spread'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c5dbcd2e-e99f-5adf-a353-ede67c68a905
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us who is coming and what they want to see. We will help you choose a tour, a talk or a play.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Group visits and tours'
+              options: {  }
+              target_uuid: 5d3d0ce9-db49-5211-b049-31429dc6ba9e
+              uri: 'internal:/group-visits-and-tours'
+          pb_content_link_secondary:
+            -
+              title: 'Access services'
+              options: {  }
+              target_uuid: 07c3536c-391c-5a91-92ed-1fe2d26e6cea
+              uri: 'internal:/access-services'
+          pb_content_title:
+            -
+              value: 'Coming with ten or more?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

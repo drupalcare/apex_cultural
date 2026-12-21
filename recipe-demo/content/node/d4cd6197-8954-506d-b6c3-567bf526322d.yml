@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d4cd6197-8954-506d-b6c3-567bf526322d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+    582a3dfd-daf5-585a-9e10-84b98d0acac3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Dual
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-dual
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '120 dollars a year, Two named adults'
+  fw_row_link:
+    -
+      title: 'See membership'
+      options: {  }
+      target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+      uri: 'internal:/membership'
+  fw_row_list:
+    -
+      entity: 582a3dfd-daf5-585a-9e10-84b98d0acac3
+  fw_row_tab:
+    -
+      value: Dual
+  fw_row_text:
+    -
+      value: '<p>Two named adults plus a guest on every visit, with every Individual benefit.</p>'
+      format: fw_basic

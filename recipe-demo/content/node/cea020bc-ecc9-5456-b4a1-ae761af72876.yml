@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cea020bc-ecc9-5456-b4a1-ae761af72876
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1494e6cb-bbc1-5bb4-9952-0447d1269a27: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Subscribers renew'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-subscribers-renew
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Feb 23'
+  fw_row_list:
+    -
+      entity: 1494e6cb-bbc1-5bb4-9952-0447d1269a27
+  fw_row_text:
+    -
+      value: '<p>Tuesday, February 23, 2027 is the last day to renew a 2026 subscription and keep the same seat.</p>'
+      format: fw_basic

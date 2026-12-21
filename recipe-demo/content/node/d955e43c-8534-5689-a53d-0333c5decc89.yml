@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d955e43c-8534-5689-a53d-0333c5decc89
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    b9b08109-f2d8-518b-8fc2-45af953b7257: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Audio-described performance'
+  created:
+    -
+      value: 1795935600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-audio-described-performance-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Oct 9'
+  fw_row_list:
+    -
+      entity: b9b08109-f2d8-518b-8fc2-45af953b7257
+  fw_row_text:
+    -
+      value: '<p>Saturday, October 9, 2027 at 2pm. A describer tells you through a headset what happens on stage.</p>'
+      format: fw_basic

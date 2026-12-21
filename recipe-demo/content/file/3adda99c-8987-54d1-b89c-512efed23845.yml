@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3adda99c-8987-54d1-b89c-512efed23845
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-past-harbor-lights-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-past-harbor-lights-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13272
+  status:
+    -
+      value: true

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7097f246-3c4e-57e4-8938-3ac860325081
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1494e6cb-bbc1-5bb4-9952-0447d1269a27: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'All members'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-all-members
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Feb 16'
+  fw_row_list:
+    -
+      entity: 1494e6cb-bbc1-5bb4-9952-0447d1269a27
+  fw_row_text:
+    -
+      value: '<p>Booking opens Tuesday, February 16, 2027 at 10am for every membership level.</p>'
+      format: fw_basic

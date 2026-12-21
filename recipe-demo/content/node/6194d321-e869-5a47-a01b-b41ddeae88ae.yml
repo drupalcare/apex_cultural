@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6194d321-e869-5a47-a01b-b41ddeae88ae
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+    582a3dfd-daf5-585a-9e10-84b98d0acac3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Benefactor
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-benefactor
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '1,500 dollars a year, Behind the scenes'
+  fw_row_link:
+    -
+      title: 'See membership'
+      options: {  }
+      target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+      uri: 'internal:/membership'
+  fw_row_list:
+    -
+      entity: 582a3dfd-daf5-585a-9e10-84b98d0acac3
+  fw_row_tab:
+    -
+      value: Benefactor
+  fw_row_text:
+    -
+      value: '<p>Everything Patron has, plus a curator-led private view of each exhibition and time in conservation.</p>'
+      format: fw_basic

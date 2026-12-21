@@ -1,0 +1,1399 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    d24e1486-66a1-54c1-801d-20f30b71926a: node
+    4121cabc-558f-5754-a76b-4615fdb3ce04: node
+    07c3536c-391c-5a91-92ed-1fe2d26e6cea: node
+    5d3d0ce9-db49-5211-b049-31429dc6ba9e: node
+    ac6491f8-f875-5ea0-8919-69f15db77577: node
+    917abb3d-dfa5-5986-aece-3931d251d4c8: node
+    16b5a840-0167-57c6-8e7d-416132141683: node
+    adc07c39-1245-5d34-bdfe-f9d5d0494315: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Plan your visit'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-visit
+  path:
+    -
+      alias: /visit-plan-your-visit
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Opening hours, admission, directions and access for the APEX Cultural museum on Harbor Street and Kiln Lane Theater, four minutes apart."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d98e60c2-9f09-5439-99c3-578d32b03461
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Paintings and sculpture at 400 Harbor Street, and theater at 88 Kiln Lane. The two buildings are four minutes apart on foot.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Open Tuesday to Sunday'
+          pb_content_link:
+            -
+              uri: 'internal:#hours'
+              title: 'Check opening hours'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-harbor-street-96d589'
+          pb_content_title:
+            -
+              value: 'See the art, then stay for the play'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd5a6bd0-1078-5271-b6e4-bee493a56a6e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="hours">Hours, admission and getting here</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fbaa9749-3fe0-532e-b119-5a688a5657d8
+          bundle: three_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17dae261-3249-5171-88e4-bd67ed5b9a2e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Monday</dt><dd>Closed</dd><dt>Tuesday to Thursday</dt><dd>10am to 6pm</dd><dt>Friday</dt><dd>10am to 9pm</dd><dt>Saturday and Sunday</dt><dd>10am to 6pm</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Opening hours'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-facts-hours-i1
+          pb_content_middle_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d406a17e-dd4a-5696-948b-0e234327be60
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Adult</dt><dd>16 dollars</dd><dt>Under 18</dt><dd>Free</dd><dt>Members</dt><dd>Free</dd><dt>Fridays after 5pm</dt><dd>Free</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Admission
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-facts-hours-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 373ad1f9-8814-5452-90fd-849f1446b6e6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Museum</dt><dd>400 Harbor Street</dd><dt>Theater</dt><dd>88 Kiln Lane</dd><dt>Train</dt><dd>Harbor Street station</dd><dt>Access line</dt><dd><a href="tel:+12165550168">216-555-0168</a></dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Getting here'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-facts-hours-i3
+          pb_display_3c_anim:
+            -
+              value: slide
+          pb_display_3c_anim_ms:
+            -
+              value: 300
+          pb_display_3c_expand:
+            -
+              value: true
+          pb_display_3c_icn:
+            -
+              value: chevron
+          pb_display_3c_icn_pos:
+            -
+              value: edge
+          pb_display_3c_l_def:
+            -
+              value: open
+          pb_display_3c_l_stk:
+            -
+              value: false
+          pb_display_3c_l_tgl:
+            -
+              value: false
+          pb_display_3c_m_def:
+            -
+              value: open
+          pb_display_3c_m_stk:
+            -
+              value: false
+          pb_display_3c_m_tgl:
+            -
+              value: false
+          pb_display_3c_r_def:
+            -
+              value: open
+          pb_display_3c_r_stk:
+            -
+              value: false
+          pb_display_3c_r_tgl:
+            -
+              value: false
+          pb_display_3c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-three-col pb-sl-three-col--layout hx-sc-features-three-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_three_columns:
+            -
+              value: l4_l4_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82f8c1d6-b6a5-5e6b-9cb2-5e52267a5fb2
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d93676ad-1ced-5d14-99e8-a7dc40ae12a5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 38de5cf6-26dc-59fc-9dc3-b13c42e07df9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Harbor Street station is the nearest train stop. The doors open at 10am, Tuesday to Sunday. Start at the Level 1 desk, where the introductory tours meet on Thursday and Sunday.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Come in at 400 Harbor Street'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7e97d3b7-91c7-5d88-9468-f9c75720394a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-visit-arrive-57807d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Arrive
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: be52ccfe-625c-5946-85b4-3201de0dd902
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 11596c45-4aa0-5b67-b82a-c3502dea47a5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The Paper Room is in the Study Room until February 28, and Weather Systems opens in the North Galleries on March 13. Lunchtime Look, at 1pm from Tuesday to Sunday, is one work in twenty minutes.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Choose a room and take your time'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7d56c5a5-945a-58dd-9623-d5b96d3148db
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-storm-gallery-90299f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Look
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03b7d6ae-6365-5b34-b73b-9cfde1d65f3d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9554e3eb-4e5e-5c40-bd22-b90bf7faebce
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The museum has its own cafe, so lunch does not have to end your day in the galleries. Members take 10 percent off the bill there, and the same in the shop.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Stop for lunch in the cafe'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2dca311f-e24f-5849-b62b-3398abcfcea7
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-visit-cafe-c5929f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Eat
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94efc0a5-ad7a-5e15-9cf6-100e942acc00
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4a2057fa-09ea-5e85-9905-28ceb6474b86
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The theater is four minutes away on foot. The Cherry Orchard opens on March 19, with tickets from 29 dollars. On Fridays the museum stays open until 9pm, and entry is free after 5pm.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Walk over to Kiln Lane'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4b353d59-9753-5cab-a2e0-67cc75b38f68
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-visit-evening-5a43ef'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-visit-steps-day-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Stay for the evening'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Your day in four steps'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--signal hx-sc-tabs-signal'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3cd3d478-1e72-5ba3-b6f3-bcfe7f733325
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae5ba2ef-efa1-5cda-ac68-592336c5e7f2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-visit-walk-a224b5'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-intro-buildings-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5944b00a-2b8f-5690-9d53-1af7b33b2836
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The museum is at 400 Harbor Street, beside the water. It has the galleries, the Study Room, the Learning Studio, the cafe and the shop, and it opens from Tuesday to Sunday at 10am.</p><p>Kiln Lane Theater is at 88 Kiln Lane, and it seats 412. Its box office is open from Tuesday to Saturday, 10am to 6pm, on <a href="tel:+12165550155">216-555-0155</a>.</p><p>Leave the galleries ten minutes before the curtain and you have time to spare.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Harbor Street Building'
+                      options: {  }
+                      target_uuid: d24e1486-66a1-54c1-801d-20f30b71926a
+                      uri: 'internal:/harbor-street-building'
+                  pb_content_link_secondary:
+                    -
+                      title: 'Kiln Lane Theater'
+                      options: {  }
+                      target_uuid: 4121cabc-558f-5754-a76b-4615fdb3ce04
+                      uri: 'internal:/kiln-lane-theater'
+                  pb_content_title:
+                    -
+                      value: 'Two buildings, four minutes apart'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-intro-buildings-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cf27fd3a-bd25-5edf-8dc4-e5752d7a97b1
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 969e0293-5065-54a2-9394-ce4f18e542b1
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Captions, audio description, ASL and relaxed dates.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 07c3536c-391c-5a91-92ed-1fe2d26e6cea
+                      uri: 'internal:/access-services'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/accessible-fill-99dade9c'
+                  pb_content_title:
+                    -
+                      value: 'Access services'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 85270b4f-7812-5e44-88ee-a84a1dd17c24
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Bring a group and see the museum with a guide.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5d3d0ce9-db49-5211-b049-31429dc6ba9e
+                      uri: 'internal:/group-visits-and-tours'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/groups-f2870d32'
+                  pb_content_title:
+                    -
+                      value: 'Group visits and tours'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 449e0090-9e94-5e04-8b2e-4ba7367cf571
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Free drop-in art on Saturday and Sunday mornings.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ac6491f8-f875-5ea0-8919-69f15db77577
+                      uri: 'internal:/families-and-young-people'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/child_care-c1051098'
+                  pb_content_title:
+                    -
+                      value: Families
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5df0ca85-8c7a-5a1f-978f-9dae4c7e9462
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Led visits last 90 minutes. Self-guided is free.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 917abb3d-dfa5-5986-aece-3931d251d4c8
+                      uri: 'internal:/schools-and-educators'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/school-440ef943'
+                  pb_content_title:
+                    -
+                      value: Schools
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e188330-bf70-5804-af59-f2c8230a26ff
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Bags, cameras, coats, food and what to expect.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 16b5a840-0167-57c6-8e7d-416132141683
+                      uri: 'internal:/visitor-guidelines-and-faq'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/help-9b21c2ab'
+                  pb_content_title:
+                    -
+                      value: 'Visitor questions'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 005685c1-8f0a-530e-8f9c-8d43f5154cfd
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Call the switchboard on 216-555-0100, or write.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: adc07c39-1245-5d34-bdfe-f9d5d0494315
+                      uri: 'internal:/contact'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/mail-fe1adf7b'
+                  pb_content_title:
+                    -
+                      value: Contact
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-cards-help-i6
+          pb_content_title:
+            -
+              value: 'Help for your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fb1d948d-4b5a-5e42-b502-d3d7d07aa935
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c149cbb8-4a14-5f35-b48a-9a4299b8ea44
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ask about step-free routes, the Bridge Gallery or a companion seat on <a href="tel:+12165550168">216-555-0168</a>, or read about <a href="/access-services">access services</a>.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-visit-callout-access-i1
+          pb_content_title:
+            -
+              value: 'Call the access line before you come'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: info
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--alert-docket hx-sc-band-alert-docket'
+          pb_display_show_close_button:
+            -
+              value: true
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

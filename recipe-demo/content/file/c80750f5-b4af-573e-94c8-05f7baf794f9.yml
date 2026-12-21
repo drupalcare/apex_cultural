@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c80750f5-b4af-573e-94c8-05f7baf794f9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-past-enemy-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-past-enemy-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14078
+  status:
+    -
+      value: true

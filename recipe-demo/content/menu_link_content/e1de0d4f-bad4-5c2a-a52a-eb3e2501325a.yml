@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: e1de0d4f-bad4-5c2a-a52a-eb3e2501325a
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    a9cfc6b6-f18a-5d0e-8667-52a9284b8798: menu_link_content
+    5d3d0ce9-db49-5211-b049-31429dc6ba9e: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Group visits and tours'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 5d3d0ce9-db49-5211-b049-31429dc6ba9e
+      uri: 'internal:/group-visits-and-tours'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 6
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:a9cfc6b6-f18a-5d0e-8667-52a9284b8798'
+  revision_translation_affected:
+    -
+      value: true

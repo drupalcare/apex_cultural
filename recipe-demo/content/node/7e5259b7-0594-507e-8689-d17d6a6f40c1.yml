@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7e5259b7-0594-507e-8689-d17d6a6f40c1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2fbb07d8-0be8-5ed4-a9ef-08199c537e57: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Captioned performance'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-captioned-performance-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Nov 11'
+  fw_row_list:
+    -
+      entity: 2fbb07d8-0be8-5ed4-a9ef-08199c537e57
+  fw_row_text:
+    -
+      value: '<p>Thursday, November 11, 2027 at 7:30pm. Every word is on a screen above the stage.</p>'
+      format: fw_basic

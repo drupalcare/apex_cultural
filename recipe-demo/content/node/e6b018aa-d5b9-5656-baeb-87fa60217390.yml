@@ -1,0 +1,704 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e6b018aa-d5b9-5656-baeb-87fa60217390
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    b8d6dffe-3650-54be-9957-c930974d6ec2: file
+    84ffdb8a-af71-5a7d-8264-de42965e5cc8: node
+    25a6848b-969a-52c9-9d43-162f5a9b4bf5: node
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+    cfa17ece-123b-51ef-98a2-1d9d11ea1db8: node
+    a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sketchbook 1928'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sketchbook-1928
+  path:
+    -
+      alias: /collection/sketchbook-1928
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'An open sketchbook with drawings'
+      title: ''
+      width: 1600
+      height: 2133
+      entity: b8d6dffe-3650-54be-9957-c930974d6ec2
+  apex_resource_type:
+    -
+      value: other
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e092ca19-f9c7-5d1a-b9b4-450e2905c37a
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3023fb4e-d670-52ef-913c-a5fa2a817a2e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Drawing</p><h2>A storm, a leaf at a time</h2><p>Ellen Marsh Cutler, 41 leaves, 1928</p><p>Forty-one leaves of pencil, mostly of clouds, drawn from a boat on the lake in 1928. The pages wobble where her own boat moved.</p><p>A year later she painted Squall Line over Fairport. You can see the storm's edge in the sketchbook before it is anywhere else.</p><p>The book is kept in the vault and opens only for shows. Cutler: Sketchbooks showed it one leaf at a time, from September 2026 to January 2027.</p>"
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read The Varnish Question'
+                      options: {  }
+                      target_uuid: 84ffdb8a-af71-5a7d-8264-de42965e5cc8
+                      uri: 'internal:/stories/the-varnish-question'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-intro-work-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c6652399-4102-5263-a8cc-abb58b696e3e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-5267ec'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-intro-work-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e4f61112-f8aa-5079-8b7c-042a15af5973
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>About this object</h2><dl><dt>Maker</dt><dd>Ellen Marsh Cutler</dd><dt>Date</dt><dd>1928</dd><dt>Material</dt><dd>Pencil on paper, 41 leaves</dd><dt>Credit</dt><dd>Museum collection</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d365d770-d984-5135-8129-f575ca201a2b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h3>See the painting</h3>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Squall Line over Fairport, in Weather Systems from March 13'
+              options: {  }
+              target_uuid: 25a6848b-969a-52c9-9d43-162f5a9b4bf5
+              uri: 'internal:/events/weather-systems'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a6aaf5a-6308-5e98-8dd0-7758da3db2fa
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7bce074f-dd90-51d8-a44f-a3460e35b9de
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Six small clouds, numbered.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-1-76a86d'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 3'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1d58ce7-9a61-57f8-ba59-e3b10c43d6d7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A sailboat drawn from another boat.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-2-5c1264'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 12'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f08b3ae-e7f6-5cc3-8cad-80097faaff9f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Rain on one side of the page.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-3-a0abf4'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 19'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 51e6113a-f220-5e70-9ce0-172ceadd1e0f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The edge of a cloud, traced once.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-4-a8e15c'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 27'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5cc3f92e-04a9-559e-91e0-290af2dd825a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A harbor lamp, with the time in the margin.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-5-aaec22'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 33'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7e99f034-a113-5473-8f57-8707c181b369
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A horizon line and a note about the weather.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-1928-detail-6-1d98b6'
+                  pb_content_title:
+                    -
+                      value: 'Leaf 41'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sketchbook-1928-gallery-details-i6
+          pb_content_title:
+            -
+              value: 'Look closer'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__768
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-swatch hx-sc-band-carousel-swatch'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eaf424ad-5998-5a34-863a-92a8202e4320
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the collection</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The collection'
+              options: {  }
+              target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+              uri: 'internal:/collection-art-and-artists'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5fcac53b-2c80-5a10-ba98-a29670ad8e88
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 906b49cf-dec1-5309-b48b-5122cd22b59c
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: cfa17ece-123b-51ef-98a2-1d9d11ea1db8
+                      uri: 'internal:/collection/harbor-mouth'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-harbor-mouth-69b1d3'
+                  pb_content_title:
+                    -
+                      value: 'Harbor Mouth: Kenji Aro, silver print, 2019'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4b9b124c-fc28-57ca-8967-e86ccb6e33d8
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-no-2-e2f96a'
+                  pb_content_title:
+                    -
+                      value: 'Iron Season No. 2: Nnenna Achebe, welded steel, 1986'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+  apex_summary:
+    -
+      value: 'Ellen Marsh Cutler, 41 leaves, 1928'
+  field_meta_tags:
+    -
+      value: '{"description":"Ellen Marsh Cutler\u0027s 1928 sketchbook, forty-one leaves of clouds drawn from a boat, in the museum collection. The storm in it became a painting a year later."}'

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7ec0de38-415c-5a45-9686-dfbf8b364786
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-dido-and-aeneas-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-dido-and-aeneas-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15727
+  status:
+    -
+      value: true

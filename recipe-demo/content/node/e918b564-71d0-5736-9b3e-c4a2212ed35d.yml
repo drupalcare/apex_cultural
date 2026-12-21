@@ -1,0 +1,2249 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e918b564-71d0-5736-9b3e-c4a2212ed35d
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    25a6848b-969a-52c9-9d43-162f5a9b4bf5: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+    ac6491f8-f875-5ea0-8919-69f15db77577: node
+    917abb3d-dfa5-5986-aece-3931d251d4c8: node
+    faed1282-7aeb-534b-a4fe-f1fc41669c63: node
+    d3b1013f-19ed-5cc9-9b40-b5671a50e4f6: node
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Cultural'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-home
+  path:
+    -
+      alias: /home
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Cultural is a museum and theater on the Eastport harbor: exhibitions, plays, family workshops, opening hours and tickets."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7839434-8556-52bd-bb04-dd9baad56a31
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_title:
+            -
+              value: "What's On"
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9bf0dc0d-111b-5934-8fbd-17a2ed4287a5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_link_section_url:
+                    -
+                      title: Today
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-dates-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dbca1126-cf39-59f5-a3d4-93493af2f73c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_link_section_url:
+                    -
+                      title: 'This weekend'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-dates-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 26ac32b7-850a-5fba-a9d8-560e1fb551a3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_link_section_url:
+                    -
+                      title: 'Next 7 days'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-dates-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65468126-a5aa-59d2-af10-6fd4337202b7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_link_section_url:
+                    -
+                      title: 'Next 30 days'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-dates-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a747820-79ea-58b3-a771-d69b36e6fe85
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_link_section_url:
+                    -
+                      title: 'Choose dates'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-dates-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b715cb19-9c3b-51e4-af55-a3c33304c430
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a477bf1a-ce92-5851-a169-70679216bee1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>The Harbor Street elevator reaches Level 3, and the Bridge Gallery is 22 steps further, across the service road. Call <a href="tel:+12165550168">216-555-0168</a> before you travel.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-callout-closure-i1
+          pb_content_title:
+            -
+              value: 'The Bridge Gallery has no working elevator'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: warning
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--alert-docket hx-sc-band-alert-docket'
+          pb_display_show_close_button:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 571cb012-7eca-5c68-8b80-6bbfcc0cefaa
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 198dcb7a-03ff-5d15-9c9d-8246d285d90b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>Opens March 13</p><h1>Weather Systems</h1><p>Painting the Great Lakes, 1870 to Now</p><p>March 13 to July 18, 2027, North Galleries, Level 2.</p><p>Ninety paintings that treat the lakes as one unruly subject. From 16 dollars, members and under-18s free.</p><p><b>90</b> paintings</p><p><b>11</b> lenders</p>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Book tickets'
+                      options: {  }
+                      target_uuid: 25a6848b-969a-52c9-9d43-162f5a9b4bf5
+                      uri: 'internal:/events/weather-systems'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-hero-weather-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6666ab1e-7d56-5852-8181-9385384ed9fa
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-weather-systems-033227'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-hero-weather-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7452097-3051-55eb-b7ae-3d463244a5b1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>After Ellen Marsh Cutler, <i>Squall Line over Fairport</i>, 1929</p>'
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-hero-weather-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 28395627-2d44-532d-9ed2-d30d54759a97
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>Now and next</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: "What's On"
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f499e5c0-95c0-5dc4-9a78-61f2f2a9cf15
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7b17c363-a629-59fa-98fb-5d5e10c71a96
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1d795283-a433-522f-a97a-1c8f45ee3072
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Works on paper from the vault. On now, to February 28, 2027, Study Room, free.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-paper-room-a4bfb5'
+                          pb_content_title:
+                            -
+                              value: 'The Paper Room'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-gallery-next-2-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7948d15a-a0f4-5cd2-a396-115e3f06ab7a
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fcd8bfa0-181f-5ef7-b5d5-f544bd780848
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>April 3 to September 5, 2027, Bridge Gallery.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-iron-season-6b66bb'
+                          pb_content_title:
+                            -
+                              value: 'Nnenna Achebe: Iron Season'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-gallery-next-2-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 98fb77b4-db51-5bdb-a721-81384ae6d3b3
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 57cea30a-d50c-57d8-b026-96925b5a87d0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>May 15 to October 10, 2027, Photography Gallery.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-long-exposure-fe4a97'
+                          pb_content_title:
+                            -
+                              value: 'Kenji Aro: Long Exposure'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-gallery-next-2-i3-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b35220dc-6280-533d-9e40-25140b5fe249
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 64f494b6-7d47-5cdb-a2d8-20a0e3bfaec4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>March 19 to April 25, 2027, Kiln Lane Theater.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:drawing-c7c874f4-727d4d'
+                          pb_content_title:
+                            -
+                              value: 'The Cherry Orchard'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-gallery-next-2-i4-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6a7c9a39-d8e0-5c10-bb03-ffb79a4861e4
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c5425cc3-be2e-5970-8e8f-7ddd1b5588dd
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>A world premiere. May 7 to June 13, 2027, Kiln Lane Theater.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-hurricane-season-c79f9b'
+                          pb_content_title:
+                            -
+                              value: 'Hurricane Season'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-gallery-next-2-i5-i1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: play
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-tide hx-sc-band-slideshow-tide'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 9000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bbfb6d1e-ceb9-5cee-b7e9-628b540bdf3b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p><a href="/what-s-on">All events</a></p><p>It is a quiet stretch: The Paper Room is open until February 28, the North Galleries reopen on March 13, and the theater is dark until March 19.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'This week'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e9bff18b-87da-50dd-824f-a7037b0c462b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8f0ca8a1-f8aa-5083-8743-869f5ab22b26
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-guided-tour-39583c'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-week-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03c4fc34-0876-523e-b5be-6829011f8324
+                  bundle: views_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_views:
+                    -
+                      target_id: fw_rows_week
+                      display_id: block_main
+                      data: ''
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-week-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 75d112ae-900d-552d-acbd-dda334f90c8c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>Plan your visit</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Plan your visit'
+              options: {  }
+              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+              uri: 'internal:/visit-plan-your-visit'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2e38aa60-7022-5e61-86b1-5bc296350bca
+          bundle: three_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c14fa64-296b-56a5-b57a-1de4ac48ac27
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Monday</dt><dd>Closed</dd><dt>Tuesday to Thursday</dt><dd>10am to 6pm</dd><dt>Friday</dt><dd>10am to 9pm</dd><dt>Saturday and Sunday</dt><dd>10am to 6pm</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Opening hours'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-facts-visit-2-i1
+          pb_content_middle_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d0d2d4a-bb2c-5c37-aab1-dba46eafd4f5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Adult</dt><dd>16 dollars</dd><dt>Under 18</dt><dd>Free</dd><dt>Members</dt><dd>Free</dd><dt>Fridays after 5pm</dt><dd>Free</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Admission
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-facts-visit-2-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3dfae5ca-acad-5cee-a622-e930a3cee030
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Museum</dt><dd>400 Harbor Street</dd><dt>Theater</dt><dd>88 Kiln Lane</dd><dt>Train</dt><dd>Harbor Street station</dd><dt>Access line</dt><dd><a href="tel:+12165550168">216-555-0168</a></dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Getting here'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-facts-visit-2-i3
+          pb_display_3c_anim:
+            -
+              value: slide
+          pb_display_3c_anim_ms:
+            -
+              value: 300
+          pb_display_3c_expand:
+            -
+              value: true
+          pb_display_3c_icn:
+            -
+              value: chevron
+          pb_display_3c_icn_pos:
+            -
+              value: edge
+          pb_display_3c_l_def:
+            -
+              value: open
+          pb_display_3c_l_stk:
+            -
+              value: false
+          pb_display_3c_l_tgl:
+            -
+              value: false
+          pb_display_3c_m_def:
+            -
+              value: open
+          pb_display_3c_m_stk:
+            -
+              value: false
+          pb_display_3c_m_tgl:
+            -
+              value: false
+          pb_display_3c_r_def:
+            -
+              value: open
+          pb_display_3c_r_stk:
+            -
+              value: false
+          pb_display_3c_r_tgl:
+            -
+              value: false
+          pb_display_3c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-three-col pb-sl-three-col--layout hx-sc-features-three-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_three_columns:
+            -
+              value: l4_l4_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2cffda0b-98d2-5829-b1ba-2fc5f34cfeac
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>From the collection</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Browse the collection'
+              options: {  }
+              target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+              uri: 'internal:/collection-art-and-artists'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 116277bf-c1f8-55f2-9441-303e77b9111f
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_3dcar_lheight:
+            -
+              value: '550'
+          pb_content_3dcar_sheight:
+            -
+              value: '400'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 64b79dd9-2e5d-5c35-b106-a2d34d35b703
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>c. 1908 <em>Kiln Lane Iron Works, painted pine</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ships-knee-803eef'
+                  pb_content_title:
+                    -
+                      value: 'Ship’s knee pattern'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4af5f7fc-3e6b-5fbb-bf3d-35266a47ae8b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>1986 <em>Nnenna Achebe, welded steel</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:drawing-78b5ae1c-f6f069'
+                  pb_content_title:
+                    -
+                      value: 'Iron Season No. 2'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4fc94252-c1c0-5f39-9b56-a850f84f66a2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>2019 <em>Kenji Aro, silver print</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-harbor-mouth-ad8cdd'
+                  pb_content_title:
+                    -
+                      value: 'Harbor Mouth'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07196347-45c0-59a6-a0b7-dc02aaa03272
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>c. 1910 <em>Maker unrecorded, black ash</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-ash-basket-4390df'
+                  pb_content_title:
+                    -
+                      value: 'Ash splint basket'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 89c6791e-195a-5069-aec8-bed106862c89
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>1928 <em>Ellen Marsh Cutler, 41 leaves</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-sketchbook-0dfb6d'
+                  pb_content_title:
+                    -
+                      value: Sketchbook
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df4d2a30-e370-54bd-a4a8-c8efa4cfc81a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>c. 1909 <em>Gray whale, bone</em></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-whale-vertebra-6472c5'
+                  pb_content_title:
+                    -
+                      value: 'Whale vertebra'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-gallery-collection-2-i6
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__992
+          pb_display_3d_car_style:
+            -
+              value: ring
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel-3d pb-sl-carousel-3d--salon hx-sc-gallery-carousel-three-d-salon'
+          pb_display_width:
+            -
+              value: pb__pmw_500
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 079f1306-0d36-55ae-baa0-120a91059f94
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>For families and schools</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 469c7681-fb3f-52b6-9cdb-c4c7a91b86b4
+          bundle: 3d_flip_box_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_3d_box_back:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86e4fc97-77a4-5873-9923-4532dee5a3eb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>10:30am to 12:30pm, drop in to the Learning Studio. Free, no booking, ages 3 and up.</p><p>Paint, paper and aprons are ready on the table. Children need an adult with them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Families and young people'
+                      options: {  }
+                      target_uuid: ac6491f8-f875-5ea0-8919-69f15db77577
+                      uri: 'internal:/families-and-young-people'
+                  pb_content_title:
+                    -
+                      value: 'Every Saturday and Sunday'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-families-i2
+          pb_content_3d_box_front:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b89c5058-f4b3-5d47-ab61-eb0900801bf7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-learning-studio-738d9e'
+                  pb_content_title:
+                    -
+                      value: 'Make something with an artist'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-families-i1
+          pb_display_3d_height:
+            -
+              value: 420
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--3d-flip-box-cube hx-sc-band-three-d-flip-box-cube'
+          pb_display_flip_xy:
+            -
+              value: flip_y
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6e237286-ca80-5ff8-bc6b-f2d233a5a221
+          bundle: 3d_flip_box_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_3d_box_back:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b347db37-bd87-5b5a-aefc-008a75e69c95
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>That is a led visit. A self-guided visit is free.</p><p>If the cost of the bus is what is stopping you, we will pay for it.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Schools and educators'
+                      options: {  }
+                      target_uuid: 917abb3d-dfa5-5986-aece-3931d251d4c8
+                      uri: 'internal:/schools-and-educators'
+                  pb_content_title:
+                    -
+                      value: '90 minutes, 90 dollars a class'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-schools-i2
+          pb_content_3d_box_front:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2aac0ae4-677e-546f-a1ee-43adbf1ae607
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-school-visit-b8960c'
+                  pb_content_title:
+                    -
+                      value: 'Bring the whole class'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-schools-i1
+          pb_display_3d_height:
+            -
+              value: 420
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--3d-flip-box-cube hx-sc-band-three-d-flip-box-cube'
+          pb_display_flip_xy:
+            -
+              value: flip_y
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 52339e8c-bc99-54cc-993c-edd7da4b644c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>Stories</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+              uri: 'internal:/stories-magazine'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6ca9a0bd-3d9e-5205-b16d-14f600fcc4ae
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fbec9aed-5aab-5009-a0ef-8ab6215e3be7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h3>How a Cherry Orchard Gets Built</h3><p>Six weeks in the theater scene shop, from bare flats to a stage full of blossom.</p><p>By Esther Vane, 2 minutes</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Continue reading'
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-feature-stories-lead-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 24d38950-635d-5a87-a5e6-06ae369ef164
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-scene-shop-a94753'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-feature-stories-lead-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe7ea575-304c-5532-8ca0-f44097c829a8
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: adbb4fc0-0450-51f1-9723-4c13a048d6da
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/the-varnish-question">The Varnish Question</a></h3><p>What forty years of varnish hid in Squall Line over Fairport.</p><p>By Halina Brodsky, 3 minutes</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-stories-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7ebbda2e-c962-5cc0-8691-8d835d03acb2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/welding-at-night">Nnenna Achebe on Welding at Night</a></h3><p>An interview in the Kiln Lane foundry.</p><p>By Rosa Delgado-Fenn, 4 minutes</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-links-stories-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: daa31a91-fe3c-5ef5-8db4-00814550811a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>Join from 75 dollars a year. Five visits pay for it.</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Membership
+              options: {  }
+              target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+              uri: 'internal:/membership'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 40675c4d-2dad-56b8-b961-d04a51b06407
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a50d0a2e-8db7-5e84-bf11-5cd9eac2d1e2
+                  bundle: views_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_views:
+                    -
+                      target_id: fw_tabs_membership
+                      display_id: block_main
+                      data: ''
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-tabs-membership-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c9bdc5d7-5afd-5f6c-8c68-9b110385ee54
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-member-desk-dcb712'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-tabs-membership-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a10d9576-cd77-5109-9734-11e28bc9bd98
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 44969cfe-cd23-567c-9e05-a4df65e6a12d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="em">What is on, monthly</h2><p>Exhibition openings, on-sale dates and free events, in one email on the first Tuesday of the month.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-monthly-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5086ef9d-abc4-506c-9b08-33980e14516d
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_webform:
+                    -
+                      target_id: fw_monthly
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-monthly-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 81557b3d-8228-5091-bba7-00d08d02de84
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>This is a demo, so the form sends nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-monthly-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: afaf7e46-0bb1-5067-add7-3f3e9dce95af
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>Members and public arts grants pay for what you see here.</p><dl><dt>Exhibitions</dt><dd>Patrons and Benefactors</dd><dt>Learning and access</dt><dd>Member gifts</dd><dt>School buses</dt><dd>Public arts grants</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who makes this possible'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-monthly-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,725 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bf8de2a2-0308-532c-9d24-532b8b2f0688
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    ef6e3206-92db-5b06-8c1d-400a908a3680: file
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+    a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4: node
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+    faed1282-7aeb-534b-a4fe-f1fc41669c63: node
+    ff5696fc-68f1-5c4e-84c0-afb62b848fe6: node
+    9c6d93a7-e44d-52cd-83c1-789798a14dcd: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nnenna Achebe'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-person
+  path:
+    -
+      alias: /people/nnenna-achebe
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Nnenna Achebe in her foundry, goggles on her hair, beside a red and blue steel sculpture'
+      title: ''
+      width: 1600
+      height: 1440
+      entity: ef6e3206-92db-5b06-8c1d-400a908a3680
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 604ae24b-b2a9-5814-957d-6bce7328b4a4
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b167314d-2db2-5592-96ca-7f8ceeea2b19
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-foundry-7a58d8'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-intro-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0a4d7c8-3607-57b0-8477-2698fd0b821d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Nnenna Achebe makes steel look as if it changed its mind. Her plates lean, fold and stop in the air, and they hold each other up.</p><p>She has worked in the Kiln Lane foundry since the 1980s, mostly at night, when the torch is the only light in the room. Iron Season No. 2, from 1986, is in the museum collection.</p><p>Her new exhibition, Iron Season, is in the Bridge Gallery from April 3 to September 5, 2027.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See Iron Season'
+                      options: {  }
+                      target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                      uri: 'internal:/events/iron-season'
+                  pb_content_link_secondary:
+                    -
+                      title: 'Iron Season No. 2'
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_content_title:
+                    -
+                      value: Sculptor
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-intro-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89b9cb1a-b9bd-520b-b46b-d4e94482a7f2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Six works in steel</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The collection'
+              options: {  }
+              target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+              uri: 'internal:/collection-art-and-artists'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 24e6d6b8-ae50-5046-8061-74e1caa5d7cb
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d92b048e-9c4e-562e-a396-797a067b9404
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Welded steel, 1994</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-slipway-380e2d'
+                  pb_content_title:
+                    -
+                      value: Slipway
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11770d8f-581d-5ad3-beef-155a970fad57
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Painted steel, 2003</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-low-tide-2bf747'
+                  pb_content_title:
+                    -
+                      value: 'Low Tide'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9125ed38-eeb1-5c01-91e2-58d74c170b56
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Welded steel, 1986</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-iron-season-no-2-wide-8385cd'
+                  pb_content_title:
+                    -
+                      value: 'Iron Season No. 2'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eea70073-bbc8-5be8-8a89-00e342b82c24
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Welded steel, 2011</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-bollard-f90ca7'
+                  pb_content_title:
+                    -
+                      value: Bollard
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 394272b8-64ed-5760-84a3-5b2580dc9fa3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Welded steel, 2019</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-keel-ad9057'
+                  pb_content_title:
+                    -
+                      value: Keel
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9483bb0f-fbca-52a2-8e81-b6278fe56c31
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Steel and brass, 2026</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-achebe-night-shift-c0fc34'
+                  pb_content_title:
+                    -
+                      value: 'Night Shift'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-gallery-works-2-i6
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: true
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__768
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--shelf hx-sc-gallery-carousel-shelf'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eb76935d-85bd-5fcf-8df0-c460108f133b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>In daylight you see the steel. At night you only see the join, and the join is the whole drawing.</p>Nnenna Achebe, on welding at night</blockquote>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ff5a8104-6e0b-5d3e-984f-5c1ee4f001b9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Read and see more</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+              uri: 'internal:/stories-magazine'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 50e80aab-bd65-59b5-8864-be9880030b48
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 05e92b86-52f4-5ce6-986a-6640ef6303a0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nnenna Achebe on Welding at Night'
+                      options: {  }
+                      target_uuid: ff5696fc-68f1-5c4e-84c0-afb62b848fe6
+                      uri: 'internal:/stories/welding-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-links-stories-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 91119275-16ec-5496-8d5f-2816839b52e4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Iron Season: dates and tickets'
+                      options: {  }
+                      target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                      uri: 'internal:/events/iron-season'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-links-stories-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e12bccf8-868a-5858-a6a4-4fd375d0b2f4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All artists and company'
+                      options: {  }
+                      target_uuid: 9c6d93a7-e44d-52cd-83c1-789798a14dcd
+                      uri: 'internal:/artists-curators-and-company'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-links-stories-2-i3
+  apex_summary:
+    -
+      value: 'Nnenna Achebe makes steel look as if it changed its mind. Her plates lean, fold and stop in the air, and they hold each other up.'
+  field_meta_tags:
+    -
+      value: '{"description":"Nnenna Achebe is a sculptor who welds steel at night in the Kiln Lane foundry. See six of her works and her 2027 exhibition."}'

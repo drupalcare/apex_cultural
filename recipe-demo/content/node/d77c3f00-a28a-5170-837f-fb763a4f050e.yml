@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d77c3f00-a28a-5170-837f-fb763a4f050e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8b51f05d-b25f-5745-ac5c-da5a135af86f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Paint the Weather'
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-paint-the-weather
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '10:30'
+  fw_row_kicker:
+    -
+      value: 'Families, free'
+  fw_row_label:
+    -
+      value: 'Saturday and Sunday'
+  fw_row_list:
+    -
+      entity: 8b51f05d-b25f-5745-ac5c-da5a135af86f
+  fw_row_text:
+    -
+      value: '<p>Two hours in the Learning Studio with an artist. Paint, paper and aprons are on the table.</p><p><a href="/events/paint-the-weather">Dates</a></p>'
+      format: fw_basic

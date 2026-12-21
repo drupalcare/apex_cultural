@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 955ebd16-4b55-5ee5-889d-f2bc9b1269b2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a45db86a-3da9-57a1-8561-4fab4ae63c92: file
+    7ac8a540-cd07-5547-823c-7b0fa2d42fd4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Bone, Ash and Iron'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-bone-ash-and-iron
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Objects from the collection on a shelf'
+      title: ''
+      width: 1600
+      height: 686
+      entity: a45db86a-3da9-57a1-8561-4fab4ae63c92
+  fw_row_kicker:
+    -
+      value: 'Apr 18 to Aug 30, 2026'
+  fw_row_label:
+    -
+      value: Exhibition
+  fw_row_list:
+    -
+      entity: 7ac8a540-cd07-5547-823c-7b0fa2d42fd4
+  fw_row_text:
+    -
+      value: '<p>A whale vertebra, a splint basket and a foundry pattern: the collection sorted by what it is made of.</p>'
+      format: fw_basic

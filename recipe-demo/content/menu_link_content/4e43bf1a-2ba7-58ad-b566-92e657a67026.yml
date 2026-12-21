@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 4e43bf1a-2ba7-58ad-b566-92e657a67026
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    6ba1aef0-2fe5-5e2a-a131-ea437402a128: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Learn
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M479-120 189-279v-240L40-600l439-240 441 240v317h-60v-282l-91 46v240L479-120Zm0-308 315-172-315-169-313 169 313 172Zm0 240 230-127v-168L479-360 249-485v170l230 127Zm1-240Zm-1 74Zm0 0Z"/></svg>'
+          position: before
+      target_uuid: 6ba1aef0-2fe5-5e2a-a131-ea437402a128
+      uri: 'internal:/learn'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 9
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

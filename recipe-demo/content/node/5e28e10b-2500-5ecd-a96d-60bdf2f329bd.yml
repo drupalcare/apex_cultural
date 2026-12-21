@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5e28e10b-2500-5ecd-a96d-60bdf2f329bd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2454a13e-bfa9-55de-ab1a-2be3f84b6881: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Relaxed performance'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-relaxed-performance
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Apr 24'
+  fw_row_list:
+    -
+      entity: 2454a13e-bfa9-55de-ab1a-2be3f84b6881
+  fw_row_text:
+    -
+      value: '<p>Saturday, April 24, 2027 at 2pm. The lights stay up a little, and you can come and go.</p>'
+      format: fw_basic

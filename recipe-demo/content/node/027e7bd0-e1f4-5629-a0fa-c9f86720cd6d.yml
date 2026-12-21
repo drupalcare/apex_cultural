@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 027e7bd0-e1f4-5629-a0fa-c9f86720cd6d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1494e6cb-bbc1-5bb4-9952-0447d1269a27: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Patrons and Benefactors'
+  created:
+    -
+      value: 1796022000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-patrons-and-benefactors
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Feb 9'
+  fw_row_list:
+    -
+      entity: 1494e6cb-bbc1-5bb4-9952-0447d1269a27
+  fw_row_text:
+    -
+      value: '<p>Booking opens Tuesday, February 9, 2027 at 10am for Patron and Benefactor members, online and by phone.</p>'
+      format: fw_basic

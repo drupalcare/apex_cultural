@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6b30f4df-f3d9-5016-9df9-ddf029e398a8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-learning-studio-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-learning-studio-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24673
+  status:
+    -
+      value: true

@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: c4b0a14c-ab30-54c2-842f-71802ee497d3
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    a92afe06-97c7-5c25-9c62-f99030cccc12: menu_link_content
+    6d669e89-de0e-5d67-8737-29c630d73ab5: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Careers
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 6d669e89-de0e-5d67-8737-29c630d73ab5
+      uri: 'internal:/careers-and-opportunities'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 18
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:a92afe06-97c7-5c25-9c62-f99030cccc12'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5c4ff031-f204-559a-becb-3fd20d8977c1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    65711e4a-f667-5bd4-bd15-09012c28c2d8: node
+    0139fbb4-2db7-5862-b2ac-20326759da5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Every word on a screen above the stage'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-every-word-on-a-screen-above-the-stage
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'March 25 Thursday, 7:30pm, Theater, from 29 dollars'
+  fw_row_link:
+    -
+      title: 'Captioned Cherry Orchard'
+      options: {  }
+      target_uuid: 65711e4a-f667-5bd4-bd15-09012c28c2d8
+      uri: 'internal:/events/the-cherry-orchard'
+  fw_row_list:
+    -
+      entity: 0139fbb4-2db7-5862-b2ac-20326759da5d
+  fw_row_tab:
+    -
+      value: 'Captioned Cherry Orchard'
+  fw_row_text:
+    -
+      value: '<p>Kiln Lane Theater. Same cast and same set, with captions throughout. Companion seats are free; call 216-555-0168 to book one.</p>'
+      format: fw_basic

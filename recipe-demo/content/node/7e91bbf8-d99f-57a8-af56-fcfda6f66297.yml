@@ -1,0 +1,230 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7e91bbf8-d99f-57a8-af56-fcfda6f66297
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX Cultural cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b857bac7-c5cf-5210-bd57-2a6664928364
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0446d27f-a3b3-5c1a-a3c5-f2c7e9feaa4c
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5fa6fe12-c45c-5ca0-8611-d548af0e0a84
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Every exhibition, play, concert, talk and workshop at APEX Cultural, with dates, rooms, prices and access performances in one list.'
+                  pb_content_link_section_url:
+                    -
+                      title: "What's On"
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f2481119-bfd1-527b-977e-f49610dca7cd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Opening hours, admission, directions and access for the APEX Cultural museum on Harbor Street and Kiln Lane Theater, four minutes apart.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+                      uri: 'internal:/visit-plan-your-visit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae3c625e-3e30-50ab-a0b3-8b4c8c35d3b7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Paintings, sculpture, photographs and working objects from the Eastport harbor: browse six works from the APEX Cultural collection.'
+                  pb_content_link_section_url:
+                    -
+                      title: Collection
+                      options: {  }
+                      target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+                      uri: 'internal:/collection-art-and-artists'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 126a8385-1d7d-570f-99b0-8c01b81964db
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Type a word or two and see every page of the site that matches.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/search'
+                      title: Search
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

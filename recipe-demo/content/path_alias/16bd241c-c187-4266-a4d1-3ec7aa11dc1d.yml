@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 16bd241c-c187-4266-a4d1-3ec7aa11dc1d
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_monthly
+  alias:
+    -
+      value: /form/fw-monthly
+  status:
+    -
+      value: true

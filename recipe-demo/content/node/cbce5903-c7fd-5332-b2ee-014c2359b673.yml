@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cbce5903-c7fd-5332-b2ee-014c2359b673
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8b51f05d-b25f-5745-ac5c-da5a135af86f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Captioned Cherry Orchard'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-captioned-cherry-orchard
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Mar 25'
+  fw_row_kicker:
+    -
+      value: Theater
+  fw_row_label:
+    -
+      value: 'Thursday, 7:30pm'
+  fw_row_list:
+    -
+      entity: 8b51f05d-b25f-5745-ac5c-da5a135af86f
+  fw_row_text:
+    -
+      value: '<p>Every word on a screen above the stage at Kiln Lane Theater. Tickets from 29 dollars.</p><p><a href="/events/the-cherry-orchard">Dates</a></p>'
+      format: fw_basic

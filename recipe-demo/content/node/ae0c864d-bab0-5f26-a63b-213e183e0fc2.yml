@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ae0c864d-bab0-5f26-a63b-213e183e0fc2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    29931c65-9f98-5bf2-8277-d588dd86b47f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Introductory tours'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-introductory-tours
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Sunday
+  fw_row_kicker:
+    -
+      value: 'Tour, free'
+  fw_row_list:
+    -
+      entity: 29931c65-9f98-5bf2-8277-d588dd86b47f
+  fw_row_text:
+    -
+      value: '<p>Tours at 11:30am and 3pm from the Level 1 desk. The family drop-in runs 10:30am to 12:30pm too.</p>'
+      format: fw_basic

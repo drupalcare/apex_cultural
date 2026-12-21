@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ece30872-1a13-5c59-88bd-2e3d97f62339
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-story-conservation-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-story-conservation-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18666
+  status:
+    -
+      value: true

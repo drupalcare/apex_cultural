@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ffe988b9-16ca-5452-a4a7-d66f0b7424a1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-theater-stalls-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-theater-stalls-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 39196
+  status:
+    -
+      value: true

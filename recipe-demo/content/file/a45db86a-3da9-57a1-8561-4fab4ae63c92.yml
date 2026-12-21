@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a45db86a-3da9-57a1-8561-4fab4ae63c92
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-collection-objects-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-collection-objects-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16732
+  status:
+    -
+      value: true

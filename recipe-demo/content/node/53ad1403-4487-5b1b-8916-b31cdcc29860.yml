@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 53ad1403-4487-5b1b-8916-b31cdcc29860
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1494e6cb-bbc1-5bb4-9952-0447d1269a27: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'General sale'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-general-sale
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Mar 2'
+  fw_row_list:
+    -
+      entity: 1494e6cb-bbc1-5bb4-9952-0447d1269a27
+  fw_row_text:
+    -
+      value: '<p>Season packages, and single tickets for the first three productions, go on sale to everyone on Tuesday, March 2, 2027 at 10am.</p>'
+      format: fw_basic

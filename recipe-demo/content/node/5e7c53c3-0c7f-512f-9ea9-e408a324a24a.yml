@@ -1,0 +1,1151 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    7135110a-6c61-5cd7-bc5d-9743306d5fa1: file
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    e3a28e69-a1c7-5ac4-98dc-595d80a308f7: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    67439326-c207-5951-9b0e-81097aa48746: node
+    adc07c39-1245-5d34-bdfe-f9d5d0494315: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Membership
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-membership
+  path:
+    -
+      alias: /membership
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Visitors look at lake paintings and a red steel sculpture'
+      title: ''
+      width: 1600
+      height: 640
+      entity: 7135110a-6c61-5cd7-bc5d-9743306d5fa1
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 86b27754-b4d3-5cca-bd1c-b559cc13e2f8
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Free museum entry all year, member previews, and 10 percent off in the shop and the cafe.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'From 75 dollars a year'
+          pb_content_link:
+            -
+              uri: 'internal:#levels'
+              title: 'Choose a level'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_cultural:cultural-member-desk-bab521'
+          pb_content_title:
+            -
+              value: 'Five visits pay for it'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e94945bc-e9b6-5de0-89d1-b6dcd09e0ea9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="levels">Five levels</h2><p>Demo prices. Nothing is sold here.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d2f42e35-1d2e-5b33-8961-c65d15f307ec
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e72936c7-6b71-5134-b03d-994300445db2
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-membership-pricing-levels-2-i1
+                  wg_content_tier_facts:
+                    -
+                      value: 'One named adult'
+                    -
+                      value: 'Free admission all year'
+                    -
+                      value: 'Member previews'
+                    -
+                      value: '10 percent off in the shop and cafe'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_name:
+                    -
+                      value: Individual
+                  wg_content_tier_price:
+                    -
+                      value: $75
+                  wg_content_tier_unit:
+                    -
+                      value: 'a year'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 674be141-ed9f-51cf-940b-1d3188d56957
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-membership-pricing-levels-2-i2
+                  wg_content_tier_facts:
+                    -
+                      value: 'Two named adults'
+                    -
+                      value: 'A guest on every visit'
+                    -
+                      value: 'Every Individual benefit'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_name:
+                    -
+                      value: Dual
+                  wg_content_tier_price:
+                    -
+                      value: $120
+                  wg_content_tier_unit:
+                    -
+                      value: 'a year'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5e1e67f2-441b-5b48-a476-3103e4c8df3c
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-membership-pricing-levels-2-i3
+                  wg_content_tier_facts:
+                    -
+                      value: 'Two adults'
+                    -
+                      value: 'All children under 18'
+                    -
+                      value: 'Every Individual benefit'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_name:
+                    -
+                      value: Family
+                  wg_content_tier_price:
+                    -
+                      value: $160
+                  wg_content_tier_unit:
+                    -
+                      value: 'a year'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8f661054-4168-5da7-9d2e-079b15e17df8
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-membership-pricing-levels-2-i4
+                  wg_content_tier_facts:
+                    -
+                      value: 'Opening nights'
+                    -
+                      value: 'Private views'
+                    -
+                      value: 'Reciprocal admission at 340 museums'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_name:
+                    -
+                      value: Patron
+                  wg_content_tier_price:
+                    -
+                      value: $500
+                  wg_content_tier_unit:
+                    -
+                      value: 'a year'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0f36dd31-fb46-5ded-8aaf-7697905da1ff
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-membership-pricing-levels-2-i5
+                  wg_content_tier_facts:
+                    -
+                      value: 'Everything Patron has'
+                    -
+                      value: 'A curator-led private view of each exhibition'
+                    -
+                      value: 'Time in conservation'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_name:
+                    -
+                      value: Benefactor
+                  wg_content_tier_price:
+                    -
+                      value: '$1,500'
+                  wg_content_tier_unit:
+                    -
+                      value: 'a year'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--tiers hx-sc-features-grid-tiers'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 6
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1c1f7e5c-c4e2-555d-a0c7-2457b0b178ea
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 66e116bc-9016-595a-94ab-c21fd12549d5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c936077e-c38d-5757-8590-a2c4eb61875c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Members never pay to come in, so a visit can be twenty minutes long. Lunchtime Look is one work at 1pm, from Tuesday to Sunday.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See what’s on'
+                              options: {  }
+                              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                              uri: 'internal:/what-s-on'
+                          pb_content_title:
+                            -
+                              value: 'Walk in, look at one thing, leave'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4d3c16d5-3e5f-59be-bda8-566b109db227
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-gallery-wall-895c22'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'At the museum'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d7bcc68d-596d-52e5-be72-5da751971167
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eda2f52b-aa74-50c3-91e0-f6882737e7b6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Booking for the 2027 season opens on February 9 for Patrons and Benefactors, and on February 16 for every other level. Everyone else starts on March 2.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the season'
+                              options: {  }
+                              target_uuid: e3a28e69-a1c7-5ac4-98dc-595d80a308f7
+                              uri: 'internal:/season-overview'
+                          pb_content_title:
+                            -
+                              value: 'Book before the seats go'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 35bc5b74-fa41-592b-9331-df8628fede6f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-your-seat-ccb54f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'At the theater'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 33cf2038-08aa-50c8-8c71-8febccd4f277
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ba407bad-5f52-5be6-ba1b-8a26063dd9d7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Members take 10 percent off the bill in the cafe, and the same in the shop. Show your card before you pay.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Plan your visit'
+                              options: {  }
+                              target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+                              uri: 'internal:/visit-plan-your-visit'
+                          pb_content_title:
+                            -
+                              value: 'Ten percent off lunch'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 65d89a1e-bd36-5e7e-843f-7fb1a152cc56
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-visit-cafe-e85648'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'In the shop and cafe'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f1a429c-a942-5e07-9b44-5079c198449b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 29620a8f-73bd-562b-97be-d108e5918a1c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Members and public arts grants pay for what you see here: exhibitions, plays, workshops and the school bus.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'How support works'
+                              options: {  }
+                              target_uuid: 67439326-c207-5951-9b0e-81097aa48746
+                              uri: 'internal:/support-us'
+                          pb_content_title:
+                            -
+                              value: 'Your gift goes further than you do'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7931d09d-edcc-5e2b-9f92-e4e194b7efef
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_cultural:cultural-school-visit-92586b'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-tabs-benefits-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'For everyone else'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'What members do with it'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--signal hx-sc-tabs-signal'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6bf6401a-852d-5b65-b925-a6b72cf78698
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d224be2f-5daa-55d1-8704-e9a047d06629
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03a72561-786c-52c8-8ae4-1e5ff19f498e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Individual is for one named adult. Dual is for two, plus a guest on every visit. Family is for two adults and all of their children under 18.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-faq-membership-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Which level is right for me?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f123e0e-eb13-5e97-adff-a5161c4925f3
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7dda3e19-780a-59e0-8a2d-e0061cd1b150
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Admission to Weather Systems is 16 dollars. Five visits cost 80 dollars, and an Individual membership costs 75.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-faq-membership-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'When does a membership pay for itself?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a974ac9-ed3f-5e70-83a0-67f21bbf4b64
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d4572f84-7378-5691-8936-3555cac66aea
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Not to come in: the museum is free for anyone under 18. A Family membership gives the two adults every Individual benefit.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-faq-membership-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Do my children need a membership?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d977e3d7-fbd7-59e7-8ac3-81e071dcd823
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9d5a8945-34c8-5feb-91d7-f08547401b3c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>From 10am on February 16, 2027. Patrons and Benefactors can book from 10am on February 9.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-faq-membership-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'When can members book theater tickets?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 48de4d1c-1d31-5fdb-acd2-d10af06cdb50
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 55d6d03a-9428-567c-8a7f-dd0b95038867
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>No. APEX Cultural is a fictional museum and theater in a theme demo, so no membership is sold. See <a href="/contact">the contact page</a> for a sample form.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-membership-faq-membership-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Can I join on this site?'
+          pb_content_title:
+            -
+              value: 'Questions about membership'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 393c3a44-adf4-53de-b482-81974ad0d825
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Not sure which level fits? Ask, and someone will help you choose.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Ask the member desk'
+              options: {  }
+              target_uuid: adc07c39-1245-5d34-bdfe-f9d5d0494315
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'Support us'
+              options: {  }
+              target_uuid: 67439326-c207-5951-9b0e-81097aa48746
+              uri: 'internal:/support-us'
+          pb_content_title:
+            -
+              value: 'Talk to the member desk'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'Free museum entry all year, member previews, and 10 percent off in the shop and the cafe.'
+  field_meta_tags:
+    -
+      value: '{"description":"Membership at APEX Cultural in five levels, from 75 dollars a year for one adult, with free museum entry and early theater booking."}'

@@ -1,0 +1,621 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1a6949be-1919-5561-b6ca-838eb1d61641
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    d97f3492-1bf3-5057-89dc-a10c5ea087e9: file
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    07c3536c-391c-5a91-92ed-1fe2d26e6cea: node
+    823e1ef2-ea52-55d3-911f-ff888f4d34cf: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Lunchtime Look'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-event-program
+  path:
+    -
+      alias: /events/lunchtime-look
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-02-23T19:20:00'
+  apex_event_start:
+    -
+      value: '2027-02-23T19:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: seminar
+  apex_featured_image:
+    -
+      alt: 'A guide shows four seated visitors one painting of a boat, under a clock at one'
+      title: ''
+      width: 1600
+      height: 1440
+      entity: d97f3492-1bf3-5057-89dc-a10c5ea087e9
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 11ae7275-66c1-59a6-bd10-f303ee805010
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2909b9f4-583d-57bd-9499-e07c8ab12838
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-lunchtime-look-7ac777'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-program-intro-event-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1749ecde-cf0b-57d4-ad5f-9cbd6379ebf2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Most people pass a picture in a few seconds. Here you stay with one for twenty minutes, and it changes while you look.</p><p>A curator or guide picks the work, says what to look for, and leaves time for questions. You need no booking and no background in art.</p><p><strong>1pm, Tuesday to Sunday. Study Room. Talk, free.</strong></p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+                      uri: 'internal:/visit-plan-your-visit'
+                  pb_content_link_secondary:
+                    -
+                      title: 'All events'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_content_title:
+                    -
+                      value: 'One work, twenty minutes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-program-intro-event-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 55086f68-8177-5038-a965-a2206369847e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every day the museum is open</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When and where'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ff1ab33f-69a8-5e86-8795-412772c40336
+          bundle: wg_dates_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--dates hx-sc-facts-widget-dates'
+          wg_content_dates_range:
+            -
+              value: '2027-02-23'
+              end_value: '2027-02-28'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3b1808eb-338c-59c8-bdee-a2c30b888b16
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>1pm to 1:20pm in the Study Room, <a href="/harbor-street-building">Harbor Street Building</a>, 400 Harbor Street</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 96e29f59-e79d-5172-a6ef-3e68205cd2c5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Good to know</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Access services'
+              options: {  }
+              target_uuid: 07c3536c-391c-5a91-92ed-1fe2d26e6cea
+              uri: 'internal:/access-services'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9908662c-17b7-5a46-b4e7-6921df66f95e
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 64284758-cfb5-5004-99f1-dfaf18d21a31
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 46b16a33-161c-5184-8605-c94f84075b6e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>No. Come to the Study Room a few minutes before 1pm. The talk is free.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-program-faq-event-2-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Do I need to book?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 594fe951-f253-598b-9c7c-cbf6e2e8ea78
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6d1e852a-d21e-58d9-a285-fce151b25349
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The curator or guide chooses. While The Paper Room is on, to February 28, the Study Room walls are full of works on paper to choose from.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-program-faq-event-2-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Which work will we look at?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: af9e6bfc-5f17-5397-9895-b2c0a822fc6d
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f7ca271b-e3a8-5672-a950-31d902edc9f4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Take the elevator to Level 3. For more help, call the access line on <a href="tel:+12165550168">216-555-0168</a>.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-program-faq-event-2-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How do I get to the Study Room without stairs?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8a64406f-e549-547f-b898-b63df2c255ff
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 81699fe8-60ae-5627-bde9-186d1153bb49
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Yes. Twenty minutes is a long time to sit, though. For ages 3 and up, <a href="/events/paint-the-weather">Paint the Weather</a> on weekends has paint and aprons.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-program-faq-event-2-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Can I bring children?'
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4b905e02-68e4-56e1-9df2-16883579eac5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Then this is the one. If you have longer, see the exhibitions, tours and plays too.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See everything on'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_content_link_secondary:
+            -
+              title: 'Introductory tours'
+              options: {  }
+              target_uuid: 823e1ef2-ea52-55d3-911f-ff888f4d34cf
+              uri: 'internal:/events/introductory-tours'
+          pb_content_title:
+            -
+              value: 'Only have twenty minutes?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Most people pass a picture in a few seconds. Here you stay with one for twenty minutes, and it changes while you look.'
+  field_meta_tags:
+    -
+      value: '{"description":"Lunchtime Look at APEX Cultural: one work of art in twenty minutes, free, at 1pm from Tuesday to Sunday in the Study Room."}'

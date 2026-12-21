@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 57995930-b2eb-5efb-b6c5-f55adf45e812
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2454a13e-bfa9-55de-ab1a-2be3f84b6881: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Opening night'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-opening-night
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Mar 19'
+  fw_row_list:
+    -
+      entity: 2454a13e-bfa9-55de-ab1a-2be3f84b6881
+  fw_row_text:
+    -
+      value: '<p>Friday, March 19, 2027 at 7:30pm. Tickets from 29 dollars, on general sale from March 2 at 10am.</p>'
+      format: fw_basic

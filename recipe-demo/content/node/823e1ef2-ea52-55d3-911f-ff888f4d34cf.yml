@@ -1,0 +1,569 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 823e1ef2-ea52-55d3-911f-ff888f4d34cf
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    d24e1486-66a1-54c1-801d-20f30b71926a: node
+    f15b510d-278a-50d8-b2d6-2f3cb7f24f95: file
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    07c3536c-391c-5a91-92ed-1fe2d26e6cea: node
+    1a6949be-1919-5561-b6ca-838eb1d61641: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Introductory tours'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-introductory-tours
+  path:
+    -
+      alias: /events/introductory-tours
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_location:
+    -
+      entity: d24e1486-66a1-54c1-801d-20f30b71926a
+  apex_event_start:
+    -
+      value: '2027-02-25T21:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: exhibition
+  apex_featured_image:
+    -
+      alt: 'A guide shows a group of visitors one painting'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: f15b510d-278a-50d8-b2d6-2f3cb7f24f95
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5bbbd2a3-3a10-57c8-ad2f-7f9ec1ca579b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 50c95625-8a7c-5ead-8749-2d55655dddb0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_cultural:cultural-guided-tour-236dea'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-introductory-tours-intro-event-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36a68b21-70b6-5c98-9335-88e7c1d421c6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A guide meets you at the Level 1 desk and walks you through the best-known works in the collection.</p><p>You can ask questions along the way. You need no booking and no background in art.</p><p>3pm Thursday, and Sunday at 11:30am and 3pm. Level 1 desk. Tour, free.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+                      uri: 'internal:/visit-plan-your-visit'
+                  pb_content_link_secondary:
+                    -
+                      title: 'All events'
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_content_title:
+                    -
+                      value: 'The museum in 45 minutes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-introductory-tours-intro-event-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cac3cec3-dcfe-51bd-b2e6-c570310c35ad
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>February and March 2027</p><p>25</p><p>Thursday</p><p>3pm</p><p>28</p><p>Sunday</p><p>11:30am and 3pm</p><p>4</p><p>Thursday</p><p>3pm</p><p>7</p><p>Sunday</p><p>11:30am and 3pm</p><p>11</p><p>Thursday</p><p>3pm</p><p>14</p><p>Sunday</p><p>11:30am and 3pm</p><p>Meet at the Level 1 desk, Harbor Street Building, 400 Harbor Street</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When and where'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7f891cad-ac82-53b4-a4c9-1f1690c7d86e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Good to know</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Access services'
+              options: {  }
+              target_uuid: 07c3536c-391c-5a91-92ed-1fe2d26e6cea
+              uri: 'internal:/access-services'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 060c62a3-fe77-558b-997b-a012b6199134
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 819ef0a9-67b9-50df-92ae-307daa11600c
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a6ebe38a-edea-5854-a307-3e33b42e9282
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>No. Come to the Level 1 desk a few minutes before the tour starts. The tour is free.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-introductory-tours-faq-event-2-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Do I need to book?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4916aa85-b0da-5f89-8236-167830d4a520
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c726d9d8-6df7-5d1b-9348-f07f7e80ad4b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>It lasts 45 minutes, and the guide takes questions along the way.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-introductory-tours-faq-event-2-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How long is the tour?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4cdb4ed7-e047-5e6f-9043-4da8deed249a
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 260d02b0-e712-5908-9396-5d9267be466e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The Harbor Street elevator reaches Levels 1 to 3. Call the access line on 216-555-0168 before you come, or ask at the desk.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-introductory-tours-faq-event-2-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How do I take part without stairs?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 304978d9-e87f-5968-b32f-6d0ea90607b4
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f4535d6d-b11c-5b22-9e3b-b25f04039abc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Yes. Children under 18 come in free. For ages 3 and up, Paint the Weather on weekends has paint and aprons.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-introductory-tours-faq-event-2-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Can I bring children?'
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9bcc3ecc-21c9-5627-a35d-1deb7a59e62e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Then try one work in twenty minutes at Lunchtime Look. If you have longer, see the exhibitions and plays too.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See everything on'
+              options: {  }
+              target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+              uri: 'internal:/what-s-on'
+          pb_content_link_secondary:
+            -
+              title: 'Lunchtime Look'
+              options: {  }
+              target_uuid: 1a6949be-1919-5561-b6ca-838eb1d61641
+              uri: 'internal:/events/lunchtime-look'
+          pb_content_title:
+            -
+              value: 'Short on time?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: '3pm Thursday, and Sunday at 11:30am and 3pm. Level 1 desk. Tour, free.'
+  field_meta_tags:
+    -
+      value: '{"description":"The museum in 45 minutes, free: a guide takes you through the best-known works and answers questions. Thursdays at 3pm, and Sundays at 11:30am and 3pm."}'

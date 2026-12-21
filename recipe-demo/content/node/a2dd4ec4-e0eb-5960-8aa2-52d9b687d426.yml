@@ -1,0 +1,679 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a2dd4ec4-e0eb-5960-8aa2-52d9b687d426
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    67439326-c207-5951-9b0e-81097aa48746: node
+    adc07c39-1245-5d34-bdfe-f9d5d0494315: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Annual report'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-report
+  path:
+    -
+      alias: /annual-report-and-financials
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The APEX Cultural annual report in sample figures: visits, members, school classes, where support comes from and what it puts on stage."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fcb99ecb-4864-5403-a877-1896a78d6fb2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We run a museum on the harbor and a theater up the lane. A year of both is hard to hold in the head, so this page puts it in a few plain numbers.</p><p>The museum, the theater and the accounts are invented for this demo. Every figure is a sample, and none describes a real organization.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Support us'
+              options: {  }
+              target_uuid: 67439326-c207-5951-9b0e-81097aa48746
+              uri: 'internal:/support-us'
+          pb_content_title:
+            -
+              value: 'What a year here adds up to'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 35d14404-d871-563d-8704-e263a7af1a6a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample figures for this demo</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The year in four numbers'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b80f4bfb-3705-5de3-939f-4431a1a01bc3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88404189-2a16-51e1-924d-2224b438e324
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample: visits to our two buildings in a year</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/museum-af2d4d18'
+                  pb_content_title:
+                    -
+                      value: '96,000'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-report-stats-report-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4586caff-218a-518c-a95c-da2b85f84629
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample: members at every level</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/card_membership-93383649'
+                  pb_content_title:
+                    -
+                      value: '2,400'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-report-stats-report-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e1815c5-adf6-51b2-9558-5758b4a3ce51
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample: school classes welcomed</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/school-440ef943'
+                  pb_content_title:
+                    -
+                      value: '310'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-report-stats-report-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2a424926-1736-50a1-8a28-024230f22b85
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample: performances of one spring play</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_cultural:material/theater_comedy-d89bab02'
+                  pb_content_title:
+                    -
+                      value: '34'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-report-stats-report-2-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--stats hx-sc-features-grid-icon-stats'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 981e4556-95d8-5b5d-85c5-c1c456887658
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 46d41ddb-288d-567a-afde-f1acd06d9a5b
+                  bundle: wg_bars_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-report-stats-money-i1 pb-sl-widget pb-sl-widget--bars'
+                  wg_content_bars_caption:
+                    -
+                      value: 'Where each 100 dollars of support comes from (Sample)'
+                  wg_content_bars_head_label:
+                    -
+                      value: Source
+                  wg_content_bars_head_value:
+                    -
+                      value: Dollars
+                  wg_content_bars_items:
+                    -
+                      value: '38'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: Members
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '27'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Public arts grants'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '21'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Patrons and Benefactors'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '14'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Member gifts'
+                      source_url: ''
+                      source_date: ''
+                  wg_content_bars_layout:
+                    -
+                      value: table
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b9b54569-03cf-56cd-b601-c9945abdb427
+                  bundle: wg_bars_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-report-stats-money-i2 pb-sl-widget pb-sl-widget--bars'
+                  wg_content_bars_caption:
+                    -
+                      value: 'Performances in the 2027 season (Sample)'
+                  wg_content_bars_head_label:
+                    -
+                      value: Production
+                  wg_content_bars_head_value:
+                    -
+                      value: Performances
+                  wg_content_bars_items:
+                    -
+                      value: '34'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'The Cherry Orchard'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '32'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'The Quiet Loud'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '31'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Hurricane Season'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '30'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Salt Water Ballads'
+                      source_url: ''
+                      source_date: ''
+                    -
+                      value: '14'
+                      prefix: ''
+                      unit: ''
+                      unit_is_word: false
+                      label: 'Dido and Aeneas'
+                      source_url: ''
+                      source_date: ''
+                  wg_content_bars_layout:
+                    -
+                      value: table
+          pb_content_title:
+            -
+              value: 'Where it comes from, and what it stages'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1d2b5fb0-90af-59e1-80bd-34a3eb455774
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The program, line by line</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Ask about the figures'
+              options: {  }
+              target_uuid: adc07c39-1245-5d34-bdfe-f9d5d0494315
+              uri: 'internal:/contact'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 04493ae3-bdc3-5c55-bb1c-e009fa68a4d5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<table><caption>The 2027 program (Sample)</caption><thead><tr><th scope="col">Where</th><th scope="col">What we count</th><th scope="col">Figure</th></tr></thead><tbody><tr><th scope="row">Museum</th><td>Exhibitions in 2027</td><td>4</td></tr><tr><th scope="row">Museum</th><td>Paintings in Weather Systems, from 11 lenders</td><td>90</td></tr><tr><th scope="row">Theater</th><td>Performances in the 2027 season</td><td>141</td></tr><tr><th scope="row">Theater</th><td>Actors and technicians</td><td>61</td></tr><tr><th scope="row">Theater</th><td>Seats at Kiln Lane Theater</td><td>412</td></tr><tr><th scope="row">Learning</th><td>Free talks, tours and family sessions each week</td><td>11</td></tr></tbody></table>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

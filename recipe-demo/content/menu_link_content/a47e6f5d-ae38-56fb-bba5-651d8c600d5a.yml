@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: a47e6f5d-ae38-56fb-bba5-651d8c600d5a
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    cd8742a8-358b-5cfd-a1be-3d7bba5ae1b4: menu_link_content
+    96bc2b1c-5376-5447-9778-41a1d3408c6b: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Corporate partnership'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 96bc2b1c-5376-5447-9778-41a1d3408c6b
+      uri: 'internal:/corporate-partnership-and-sponsorship'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 14
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:cd8742a8-358b-5cfd-a1be-3d7bba5ae1b4'
+  revision_translation_affected:
+    -
+      value: true

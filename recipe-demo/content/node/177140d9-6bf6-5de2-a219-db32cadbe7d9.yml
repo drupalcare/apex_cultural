@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 177140d9-6bf6-5de2-a219-db32cadbe7d9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8b51f05d-b25f-5745-ac5c-da5a135af86f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Lunchtime Look'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-lunchtime-look-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 1pm
+  fw_row_kicker:
+    -
+      value: 'Talk, free'
+  fw_row_label:
+    -
+      value: 'Tuesday to Sunday'
+  fw_row_list:
+    -
+      entity: 8b51f05d-b25f-5745-ac5c-da5a135af86f
+  fw_row_text:
+    -
+      value: '<p>One work in twenty minutes, in the Study Room. A curator or guide says what to look for. No booking.</p><p><a href="/events/lunchtime-look">Dates</a></p>'
+      format: fw_basic

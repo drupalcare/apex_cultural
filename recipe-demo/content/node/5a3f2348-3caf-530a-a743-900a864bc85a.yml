@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5a3f2348-3caf-530a-a743-900a864bc85a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c80750f5-b4af-573e-94c8-05f7baf794f9: file
+    7ac8a540-cd07-5547-823c-7b0fa2d42fd4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'An Enemy of the People'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-an-enemy-of-the-people
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'A man in red stands on a table above a crowd in hats'
+      title: ''
+      width: 1600
+      height: 1091
+      entity: c80750f5-b4af-573e-94c8-05f7baf794f9
+  fw_row_kicker:
+    -
+      value: 'Mar 6 to Apr 12, 2026'
+  fw_row_label:
+    -
+      value: Theater
+  fw_row_list:
+    -
+      entity: 7ac8a540-cd07-5547-823c-7b0fa2d42fd4
+  fw_row_text:
+    -
+      value: '<p>Ibsen’s town meeting, with the house lights up and the doctor standing on a table.</p>'
+      format: fw_basic

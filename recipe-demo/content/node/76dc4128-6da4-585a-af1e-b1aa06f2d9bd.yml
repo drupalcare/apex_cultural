@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 76dc4128-6da4-585a-af1e-b1aa06f2d9bd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1a6949be-1919-5561-b6ca-838eb1d61641: node
+    0139fbb4-2db7-5862-b2ac-20326759da5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'One work, twenty minutes'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-one-work-twenty-minutes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '1pm Tuesday to Sunday, Talk, free'
+  fw_row_link:
+    -
+      title: 'Lunchtime Look'
+      options: {  }
+      target_uuid: 1a6949be-1919-5561-b6ca-838eb1d61641
+      uri: 'internal:/events/lunchtime-look'
+  fw_row_list:
+    -
+      entity: 0139fbb4-2db7-5862-b2ac-20326759da5d
+  fw_row_tab:
+    -
+      value: 'Lunchtime Look'
+  fw_row_text:
+    -
+      value: '<p>Meet in the Study Room. A curator or guide picks one work, says what to look for, and leaves time for questions. No booking.</p>'
+      format: fw_basic

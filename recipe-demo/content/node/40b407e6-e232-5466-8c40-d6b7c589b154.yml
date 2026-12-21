@@ -1,0 +1,1949 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 40b407e6-e232-5466-8c40-d6b7c589b154
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ef7ea24a-197c-5924-bd4a-85e6313912f2: node
+    e3a28e69-a1c7-5ac4-98dc-595d80a308f7: node
+    db15c111-4f4c-5c58-8fd2-ef2b328e90ca: node
+    506feb85-2472-5c97-ad57-7b41ca2d2342: node
+    25a6848b-969a-52c9-9d43-162f5a9b4bf5: node
+    a0eb5b09-3499-5ba0-91b6-dd182fc5c2ff: node
+    e5940f6f-3ddb-525b-8c15-285c99056ee1: node
+    18b18aab-aacc-56b7-b7f9-ed9881cd016c: node
+    841769ce-e5ad-5a63-82c3-bda33aa74e83: node
+    65711e4a-f667-5bd4-bd15-09012c28c2d8: node
+    7ee4bebe-b5b6-569f-b987-22c6c8144e70: node
+    1419ecd8-c071-58ca-a1f6-388ee96ac950: node
+    c0b95666-1d8a-534f-ae58-989cb1b44ea8: node
+    2519d485-e930-5fcc-9777-1a8e05ef66bf: node
+    1a6949be-1919-5561-b6ca-838eb1d61641: node
+    823e1ef2-ea52-55d3-911f-ff888f4d34cf: node
+    f2813e32-0384-5768-a050-0951b1ed1045: node
+    9c9efc35-6e54-59ea-8bb5-e046ff49e4b9: node
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+    07c3536c-391c-5a91-92ed-1fe2d26e6cea: node
+    5d3d0ce9-db49-5211-b049-31429dc6ba9e: node
+    16b5a840-0167-57c6-8e7d-416132141683: node
+    d24e1486-66a1-54c1-801d-20f30b71926a: node
+    4121cabc-558f-5754-a76b-4615fdb3ce04: node
+    1e8a1b0a-fd37-55fd-bbad-071c437d0169: node
+    a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4: node
+    cfa17ece-123b-51ef-98a2-1d9d11ea1db8: node
+    3c14fcf9-9256-5508-927f-e1cc25d2e54f: node
+    aa84e6d4-5d01-519c-8d9c-00241c1ca02c: node
+    8e33d0bd-975a-5a35-9a0e-92ecfa21fb17: node
+    e6b018aa-d5b9-5656-baeb-87fa60217390: node
+    9c6d93a7-e44d-52cd-83c1-789798a14dcd: node
+    bf8de2a2-0308-532c-9d24-532b8b2f0688: node
+    eb93ae8f-49b6-5f93-9195-a2f0bf9c1e6e: node
+    51104288-ed78-5ddc-9f39-4c24846237bb: node
+    c5c90d73-afbb-57a7-ac6f-1bc895d9a69c: node
+    6ba1aef0-2fe5-5e2a-a131-ea437402a128: node
+    ac6491f8-f875-5ea0-8919-69f15db77577: node
+    917abb3d-dfa5-5986-aece-3931d251d4c8: node
+    78cbed38-b24f-5361-bbc2-093720b37b55: node
+    0ba42de9-23cc-5616-a850-2807608682f3: node
+    67439326-c207-5951-9b0e-81097aa48746: node
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+    96bc2b1c-5376-5447-9778-41a1d3408c6b: node
+    faed1282-7aeb-534b-a4fe-f1fc41669c63: node
+    d3b1013f-19ed-5cc9-9b40-b5671a50e4f6: node
+    84ffdb8a-af71-5a7d-8264-de42965e5cc8: node
+    ff5696fc-68f1-5c4e-84c0-afb62b848fe6: node
+    437102b2-f3e7-5be9-9973-bc8ab80b3501: node
+    b9a34695-3f51-585e-9f35-4dda66a9ffdb: node
+    6d669e89-de0e-5d67-8737-29c630d73ab5: node
+    a2dd4ec4-e0eb-5960-8aa2-52d9b687d426: node
+    3963494b-b7ee-5608-a36d-2ca5cc0eb103: node
+    e32ae7f6-c31e-58ab-8298-f58d5ac00134: node
+    adc07c39-1245-5d34-bdfe-f9d5d0494315: node
+    142a6ea1-2ac0-5ba7-9ea5-9bf0ad42bc5a: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797224059
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Cultural in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1fb20070-79b0-5a77-a837-016cf4e1677d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Cultural, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 003e726a-3253-5a3f-b7c8-f1f2d82a03f3
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: "What's On"
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3b2e8f7b-d8b9-52a0-837e-4b95bab32990
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "What's On"
+                      options: {  }
+                      target_uuid: ef7ea24a-197c-5924-bd4a-85e6313912f2
+                      uri: 'internal:/what-s-on'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9159dd62-325e-53aa-82b2-552d81acc06c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Season overview'
+                      options: {  }
+                      target_uuid: e3a28e69-a1c7-5ac4-98dc-595d80a308f7
+                      uri: 'internal:/season-overview'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 04418445-956b-52ce-bbb2-5c33af13a67e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Past exhibitions'
+                      options: {  }
+                      target_uuid: db15c111-4f4c-5c58-8fd2-ef2b328e90ca
+                      uri: 'internal:/past-exhibitions-and-production-archive'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e793e9b4-f990-5f7e-80de-1fb3b3ae082d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Subscribe to the calendar'
+                      options: {  }
+                      target_uuid: 506feb85-2472-5c97-ad57-7b41ca2d2342
+                      uri: 'internal:/whats-on-calendar'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e857d8cb-420d-5937-98fc-4eba18b2d72f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Weather Systems'
+                      options: {  }
+                      target_uuid: 25a6848b-969a-52c9-9d43-162f5a9b4bf5
+                      uri: 'internal:/events/weather-systems'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f0927d0-4119-562c-910c-f12808f0e142
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Paper Room'
+                      options: {  }
+                      target_uuid: a0eb5b09-3499-5ba0-91b6-dd182fc5c2ff
+                      uri: 'internal:/events/the-paper-room'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40b04955-cd3b-56ac-94fb-df07362516e7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nnenna Achebe: Iron Season'
+                      options: {  }
+                      target_uuid: e5940f6f-3ddb-525b-8c15-285c99056ee1
+                      uri: 'internal:/events/iron-season'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 51052dfe-98b3-5e68-99a9-f186483d5e71
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kenji Aro: Long Exposure'
+                      options: {  }
+                      target_uuid: 18b18aab-aacc-56b7-b7f9-ed9881cd016c
+                      uri: 'internal:/events/long-exposure'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dbe52125-0036-5e36-a34f-e65a06b184c4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ellen Marsh Cutler: Sketchbooks (past)'
+                      options: {  }
+                      target_uuid: 841769ce-e5ad-5a63-82c3-bda33aa74e83
+                      uri: 'internal:/events/cutler-sketchbooks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c989b23-e814-5115-b12b-ac4f79f26f15
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Cherry Orchard'
+                      options: {  }
+                      target_uuid: 65711e4a-f667-5bd4-bd15-09012c28c2d8
+                      uri: 'internal:/events/the-cherry-orchard'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c611b5f0-7a4b-55e8-aaf7-7a09f74e087c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Hurricane Season'
+                      options: {  }
+                      target_uuid: 7ee4bebe-b5b6-569f-b987-22c6c8144e70
+                      uri: 'internal:/events/hurricane-season'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i11
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eb4be992-3c32-56e5-92b4-ed92ee55748b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Dido and Aeneas'
+                      options: {  }
+                      target_uuid: 1419ecd8-c071-58ca-a1f6-388ee96ac950
+                      uri: 'internal:/events/dido-and-aeneas'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i12
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0543b1df-0045-5d0a-a6ee-68c6332e26f6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Salt Water Ballads'
+                      options: {  }
+                      target_uuid: c0b95666-1d8a-534f-ae58-989cb1b44ea8
+                      uri: 'internal:/events/salt-water-ballads'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i13
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b8cbf40-dfea-5bbd-a0ce-a0d7e95de569
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Quiet Loud'
+                      options: {  }
+                      target_uuid: 2519d485-e930-5fcc-9777-1a8e05ef66bf
+                      uri: 'internal:/events/the-quiet-loud'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i14
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5fb2936a-7dbe-52ee-9fcf-c60fa7a7bb84
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Lunchtime Look'
+                      options: {  }
+                      target_uuid: 1a6949be-1919-5561-b6ca-838eb1d61641
+                      uri: 'internal:/events/lunchtime-look'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i15
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7d385eae-61ed-53e2-bbdf-912699fa3222
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Introductory tours'
+                      options: {  }
+                      target_uuid: 823e1ef2-ea52-55d3-911f-ff888f4d34cf
+                      uri: 'internal:/events/introductory-tours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i16
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e71a176b-3124-5e72-b69c-a381460e9d7f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Paint the Weather'
+                      options: {  }
+                      target_uuid: f2813e32-0384-5768-a050-0951b1ed1045
+                      uri: 'internal:/events/paint-the-weather'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i17
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ec73c22b-1b51-53e8-ba53-6f8da6e2aa01
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Teen Council Late'
+                      options: {  }
+                      target_uuid: 9c9efc35-6e54-59ea-8bb5-e046ff49e4b9
+                      uri: 'internal:/events/teen-council-late'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-what-s-on-i18
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c69d757f-3a48-58ae-a1c4-16642f53240a
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Visit
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 338946ce-2695-5962-9c54-29d1c0f1b291
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+                      uri: 'internal:/visit-plan-your-visit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3a4ed181-109d-5659-aaf2-03db84e14b91
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Access services'
+                      options: {  }
+                      target_uuid: 07c3536c-391c-5a91-92ed-1fe2d26e6cea
+                      uri: 'internal:/access-services'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a1f23598-4964-5906-ba05-a598ac7b2ba9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Group visits and tours'
+                      options: {  }
+                      target_uuid: 5d3d0ce9-db49-5211-b049-31429dc6ba9e
+                      uri: 'internal:/group-visits-and-tours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6ad2b1cf-b1f2-5cea-ad1e-0c2ad72d9710
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Visitor questions'
+                      options: {  }
+                      target_uuid: 16b5a840-0167-57c6-8e7d-416132141683
+                      uri: 'internal:/visitor-guidelines-and-faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7891adb6-2683-5a18-a0dc-7743fdbfbf03
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Harbor Street Building'
+                      options: {  }
+                      target_uuid: d24e1486-66a1-54c1-801d-20f30b71926a
+                      uri: 'internal:/harbor-street-building'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db5059d5-9335-59da-8422-ed7835474180
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kiln Lane Theater'
+                      options: {  }
+                      target_uuid: 4121cabc-558f-5754-a76b-4615fdb3ce04
+                      uri: 'internal:/kiln-lane-theater'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-visit-i6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f28bdc28-17f5-570b-af58-35ab8f7c95ed
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Collection
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae418d76-8d39-5611-a00a-b1792a8ef2a6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Collection
+                      options: {  }
+                      target_uuid: 1e8a1b0a-fd37-55fd-bbad-071c437d0169
+                      uri: 'internal:/collection-art-and-artists'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 71871073-3981-5c71-b451-77796a589970
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Iron Season No. 2'
+                      options: {  }
+                      target_uuid: a75a7e45-cb9d-5d3e-bbac-5d59a6aee4f4
+                      uri: 'internal:/collection/iron-season-no-2'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa24db77-b565-5f79-b909-7ff5c205567f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Harbor Mouth'
+                      options: {  }
+                      target_uuid: cfa17ece-123b-51ef-98a2-1d9d11ea1db8
+                      uri: 'internal:/collection/harbor-mouth'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b492f4e9-3296-5706-bf66-f4f2ab6cd596
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ash splint basket'
+                      options: {  }
+                      target_uuid: 3c14fcf9-9256-5508-927f-e1cc25d2e54f
+                      uri: 'internal:/collection/ash-splint-basket'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 84998eb0-a398-50a6-8f4e-4496aa20b308
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Whale vertebra'
+                      options: {  }
+                      target_uuid: aa84e6d4-5d01-519c-8d9c-00241c1ca02c
+                      uri: 'internal:/collection/whale-vertebra'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca3c7e0c-6fb6-52e7-bc64-fab309f0a91a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "Ship's knee pattern"
+                      options: {  }
+                      target_uuid: 8e33d0bd-975a-5a35-9a0e-92ecfa21fb17
+                      uri: 'internal:/collection/ships-knee-pattern'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 621a9ff7-6c4b-5e2d-a265-59825a549f4c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sketchbook 1928'
+                      options: {  }
+                      target_uuid: e6b018aa-d5b9-5656-baeb-87fa60217390
+                      uri: 'internal:/collection/sketchbook-1928'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 08b91e33-5445-52ba-bee6-0b8236c7eb39
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Artists and company'
+                      options: {  }
+                      target_uuid: 9c6d93a7-e44d-52cd-83c1-789798a14dcd
+                      uri: 'internal:/artists-curators-and-company'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35babd1e-4fc6-5a3b-99de-803d9b7ae728
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nnenna Achebe'
+                      options: {  }
+                      target_uuid: bf8de2a2-0308-532c-9d24-532b8b2f0688
+                      uri: 'internal:/people/nnenna-achebe'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 80274865-6446-5c45-8e81-2d4fca0e689d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kenji Aro'
+                      options: {  }
+                      target_uuid: eb93ae8f-49b6-5f93-9195-a2f0bf9c1e6e
+                      uri: 'internal:/people/kenji-aro'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 42f931a5-9ba2-5813-bab9-e2c2b109015e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ines Marchetti'
+                      options: {  }
+                      target_uuid: 51104288-ed78-5ddc-9f39-4c24846237bb
+                      uri: 'internal:/people/ines-marchetti'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i11
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12e6bb04-cfd1-5cc0-9640-fc811bfbedd6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Delphine Ntumba'
+                      options: {  }
+                      target_uuid: c5c90d73-afbb-57a7-ac6f-1bc895d9a69c
+                      uri: 'internal:/people/delphine-ntumba'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-collection-i12
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 740ad61c-3a20-5233-8800-7e4d9d1e92c4
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Learn
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: acba2126-fdf5-5fa7-820d-0d354ee45ab5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Learn
+                      options: {  }
+                      target_uuid: 6ba1aef0-2fe5-5e2a-a131-ea437402a128
+                      uri: 'internal:/learn'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learn-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65cc05eb-9c39-5b47-9c0c-c3b466d6d823
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Families and young people'
+                      options: {  }
+                      target_uuid: ac6491f8-f875-5ea0-8919-69f15db77577
+                      uri: 'internal:/families-and-young-people'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learn-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8e7ee915-8a6e-59b7-a6a6-b9b8d3f960ce
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Schools and educators'
+                      options: {  }
+                      target_uuid: 917abb3d-dfa5-5986-aece-3931d251d4c8
+                      uri: 'internal:/schools-and-educators'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learn-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68662cbc-61a4-59b3-80c7-2c8eeadffb44
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Weather Systems guide'
+                      options: {  }
+                      target_uuid: 78cbed38-b24f-5361-bbc2-093720b37b55
+                      uri: 'internal:/guides/weather-systems'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learn-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e3c6058-f65f-562b-abe2-172026ee6f37
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cherry Orchard guide'
+                      options: {  }
+                      target_uuid: 0ba42de9-23cc-5616-a850-2807608682f3
+                      uri: 'internal:/guides/the-cherry-orchard'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learn-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7f43238-748a-5f38-a1f3-ed71b1a08e31
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Support us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ff03ce8b-9f0f-5af1-b593-e6f453e79a9f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Support Us'
+                      options: {  }
+                      target_uuid: 67439326-c207-5951-9b0e-81097aa48746
+                      uri: 'internal:/support-us'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-support-us-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86f0dcbb-b521-51fc-a671-14d49b8aaf8d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Membership
+                      options: {  }
+                      target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+                      uri: 'internal:/membership'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-support-us-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e160e9f0-bc3c-56e1-a13e-4688fa61d698
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Corporate partnership'
+                      options: {  }
+                      target_uuid: 96bc2b1c-5376-5447-9778-41a1d3408c6b
+                      uri: 'internal:/corporate-partnership-and-sponsorship'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-support-us-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f294f863-0d7a-5b6a-900f-31a410278bcd
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Stories
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa4034fa-9c95-5d45-bf6f-26bc603df6fb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Stories
+                      options: {  }
+                      target_uuid: faed1282-7aeb-534b-a4fe-f1fc41669c63
+                      uri: 'internal:/stories-magazine'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 491f3c52-ca62-5647-810c-db21fca1f921
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How a Cherry Orchard Gets Built'
+                      options: {  }
+                      target_uuid: d3b1013f-19ed-5cc9-9b40-b5671a50e4f6
+                      uri: 'internal:/stories/how-a-cherry-orchard-gets-built'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9577624b-fbe7-513e-9d2b-b72c575281f0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Varnish Question'
+                      options: {  }
+                      target_uuid: 84ffdb8a-af71-5a7d-8264-de42965e5cc8
+                      uri: 'internal:/stories/the-varnish-question'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: acdd8ce9-0387-57e4-81d1-a609b52e766d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nnenna Achebe on Welding at Night'
+                      options: {  }
+                      target_uuid: ff5696fc-68f1-5c4e-84c0-afb62b848fe6
+                      uri: 'internal:/stories/welding-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3131788c-a162-5874-871d-a8a10c58b12a
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: About
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 13223960-0dbd-515f-ad89-b5ca76b51461
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Leadership, staff and board'
+                      options: {  }
+                      target_uuid: 437102b2-f3e7-5be9-9973-bc8ab80b3501
+                      uri: 'internal:/leadership-staff-and-board'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 674a504d-6813-5010-bb2b-0e14a66d46fb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: About
+                      options: {  }
+                      target_uuid: b9a34695-3f51-585e-9f35-4dda66a9ffdb
+                      uri: 'internal:/about'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4017349d-b41d-5caf-8889-6848f1a8d29f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Careers
+                      options: {  }
+                      target_uuid: 6d669e89-de0e-5d67-8737-29c630d73ab5
+                      uri: 'internal:/careers-and-opportunities'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6921b2a6-37f0-555a-ac54-6a4f9e606666
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Annual report'
+                      options: {  }
+                      target_uuid: a2dd4ec4-e0eb-5960-8aa2-52d9b687d426
+                      uri: 'internal:/annual-report-and-financials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7a56170-7d56-5a0e-ba72-fae152ade8d1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Press room'
+                      options: {  }
+                      target_uuid: 3963494b-b7ee-5608-a36d-2ca5cc0eb103
+                      uri: 'internal:/press-room'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e6b8942e-f4e1-5c1e-8bd2-427707e484c4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Bridge Gallery access update'
+                      options: {  }
+                      target_uuid: e32ae7f6-c31e-58ab-8298-f58d5ac00134
+                      uri: 'internal:/press-room/bridge-gallery-access-update'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c1106364-463f-58b1-ad5f-816cfd88fee5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: adc07c39-1245-5d34-bdfe-f9d5d0494315
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b738ea18-1fdc-5007-b5b4-061bf054e4f5
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b88c285c-a01b-5721-84af-b046384fd392
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e0bee45-b8ec-5165-80fa-540bde567c3e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 142a6ea1-2ac0-5ba7-9ea5-9bf0ad42bc5a
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

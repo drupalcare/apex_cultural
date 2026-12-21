@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0ade3e73-7d62-5f56-9e4a-2f7b900ef483
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e32ae7f6-c31e-58ab-8298-f58d5ac00134: node
+    7fed72e9-f551-54dd-9736-45455d5895f5: file
+    96a79f7d-53cc-51fe-ac27-09b678f7b035: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Bridge Gallery access update'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-bridge-gallery-access-update
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Bridge Gallery access update'
+      options: {  }
+      target_uuid: e32ae7f6-c31e-58ab-8298-f58d5ac00134
+      uri: 'internal:/press-room/bridge-gallery-access-update'
+  fw_row_image:
+    -
+      alt: 'Plan of the bridge: 22 steps from Level 3 across the service road to the gallery'
+      title: ''
+      width: 1600
+      height: 1216
+      entity: 7fed72e9-f551-54dd-9736-45455d5895f5
+  fw_row_kicker:
+    -
+      value: 'February 16, 2027'
+  fw_row_label:
+    -
+      value: Access
+  fw_row_list:
+    -
+      entity: 96a79f7d-53cc-51fe-ac27-09b678f7b035
+  fw_row_text:
+    -
+      value: '<p>Twenty-two steps and no working elevator. Call the access line before you travel.</p>'
+      format: fw_basic

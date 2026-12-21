@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a0ce562-91be-5097-9ef7-42e668e87041
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    823e1ef2-ea52-55d3-911f-ff888f4d34cf: node
+    0139fbb4-2db7-5862-b2ac-20326759da5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The museum in 45 minutes'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-museum-in-45-minutes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '3pm Thursday, and Sunday at 11:30am too, Tour, free'
+  fw_row_link:
+    -
+      title: 'Introductory tours'
+      options: {  }
+      target_uuid: 823e1ef2-ea52-55d3-911f-ff888f4d34cf
+      uri: 'internal:/events/introductory-tours'
+  fw_row_list:
+    -
+      entity: 0139fbb4-2db7-5862-b2ac-20326759da5d
+  fw_row_tab:
+    -
+      value: 'Introductory tours'
+  fw_row_text:
+    -
+      value: '<p>Meet at the Level 1 desk on Harbor Street. The guide covers the highlights of the collection and takes questions along the way.</p>'
+      format: fw_basic

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: a9cfc6b6-f18a-5d0e-8667-52a9284b8798
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    0f51ffdb-f9e7-5cef-95ad-d18c4c06782f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Visit
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m612-120-263-93-179 71q-17 9-33.5-1T120-173v-558q0-13 7.5-23t19.5-15l202-71 263 92 178-71q17-8 33.5 1.5T840-788v565q0 11-7.5 19T814-192l-202 72Zm-34-75v-505l-196-66v505l196 66Zm60 0 142-47v-512l-142 54v505Zm-458-12 142-54v-505l-142 47v512Zm458-493v505-505Zm-316-66v505-505Z"/></svg>'
+          position: before
+      target_uuid: 0f51ffdb-f9e7-5cef-95ad-d18c4c06782f
+      uri: 'internal:/visit-plan-your-visit'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 4
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

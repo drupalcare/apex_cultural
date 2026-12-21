@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f98619c4-311a-5760-a490-239a9a9f6e6b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-quiet-loud-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-quiet-loud-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18279
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7135110a-6c61-5cd7-bc5d-9743306d5fa1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-gallery-wall-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-gallery-wall-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14404
+  status:
+    -
+      value: true

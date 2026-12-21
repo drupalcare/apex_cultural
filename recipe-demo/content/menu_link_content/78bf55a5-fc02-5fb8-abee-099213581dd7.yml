@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 78bf55a5-fc02-5fb8-abee-099213581dd7
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    4e43bf1a-2ba7-58ad-b566-92e657a67026: menu_link_content
+    917abb3d-dfa5-5986-aece-3931d251d4c8: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Schools and educators'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 917abb3d-dfa5-5986-aece-3931d251d4c8
+      uri: 'internal:/schools-and-educators'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 11
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:4e43bf1a-2ba7-58ad-b566-92e657a67026'
+  revision_translation_affected:
+    -
+      value: true

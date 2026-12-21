@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 0caab626-0d4c-5f37-92e7-4194e034b99b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-weather-systems-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-weather-systems-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 39829
+  status:
+    -
+      value: true

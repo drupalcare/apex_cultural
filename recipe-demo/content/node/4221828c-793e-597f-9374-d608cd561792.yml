@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4221828c-793e-597f-9374-d608cd561792
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e3a28e69-a1c7-5ac4-98dc-595d80a308f7: node
+    ffe988b9-16ca-5452-a4a7-d66f0b7424a1: file
+    96a79f7d-53cc-51fe-ac27-09b678f7b035: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Five plays for 2027'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-five-plays-for-2027
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Five plays for 2027'
+      options: {  }
+      target_uuid: e3a28e69-a1c7-5ac4-98dc-595d80a308f7
+      uri: 'internal:/season-overview'
+  fw_row_image:
+    -
+      alt: 'The theater stage, seen from rows of red seats'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: ffe988b9-16ca-5452-a4a7-d66f0b7424a1
+  fw_row_kicker:
+    -
+      value: 'January 19, 2027'
+  fw_row_label:
+    -
+      value: News
+  fw_row_list:
+    -
+      entity: 96a79f7d-53cc-51fe-ac27-09b678f7b035
+  fw_row_text:
+    -
+      value: '<p>The season runs from The Cherry Orchard in March to The Quiet Loud in December.</p>'
+      format: fw_basic

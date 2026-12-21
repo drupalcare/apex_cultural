@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:4c766997-b346-5000-bb80-fe51da12c543'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_cultural
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-callout
+id: apex_cultural_highlight
+theme: apex_cultural
+region: highlight
+weight: 0
+provider: null
+plugin: 'block_content:4c766997-b346-5000-bb80-fe51da12c543'
+settings:
+  id: 'block_content:4c766997-b346-5000-bb80-fe51da12c543'
+  label: Highlight
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d1b1dbfc-6d0d-591d-b75a-8db042fe849e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a7d5ee56-9d3c-5d22-b3aa-7145411fe5d6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'ASL-interpreted performance'
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-asl-interpreted-performance-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Aug 5'
+  fw_row_list:
+    -
+      entity: a7d5ee56-9d3c-5d22-b3aa-7145411fe5d6
+  fw_row_text:
+    -
+      value: '<p>Thursday, August 5, 2027 at 7:30pm, with interpreters at the side of the stage.</p>'
+      format: fw_basic

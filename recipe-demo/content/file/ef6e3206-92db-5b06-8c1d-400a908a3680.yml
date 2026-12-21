@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ef6e3206-92db-5b06-8c1d-400a908a3680
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-achebe-foundry-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-achebe-foundry-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26098
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d97f3492-1bf3-5057-89dc-a10c5ea087e9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-lunchtime-look-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-lunchtime-look-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18887
+  status:
+    -
+      value: true

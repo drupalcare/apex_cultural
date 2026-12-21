@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e4cb1a31-6795-5029-85e5-83ba064a9643
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    841769ce-e5ad-5a63-82c3-bda33aa74e83: node
+    b8d6dffe-3650-54be-9957-c930974d6ec2: file
+    96a79f7d-53cc-51fe-ac27-09b678f7b035: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sketchbooks closes on January 10'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sketchbooks-closes-on-january-10
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Sketchbooks closes on January 10'
+      options: {  }
+      target_uuid: 841769ce-e5ad-5a63-82c3-bda33aa74e83
+      uri: 'internal:/events/cutler-sketchbooks'
+  fw_row_image:
+    -
+      alt: 'An open sketchbook with a pencil drawing of the lake'
+      title: ''
+      width: 1600
+      height: 2133
+      entity: b8d6dffe-3650-54be-9957-c930974d6ec2
+  fw_row_kicker:
+    -
+      value: 'January 8, 2027'
+  fw_row_label:
+    -
+      value: News
+  fw_row_list:
+    -
+      entity: 96a79f7d-53cc-51fe-ac27-09b678f7b035
+  fw_row_text:
+    -
+      value: '<p>Forty-one leaves from 1928 return to the vault after four months in the galleries.</p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f15b510d-278a-50d8-b2d6-2f3cb7f24f95
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-guided-tour-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-guided-tour-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17454
+  status:
+    -
+      value: true

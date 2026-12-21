@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c226d06b-7c08-517e-b458-243f7f4a93bf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8b51f05d-b25f-5745-ac5c-da5a135af86f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Introductory tours'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-introductory-tours-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 3pm
+  fw_row_kicker:
+    -
+      value: 'Tour, free'
+  fw_row_label:
+    -
+      value: 'Thursday and Sunday'
+  fw_row_list:
+    -
+      entity: 8b51f05d-b25f-5745-ac5c-da5a135af86f
+  fw_row_text:
+    -
+      value: '<p>The museum in 45 minutes, from the Level 1 desk. Sunday has a second tour at 11:30am.</p><p><a href="/events/introductory-tours">Dates</a></p>'
+      format: fw_basic

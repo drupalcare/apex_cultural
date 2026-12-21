@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 461e7d37-2039-5cd7-b038-b267605eff70
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-person-marchetti-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-person-marchetti-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19058
+  status:
+    -
+      value: true

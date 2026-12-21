@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: aa41d250-e330-5029-bee4-adc247157d07
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    cd8742a8-358b-5cfd-a1be-3d7bba5ae1b4: menu_link_content
+    5e7c53c3-0c7f-512f-9ea9-e408a324a24a: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Membership
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 5e7c53c3-0c7f-512f-9ea9-e408a324a24a
+      uri: 'internal:/membership'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 13
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:cd8742a8-358b-5cfd-a1be-3d7bba5ae1b4'
+  revision_translation_affected:
+    -
+      value: true

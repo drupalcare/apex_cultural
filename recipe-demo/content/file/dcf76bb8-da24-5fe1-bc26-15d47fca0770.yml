@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: dcf76bb8-da24-5fe1-bc26-15d47fca0770
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-salt-water-ballads-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-salt-water-ballads-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 34472
+  status:
+    -
+      value: true

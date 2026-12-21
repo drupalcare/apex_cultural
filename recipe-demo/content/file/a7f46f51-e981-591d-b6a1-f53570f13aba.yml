@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a7f46f51-e981-591d-b6a1-f53570f13aba
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: cultural-work-squall-line-art.png
+  uri:
+    -
+      value: 'public://hatchout/cultural-work-squall-line-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14288
+  status:
+    -
+      value: true

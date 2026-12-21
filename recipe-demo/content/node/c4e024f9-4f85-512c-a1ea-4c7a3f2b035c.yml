@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c4e024f9-4f85-512c-a1ea-4c7a3f2b035c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    29931c65-9f98-5bf2-8277-d588dd86b47f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Introductory tour'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-introductory-tour
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Thursday
+  fw_row_kicker:
+    -
+      value: 'Tour, free'
+  fw_row_list:
+    -
+      entity: 29931c65-9f98-5bf2-8277-d588dd86b47f
+  fw_row_text:
+    -
+      value: '<p>3pm from the Level 1 desk. It lasts 45 minutes, and the guide takes questions.</p>'
+      format: fw_basic

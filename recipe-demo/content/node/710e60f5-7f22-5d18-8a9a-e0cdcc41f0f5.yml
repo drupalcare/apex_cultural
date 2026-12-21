@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 710e60f5-7f22-5d18-8a9a-e0cdcc41f0f5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9c9efc35-6e54-59ea-8bb5-e046ff49e4b9: node
+    0139fbb4-2db7-5862-b2ac-20326759da5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The museum after hours'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-museum-after-hours
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'April 9 Friday, 6pm to 10pm, Teens and young adults, free'
+  fw_row_link:
+    -
+      title: 'Teen Council Late'
+      options: {  }
+      target_uuid: 9c9efc35-6e54-59ea-8bb5-e046ff49e4b9
+      uri: 'internal:/events/teen-council-late'
+  fw_row_list:
+    -
+      entity: 0139fbb4-2db7-5862-b2ac-20326759da5d
+  fw_row_tab:
+    -
+      value: 'Teen Council Late'
+  fw_row_text:
+    -
+      value: '<p>The Teen Council chooses the music, the talks and the activities, and the galleries stay open until 10pm. Bring a friend.</p>'
+      format: fw_basic
