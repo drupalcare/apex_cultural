@@ -226,11 +226,11 @@
   --pb-pattern-stage-bg: var(--apex-scheme-primary);
 }
 
-body.hx-pg-page-collection-object .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc {
+body:is(.hx-pg-page-collection-object, .hx-pg-page-ash-splint-basket, .hx-pg-page-harbor-mouth, .hx-pg-page-ships-knee-pattern, .hx-pg-page-whale-vertebra) .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc {
   background: var(--apex-scheme-primary);
 }
 
-body.hx-pg-page-collection-object .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title::before {
+body:is(.hx-pg-page-collection-object, .hx-pg-page-ash-splint-basket, .hx-pg-page-harbor-mouth, .hx-pg-page-ships-knee-pattern, .hx-pg-page-whale-vertebra) .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title::before {
   background: var(--apex-scheme-primary);
 }
 
@@ -319,8 +319,10 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: #7d6121;
 }
 
+/* The ground is clear here, so a font icon (Material Symbols, colored by --r-button-text in the Paragraphs Bundles bridge) takes the gold of the drawn icons below. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
+  --r-button-text: #7d6121;
 
   border-color: transparent;
   box-shadow: none;
@@ -511,11 +513,11 @@ body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-fact
 }
 
 /* Round 45, guide: the gold rule under the "Go further" heading. */
-.apex-page .apex-main .hx-pg-guide .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
+.apex-page .apex-main :is(.hx-pg-guide, .hx-pg-page-the-cherry-orchard) .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
   border-block-end-color: #7d6121;
 }
 
 /* Round 46, guide rule: the gold rule under the tab section heading. */
-body .apex-page .apex-main .hx-pg-guide .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-content__full > .pb-content__title {
+body .apex-page .apex-main :is(.hx-pg-guide, .hx-pg-page-the-cherry-orchard) .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-content__full > .pb-content__title {
   border-block-end-color: #7d6121;
 }
