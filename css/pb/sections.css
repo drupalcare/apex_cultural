@@ -94,8 +94,18 @@
   font-size: calc(var(--apex-px16) + var(--apex-px6));
 }
 
+/* Clear space between the state-icon block and the notice text; beats the Paragraphs Bundles reading-gutter rule that zeroes it. */
+body:not(.path-admin).page-node-type-pb-content .apex-page .apex-main .node--view-mode-full .paragraphs-bundles.pb-alert.hx-sc-band-alert-docket .pb-ui-inner > .pb-alert__content.pb-content__full {
+  padding-inline-start: var(--apex-px20);
+}
+
 .hx-sc-band-alert-docket a {
   text-decoration: underline;
+}
+
+/* The secondary link sat flush under the primary button; buttons never touch text. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-link-secondary {
+  margin-block-start: var(--apex-px20);
 }
 
 .hx-sc-features-two-columns-picture-text {
@@ -491,7 +501,8 @@
   font-size: 18px;
 }
 
-body[class*="hx-pg-"] main {
+/* The demo pages' type scale (16px floor); the added :not() keeps it above the narrow-width main rule below. */
+body[class*="hx-pg-"]:not(.path-admin) .apex-page main.apex-main__slot--content {
   --apex-text-2xs: 1rem;
   --apex-text-xs: 1rem;
   --apex-text-sm: 1rem;
@@ -1156,7 +1167,7 @@ body[class*="hx-pg-"] main {
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.0625rem;
 
     font-size: var(--apex-text-base);
