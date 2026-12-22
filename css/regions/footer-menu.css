@@ -1,20 +1,14 @@
 /**
  * @file
- * APEX Cultural: the footer menu row (the nav_footer region), layout only.
- *
- * Source: the approved mockup, mockups/view/cultural/v001/home.html.
- * Verdicts (CSS-10): SUB; APEX has no setting for the row spacing.
+ * APEX Cultural: the footer menu row, layout only.
  */
 
 @layer apex.subtheme {
-  /* The footer menu band: a line above, 10px above and below the row, no inner padding of its own (mockup .base). */
   .apex-nav-footer .apex-container__inner {
     padding-block: var(--apex-px10);
     border-block-start: var(--apex-border-thin) solid var(--r-border);
   }
 
-  /* One row from the left, 24px between links, no link padding (the APEX menu's own variables, set on the menu itself),
-     36px rows, the 21px icon 7.65px before its words, as in the mockup (.base ul, .base a, [data-icon]::before). */
   .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -39,7 +33,6 @@
     margin-inline-end: 0.45em;
   }
 
-  /* The copyright line: 16px, 14px above and below, the credit pushed to the right, 6px by 32px between parts (mockup .copy). */
   .apex-copyright__inner {
     padding-block: calc(var(--apex-px12) + var(--apex-px2));
   }
@@ -52,7 +45,6 @@
     font-size: inherit;
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;

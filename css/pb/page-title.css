@@ -1,12 +1,6 @@
 /**
  * @file
- * APEX Cultural: the page heading (h1) of the system pages, drawn as in the mockup.
- *
- * Source: the approved mockup, mockups/view/cultural/v001: the system pages' `.sys h1.sys__title` (2.1rem to 3.2rem,
- * 1.1 line, the same on all 12 sites).
- * Outside any cascade layer: apex_patterns sets this title outside any layer (css/pb-sl-text--intro.css), so a layered
- * rule loses (measured 2026-12-13). The selector names `.paragraphs-bundles` and the pattern's class (CSS-88 exception
- * for css/pb/).
+ * APEX Cultural: the page heading of the system pages, drawn.
  */
 
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {

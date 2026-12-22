@@ -1,24 +1,14 @@
 /**
  * @file
- * APEX Cultural: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/cultural/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Cultural's own look; APEX has no setting for the logo
- * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py.
- * The logo sits in the left rail (css/regions/rail.css).
+ * APEX Cultural: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Logo 50px high, 10px before the name, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px2));
   }
 
-  /* Logo and name side by side: apex_theme's header CSS, which makes the
-     wrapper a row, is not attached when the branding sits in the rail. */
   .hx-sc-site-logo .apex-branding__wrapper {
     display: flex;
     align-items: center;
@@ -31,9 +21,6 @@
     line-height: var(--apex-leading-display);
   }
 
-  /* The name is a plain heading-colored word, not an underlined link, as in the mockup (.brand). */
-  /* DM Serif Display (the heading font) is not in APEX's site-name font list,
-     so the name takes the heading font here, as in the mockup (.brand__name). */
   .hx-sc-site-logo .site-name-link {
     text-decoration: none;
     font-family: var(--apex-font-heading);

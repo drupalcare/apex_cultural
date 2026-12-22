@@ -2,24 +2,8 @@
  * @file
  * APEX Cultural: "Audio guide", a story read aloud by the device, by chapter.
  *
- * On a full story page (body.apex-article-page) this adds, right before the
- * story (article.node--type-apex-article), a Listen/Pause button, a Stop
- * button, a list of chapters made from the story's visible h2 headings and
- * a status line. Listen reads the story from the start; choosing a chapter
- * reads from that heading on. The chapter being read is marked with
- * aria-current in the list.
- *
- * The browser's own speech engine (speechSynthesis) does the reading; nothing
- * is sent to a server and nothing is saved. The story text is read in short
- * pieces, one per heading, paragraph, list item or quote, from innerText, so
- * hidden content is skipped. Nothing is added or changed inside the story
- * markup (Paragraphs Bundles): the controls sit outside it.
- *
- * Progressive enhancement: without JavaScript, without speechSynthesis or
- * without the story element, nothing is added and the page is as before.
- * Reading never starts on its own; screen-reader users keep their own reader.
- *
- * Speech mechanics follow apex_nonprofit/js/listen.js.
+ * Adds Listen/Pause and Stop buttons and a chapter list before a full story,
+ * using the browser's speechSynthesis. Without it, nothing is added.
  *
  * @requires core/drupal
  * @requires core/once
@@ -27,19 +11,16 @@
 
 (function (Drupal, once) {
   /**
-   * Longest piece handed to the speech engine at once, in characters.
+   * Longest piece handed to the speech engine, in characters.
    *
-   * Some engines stop a long utterance part way through, so long paragraphs
-   * are split at sentence ends, then at commas, then at spaces.
+   * Some engines stop a long utterance part way through.
    *
    * @constant {number}
    */
   const MAX_CHUNK = 220;
 
   /**
-   * The story elements read as one block each.
-   *
-   * Generic HTML only, never Paragraphs Bundles or VVJ classes.
+   * The story elements read as one block each (generic HTML only).
    *
    * @constant {string}
    */
@@ -49,10 +30,10 @@
    * Splits one line of text into pieces no longer than MAX_CHUNK.
    *
    * @param {string} text
-   *   One line, whitespace already collapsed.
+   *   One line.
    *
    * @return {string[]}
-   *   The pieces, in reading order.
+   *   The pieces.
    */
   function splitLong(text) {
     if (text.length <= MAX_CHUNK) {
@@ -92,7 +73,7 @@
    *   The element.
    *
    * @return {string[]}
-   *   Its non-empty lines, whitespace collapsed. Empty when hidden.
+   *   Its non-empty lines; empty when hidden.
    */
   function linesOf(el) {
     if (el.closest('.visually-hidden, [hidden], [aria-hidden="true"]')) {
@@ -107,18 +88,15 @@
   }
 
   /**
-   * Collects the story's reading queue at the moment reading starts.
+   * Collects the story's reading queue when reading starts.
    *
    * @param {HTMLElement} story
    *   The story element.
    * @param {HTMLElement[]} chapters
-   *   The chapter headings, in document order.
+   *   The chapter headings.
    *
    * @return {{queue: Array, starts: number[]}}
-   *   queue: the pieces in reading order, each {text, pos, chapter}, where pos
-   *   is the block's place in the story and chapter the index of the chapter
-   *   it belongs to (-1 before the first chapter). starts: each chapter
-   *   heading's place in the story (-1 when it is no longer there).
+   *   The pieces {text, pos, chapter} and each chapter's place in the story.
    */
   function collectQueue(story, chapters) {
     // Document order of every element in the story, for "comes after".
@@ -155,7 +133,7 @@
    * @type {Drupal~behavior}
    *
    * @prop {Drupal~behaviorAttach} attach
-   *   Builds the guide once per story, only when the browser can speak.
+   *   Builds the guide once per story.
    */
   Drupal.behaviors.apexCulturalAudioGuide = {
     attach(context) {
@@ -171,7 +149,6 @@
         const lang = document.documentElement.lang || '';
         const uid = `apex-cultural-audio-guide-${Math.random().toString(36).slice(2, 8)}`;
 
-        // Chapters: the story's own visible h2 headings, in order.
         const chapters = Array.from(story.querySelectorAll('h2')).filter(
           (h) => linesOf(h).length > 0,
         );
@@ -233,12 +210,10 @@
 
         story.before(guide);
 
-        // 'idle', 'playing' or 'paused'.
         let state = 'idle';
         // Bumped on every start and stop, so the end event of a cancelled
         // utterance never moves reading on.
         let run = 0;
-        // The chapter marked as current, -1 for none.
         let current = -1;
 
         function chapterName(index) {
@@ -320,7 +295,6 @@
           synth.speak(utterance);
         }
 
-        // Starts reading at a chapter, or from the start when index is -1.
         function start(index) {
           const { queue, starts } = collectQueue(story, chapters);
           let first = 0;

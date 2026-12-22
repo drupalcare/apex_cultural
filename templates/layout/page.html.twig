@@ -1,23 +1,12 @@
 {#
 /**
  * @file
- * APEX Cultural page: a left rail beside the page, as in the mockup.
+ * APEX Cultural page: a left rail beside the page.
  *
- * Extends apex_theme's page.html.twig. The nav_offcanvas region (logo,
- * opening hours, Plan your visit, main menu) is printed as an always-open
- * rail by partials/_rail.html.twig, inside a two-column shell that holds the
- * whole page after the highlight band:
- * - flow: the highlight band, then the shell opens with the rail; every other
- *   slot of the parent's flow is printed in the parent's order. The parent's
- *   off-canvas slot is not printed: the rail replaces it.
- * - slot_header_nav: the parent's header without its off-canvas button (the
- *   rail is always open).
- * - tail: the bottom slots, then the shell closes, then the footer, footer
- *   menu and copyright at full width under the rail, as in the mockup (its
- *   rail ends where the footer starts). Every slot of the parent's tail is
- *   printed in the parent's order.
- * If apex_theme adds a slot to flow, add it here too (parent: apex_git
- * 16fd3af4).
+ * Extends apex_theme's page.html.twig. The nav_offcanvas region is printed as
+ * an always-open rail (partials/_rail.html.twig) inside a two-column shell
+ * after the highlight band; the footer sits under it at full width. If
+ * apex_theme adds a slot to flow or tail, add it here too.
  */
 #}
 {% extends '@apex_theme/layout/page.html.twig' %}

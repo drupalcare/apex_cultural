@@ -1,15 +1,8 @@
 /**
  * @file
- * APEX Cultural: the footer brand block (logo, name, contact lines) and the social links.
- *
- * Source: the approved mockup, mockups/view/cultural/v001/home.html (.foot__brand, .brand, .chip, .foot li a, .social).
- * Colors: css/scheme/apex_cultural-scheme.css (the chip ground and the name).
- * In css/pb/ because Paragraphs Bundles sizes its paragraphs, icons and links outside any layer (website rule CSS-88);
- * every selector names the footer block class.
+ * APEX Cultural: the footer brand block and the social links.
  */
 
-/* The logo and the name share one row: the logo paragraph and the name paragraph sit in the same grid cell, the name set
- * in past the 50px chip and 10px after it, 12px above the contact lines (mockup .brand gap 10px, .foot .brand margin 12px). */
 .apex-footer .hx-sc-footer-block {
   display: grid;
 }
@@ -24,7 +17,6 @@
   margin-block-end: 12px;
 }
 
-/* The chip: the 30px-wide logo with 6px above and below and 10px at the sides (mockup .chip, img 30x41). */
 .apex-footer .hx-sc-footer-block .hx-sc-band-image .pb-image__inner {
   justify-content: flex-start;
   margin: 0;
@@ -42,7 +34,6 @@
   block-size: 41px;
 }
 
-/* The name: 26px heading font on one line (22px under 640px), no underline (mockup .brand__name). */
 .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .hx-sc-prose-simple {
   margin: 0 0 12px 60px;
   padding: 0;
@@ -66,8 +57,6 @@
   text-decoration: none;
 }
 
-/* Contact lines: the 21px icon 7.65px before the words, one 36px row each, from the column edge (mockup .foot li a,
- * [data-icon]::before 1.25em and .45em). Paragraphs Bundles centers icon paragraphs and draws their icons at 80px. */
 .apex-footer .hx-sc-footer-block .hx-sc-band-icon,
 .apex-footer .hx-sc-footer-block .pb-icon__inner {
   margin: 0;
@@ -114,8 +103,6 @@
   text-decoration: none;
 }
 
-/* Social links: the icon beside its 17px name, no ring, 36px rows, 24px apart, 16px under the contact lines (mockup
- * .social ul, .foot__brand gap 16px). */
 .apex-footer .hx-sc-social-links {
   margin-block-start: 16px;
 }

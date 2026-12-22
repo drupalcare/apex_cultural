@@ -1,13 +1,6 @@
 /**
  * @file
  * APEX Cultural: the left rail and the two-column shell, layout only.
- *
- * Source: the approved mockup, mockups/view/cultural/v001/home.html (.shell,
- * .rail). Markup: templates/layout/page.html.twig and partials/_rail.html.twig.
- * Colors are in css/scheme/apex_cultural-scheme.css (CSS-87).
- * The rail sits beside the page from 62rem (992px), the main menu's own
- * breakpoint setting, so the menu stops folding at the same width the rail
- * opens (CSS-61). Below it the rail stacks above the page.
  */
 
 @layer apex.subtheme {
@@ -18,31 +11,25 @@
     padding-block: var(--apex-px16);
   }
 
-  /* apex_theme gives .apex-offcanvas a drawer shadow; the rail is not a drawer. */
   .apex-cultural-rail {
     box-shadow: none;
   }
 
-  /* Opening hours between two 2px rules, 12px inside them, as in the mockup (.today). */
   .hx-sc-header-block {
     border-block: var(--apex-border-medium) solid;
     padding-block: var(--apex-px12);
   }
 
-  /* Opening-hours line: 1.35 leading (23px at 17px), as in the mockup (.today p). */
   .hx-sc-header-block p {
     line-height: var(--apex-leading-xl);
   }
 
-  /* Main menu: heading font at the large text step (about 21px at 1440), links
-     flush with the rail edge, a rule above each item, as in the mockup (.nav). */
   .hx-sc-main-menu {
     --apex-menu-padding-inline: 0;
     --apex-menu-padding-block: 0;
     --apex-menu-toggler-size: calc(var(--apex-px48) - var(--apex-px4));
   }
 
-  /* Section links: 21px at every width, as in the mockup (.nav__link); APEX's fluid large size drops to 16px on phones. */
   .hx-sc-main-menu .apex-menu__link--main {
     font-family: var(--apex-font-heading);
     font-size: 1.3125rem;
@@ -51,7 +38,6 @@
     min-block-size: calc(var(--apex-px48) - var(--apex-px2));
   }
 
-  /* Submenu toggle 44x44, as in the mockup (.nav__tog). */
   .hx-sc-main-menu .apex-menu__toggler {
     block-size: calc(var(--apex-px48) - var(--apex-px4));
     padding: 0;
@@ -66,8 +52,6 @@
     border-block-start: var(--apex-border-thin) solid;
   }
 
-  /* The phone "Menu" fold button: 44px high (the rail's menu padding is 0, which left it 23px) and only as wide as its
-   * label, as in the mockup (97x44). Look: apex_menu css/theme/apex-menu-side-base.css:267. */
   .hx-sc-main-menu .apex-menu__fold-toggle {
     align-self: flex-start;
     inline-size: auto;
@@ -75,16 +59,12 @@
     padding-inline: var(--apex-px16);
   }
 
-  /* The rail's text is 17px at every width (APEX's fluid base and the off-canvas region shrink it to 14px on phones), as
-   * in the mockup (.rail). */
   .apex-cultural-rail {
     --apex-text-base: 1.0625rem;
 
     font-size: 1.0625rem;
   }
 
-  /* Phone: the "Menu" button sits at the right of the logo row, 20px from the edge, as in the mockup (.rail__top);
-   * its list opens below the rail's other parts. */
   @media (max-width: 61.99rem) {
     .apex-cultural-rail__inner {
       position: relative;
@@ -94,12 +74,10 @@
       position: static;
     }
 
-    /* With its button moved up and its list closed, the menu adds no row of its own (the rail's 14px gap). */
     .apex-cultural-rail__inner > .hx-sc-main-menu {
       margin-block-start: calc(-1 * (var(--apex-px12) + var(--apex-px2)));
     }
 
-    /* Open, the list starts 13px under the rail's other parts, as in the mockup (.nav margin-top). */
     .hx-sc-main-menu:has(.apex-menu__fold-toggle[aria-expanded="true"]) .apex-menu__fold {
       margin-block-start: calc(var(--apex-px12) + var(--apex-border-thin));
     }
@@ -112,14 +90,12 @@
   }
 
   @media (min-width: 62rem) {
-    /* 288px rail, the page beside it. */
     .apex-cultural-shell {
       display: grid;
       grid-template-columns: 18rem minmax(0, 1fr);
       align-items: start;
     }
 
-    /* The rail stays in view while the page scrolls, and scrolls itself when taller than the screen. */
     .apex-cultural-rail {
       position: sticky;
       inset-block-start: 0;

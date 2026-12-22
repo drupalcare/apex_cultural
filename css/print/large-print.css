@@ -1,29 +1,11 @@
 /**
  * @file
- * APEX Cultural: "Large-print guide", a printed story page as a large-print handout (print only).
- *
- * Applies only on a full story page (body.apex-article-page) and only in print:
- * the site chrome is hidden, the story is set in 16pt type on lines of at most
- * 65 characters, black on white.
- *
- * Source of the figures: UK government, "Accessible communication formats",
- * https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats
- * (read 2026-12-12): large print is "a point size of 16 and above"; "Allow 50 to
- * 65 characters, including spaces, per line." That page gives no line-spacing
- * figure, so the 1.5 line height below is a design choice, not a cited number.
- *
- * Already in apex_theme print rules (not repeated here): colors reset to
- * --apex-print-text on a transparent ground, headings kept with their text,
- * images and blockquotes kept whole, the main menu and overlays hidden
- * (css/base/apex-base.css, css/layout/apex-layout.css).
- *
- * The audio guide is built by js/audio-guide.js; its class is hidden here.
- * Colors: none beyond the theme's print text color.
+ * APEX Cultural: "Large-print guide", a printed story page as a large-print handout.
  */
 
 @layer apex.subtheme {
   @media print {
-    /* Site chrome off: the rail (logo, menu), alert bar, breadcrumb, footer menus, copyright, messages, login overlay. */
+    /* Site chrome is hidden in print. */
     body.apex-article-page .apex-cultural-rail,
     body.apex-article-page .apex-highlight,
     body.apex-article-page .apex-breadcrumb,
@@ -46,7 +28,6 @@
       display: none !important;
     }
 
-    /* The story: 16pt, 1.5 line height, lines of at most 65 characters. */
     body.apex-article-page {
       font-size: 16pt;
       line-height: 1.5;
@@ -78,7 +59,6 @@
       line-height: 1.5;
     }
 
-    /* Images stay, whole and inside the page; the caption follows its picture. */
     body.apex-article-page article.node--type-apex-article img {
       max-inline-size: 100%;
       block-size: auto;
@@ -88,7 +68,7 @@
       break-inside: avoid;
     }
 
-    /* Links print as plain underlined words: a web address on paper cannot be followed, and CSS cannot test an address's length, so none is printed. */
+    /* Links print as plain underlined words; a web address is not printed because CSS cannot test its length. */
     body.apex-article-page a[href]::after {
       content: none;
     }

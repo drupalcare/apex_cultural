@@ -1,18 +1,6 @@
 /**
  * @file
  * APEX Cultural: "Plan your visit" in the rail's opening hours, a bold 44px pill.
- *
- * Source: the approved mockup, mockups/view/cultural/v001/home.html (.today .btn).
- * The link is the last paragraph of a Paragraphs Bundles text paragraph in the
- * opening-hours block (fw_basic strips link classes, so it is named by place).
- * Paragraphs Bundles resets every link in its
- * paragraphs outside any cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
- * `all: unset`), so a layered rule cannot shape it; this file is outside a layer
- * and names the PB class (CSS-88 exception, never above 0,2,0).
- * The prose-link underline (.paragraphs-bundles p a[href], 0,2,2) sets only the
- * line; the pill hides it with a transparent line color, since its shape, not
- * an underline, marks it as a control.
- * Colors: the region's button roles (--r-button-*), as the mockup's .btn.
  */
 
 .hx-sc-header-block .paragraphs-bundles p:last-child > a[href] {
@@ -32,8 +20,6 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* The opening hours: no paragraph spacing of Paragraphs Bundles' own; the line and the button 10px apart between the
- * block's rules, as in the mockup (.today: gap 10px; .today p: margin 0). */
 .hx-sc-header-block .paragraphs-bundles,
 .hx-sc-header-block .paragraphs-bundles .pb-ui-inner,
 .hx-sc-header-block .paragraphs-bundles .pb-content__full {

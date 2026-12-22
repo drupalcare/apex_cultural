@@ -1,29 +1,24 @@
 /**
  * @file
- * APEX Cultural: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_cultural/scheme library.
+ * APEX Cultural: color declarations of the theme's own CSS.
  */
 
-/* The rail: the off-canvas region's colors, a rule on its page side. */
+/* Rail. */
 .apex-cultural-rail {
   color: var(--r-text);
   border-inline-end: var(--apex-border-thin) solid var(--r-border);
   background-color: var(--r-background);
 }
 
-/* The footer logo chip: the scheme's light ink, as in the mockup (css/pb/footer.css sizes it). */
 .apex-footer .hx-sc-footer-block .hx-sc-band-image .pb-svg--art {
   background-color: var(--apex-scheme-ink-light);
 }
 
-/* Footer brand name (css/pb/footer.css sets its size): the footer's heading color, as in the mockup. */
 .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .hx-sc-prose-simple p a {
   color: var(--r-heading);
 }
 
-/* Audio guide (css/components/audio-guide.css sets its layout): framed panel, chapters as links. */
+/* Audio guide. */
 .apex-cultural-audio-guide {
   border-color: var(--r-border);
 }
@@ -38,13 +33,11 @@
   background-color: transparent;
 }
 
-/* The site name in the rail: the region's heading color, as in the mockup (.brand__name).
-   Set on the wrapper: apex_theme makes the link inherit at (1,1,1). */
 .hx-sc-site-logo .site-name {
   color: var(--r-heading);
 }
 
-/* Opening hours: gold rules (the region's button color) and a heading-colored first line, as in the mockup (.today). */
+/* Opening hours. */
 .hx-sc-header-block {
   border-color: var(--r-button-background);
 }
@@ -53,7 +46,6 @@
   color: var(--r-heading);
 }
 
-/* Main menu: a border-colored rule above each item; the current page in the heading color. */
 .hx-sc-main-menu .apex-menu__item--menubar {
   border-color: var(--r-border);
 }
@@ -62,7 +54,7 @@
   color: var(--r-heading);
 }
 
-/* Home page content sections (css/pb/sections.css sets their layout). Rules are the border color; gold rules the button color, as in the mockup. */
+/* Home page sections. */
 .hx-pg-home .hx-sc-prose-simple,
 .hx-sc-links-link-quick-links,
 .hx-sc-band-one-column,
@@ -90,7 +82,7 @@
   color: var(--r-link-hover);
 }
 
-/* Quick links: pills in the heading color with a border-colored frame. */
+/* Quick links. */
 .hx-sc-links-link-quick-links a {
   color: var(--r-heading);
   border-color: var(--r-border);
@@ -100,7 +92,6 @@
   border-color: currentColor;
 }
 
-/* Lead exhibition: kicker and figures in the heading color, a pill button, a plate framed in the text color. */
 .hx-it-content-home-hero-weather-i1 :where(p):first-child,
 .hx-it-content-home-hero-weather-i1 b {
   color: var(--r-heading);
@@ -122,7 +113,6 @@
   background-color: var(--r-form-background);
 }
 
-/* Stage grounds and the notice's state mark: the heading color (the palette oxblood), as in the mockup. */
 .hx-sc-band-alert-docket {
   --pb-alert-state-color: var(--r-heading);
 }
@@ -144,9 +134,7 @@
   background-color: var(--r-form-background);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Beats the solid button surface apex_form gives every button in a paragraph (0,4,0, outside the layers). */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -176,22 +164,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-pattern:is(.hx-sc-band-three-d-flip-box-cube, .hx-sc-band-three-d-flip-box-cube *) {
   --r-background: #fff;
   --r-text: #4a3f41;
@@ -252,29 +236,20 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: var(--r-heading);
   background: none;
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
-/* End of the generated band grounds. */
-
-/* Footer icons follow the footer text color. */
 .apex-page .apex-footer .pb-icon .pb-svg svg,
 .apex-page [class*="footer"] .pb-icon .pb-svg svg {
   color: var(--r-text);
 }
 
-/* Lead story panel, home page by its mockup. */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text:has(.hx-it-content-home-feature-stories-lead-i1) :is(.pb-two-columns, .pb-col-right) {
   background-color: #f4eee1;
 }
 
-/* Membership tabs and story titles, home page by its mockup. */
 .hx-pg-home .apex-page .apex-main .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(:is(.hx-it-content-home-rows-week-i1, .hx-it-content-home-tabs-membership-i1)) .vvjt-pane-inner .vvj-title.vvj-title {
   color: var(--r-heading);
 }
 
-/* Opening block: red title and white button words, home page by its mockup. */
 .hx-pg-home .apex-page .apex-main .hx-it-content-home-hero-weather-i1 h1 {
   color: var(--r-heading);
 }
@@ -283,13 +258,11 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: var(--r-button-text);
 }
 
-/* Days of the week and story titles read red, as in the mockup. */
 .hx-pg-home .apex-page .apex-main :is(.hx-it-content-home-links-stories-i1, .hx-it-content-home-links-stories-i2) h3 a,
 .hx-pg-home .apex-page .apex-main .hx-it-content-home-rows-week-i2 .vvja.vvj-pattern .vvja-item .vvj-time.vvj-time {
   color: var(--r-heading);
 }
 
-/* Section heading rules: pale above, gold below. */
 .hx-pg-home .apex-page .apex-main .hx-sc-prose-simple.hx-sc-prose-simple:not(:has(+ .hx-sc-band-three-d-flip-box-cube)) {
   border-block-start-color: var(--r-border);
 }
@@ -298,7 +271,7 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   border-block-end-color: var(--r-button-background);
 }
 
-/* Season: renewal panel, white words on the blue ground. */
+/* Season. */
 .hx-pg-landing-season .apex-page .apex-main .hx-sc-band-image-background-cta.hx-sc-band-image-background-cta > .pb-content__full {
   background-color: #1f456d;
 }
@@ -307,7 +280,6 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: #fff;
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -319,7 +291,6 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: #7d6121;
 }
 
-/* The ground is clear here, so a font icon (Material Symbols, colored by --r-button-text in the Paragraphs Bundles bridge) takes the gold of the drawn icons below. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
   --r-button-text: #7d6121;
@@ -332,7 +303,6 @@ body.hx-pg-home .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slidesho
   color: #7d6121;
 }
 
-/* Rooms, round 27: the tabs panel is red, the heading above it stands on the page ground. */
 body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-signal.hx-sc-tabs-signal.hx-sc-tabs-signal.hx-sc-tabs-signal {
   background-color: transparent;
 }
@@ -428,7 +398,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-learn [class*="intro-
   background-color: #c83c37;
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -465,9 +435,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
 body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   background: var(--r-heading);
 }
@@ -480,7 +447,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   background: #32669a;
 }
 
-/* Tables lie on the section's own ground. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles :is(th, tr, tr > td) {
   background: transparent;
 }
@@ -489,35 +455,27 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   background: color-mix(in sRGB, var(--r-text) 5%, transparent);
 }
 
-/* The open entry's mark on the line is filled, not the color of the page. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles .vvj-pattern.vvja.vvj-pattern--vvja-agenda .vvja-item.opened::after {
   border-color: var(--r-heading);
   background: var(--r-heading);
 }
 
-/* Round 38b, pages by their mockups */
-
-/* The notice's state mark is the heading color (oxblood), as in the mockup; the rule above it is a stronger literal, so repeat its selector. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-alert-docket.hx-sc-band-alert-docket.hx-sc-band-alert-docket .pb-alert--top > .pb-alert__state-icon.pb-alert__state-icon.pb-alert__state-icon {
   background: var(--r-heading);
 }
 
-/* Home date pills read in the heading color, as in the mockup (the link rule of the page region is stronger). */
 .apex-page .apex-main .hx-sc-links-link-quick-links.hx-sc-links-link-quick-links a {
   color: var(--r-heading);
 }
 
-/* Round 44, pages by their mockups: the support bars table has no row stripe. */
 body .apex-page .apex-main .hx-pg-landing-support .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars tbody tr:nth-child(even) > :is(th, td) {
   background: none;
 }
 
-/* Round 45, guide: the gold rule under the "Go further" heading. */
 .apex-page .apex-main :is(.hx-pg-guide, .hx-pg-page-the-cherry-orchard) .hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents .pb-content__full > .pb-content__title {
   border-block-end-color: #7d6121;
 }
 
-/* Round 46, guide rule: the gold rule under the tab section heading. */
 body .apex-page .apex-main :is(.hx-pg-guide, .hx-pg-page-the-cherry-orchard) .hx-sc-tabs-contents.hx-sc-tabs-contents.hx-sc-tabs-contents .pb-content__full > .pb-content__title {
   border-block-end-color: #7d6121;
 }

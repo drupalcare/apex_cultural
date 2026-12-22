@@ -1,17 +1,9 @@
 /**
  * @file
- * APEX Cultural: "Audio guide" controls (js/audio-guide.js), layout only.
- *
- * Colors are not here: the controls are plain <button> elements, so APEX
- * gives them its button shape, colors and focus ring (apex-base.css
- * "BUTTONS"). This file lines them up above the story, keeps each button at
- * least 44px, marks the chapter being read with a glyph as well as
- * aria-current (never color alone), hides the Stop button while nothing is
- * playing and leaves the guide out of print. No motion is added here.
+ * APEX Cultural: "Audio guide" controls, layout only.
  */
 
 @layer apex.subtheme {
-  /* The guide sits above the story as one framed panel (frame color in the scheme file). */
   .apex-cultural-audio-guide {
     display: flex;
     flex-direction: column;
@@ -23,21 +15,18 @@
     max-inline-size: 42rem;
   }
 
-  /* The "Audio guide" and "Chapters" labels: short, bold lines. */
   .apex-cultural-audio-guide__label,
   .apex-cultural-audio-guide__chapters-label {
     margin: 0;
     font-weight: var(--apex-font-bold);
   }
 
-  /* Listen/Pause and Stop side by side from the start edge. */
   .apex-cultural-audio-guide__controls {
     display: flex;
     flex-wrap: wrap;
     gap: var(--apex-space-2xs);
   }
 
-  /* The chapters as one numbered row that wraps; the numbers come from a counter. */
   .apex-cultural-audio-guide__chapters {
     display: flex;
     flex-wrap: wrap;
@@ -52,7 +41,6 @@
     counter-increment: apex-cultural-chapter;
   }
 
-  /* Chapter buttons read as quiet text links, not filled buttons (colors in the scheme file). */
   .apex-cultural-audio-guide__chapter {
     text-decoration: underline;
     border: 0;
@@ -65,25 +53,23 @@
     content: counter(apex-cultural-chapter) ".";
   }
 
-  /* Each button is a 44px target. */
+  /* Each button is a 44px touch target. */
   .apex-cultural-audio-guide button {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     min-inline-size: calc(var(--apex-px32) + var(--apex-px12));
   }
 
-  /* The chapter being read carries a play glyph before its name; the glyph
-     has empty alternative text, aria-current already says it. */
   .apex-cultural-audio-guide__chapter[aria-current]::before {
     content: "\25B6" / "";
   }
 
-  /* The status line stays in place when empty, so the page does not jump. */
+  /* The status line keeps its space when empty, so the page does not jump. */
   .apex-cultural-audio-guide__status {
     min-block-size: 1lh;
     margin: 0;
   }
 
-  /* APEX buttons are display: inline-flex, which would show a hidden one. */
+  /* APEX buttons are inline-flex, which would show a hidden one. */
   .apex-cultural-audio-guide [hidden] {
     display: none;
   }
@@ -95,7 +81,6 @@
   }
 }
 
-/* Round 68, pages by their mockups: the guide takes less room above the story. Wide screens set it as one row; phones scroll the chapters sideways in one line. */
 @layer apex.subtheme {
   @media (min-width: 62rem) {
     .apex-page .apex-main .apex-cultural-audio-guide {

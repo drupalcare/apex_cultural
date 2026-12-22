@@ -1,12 +1,6 @@
 /**
  * @file
- * APEX Cultural: region padding the approved mockup leaves out.
- *
- * Moved here from the package theme settings on 2026-12-13: Hatchout locks region padding settings to the theme's
- * defaults (hatchout library/layout-rules.yml locked_settings, owner rule 2026-11-18), so the package may not set them.
- * Same result as the settings it replaces: APEX adds .apex-padding-inline-off / .apex-padding-block-off for them
- * (apex_theme partials/_footer-container.html.twig, _nav-primary.html.twig, _top-container.html.twig), which skips
- * apex_theme/css/layout/apex-layout.css:173-181. Layer apex.subtheme comes after apex.layout, so these win.
+ * APEX Cultural: region padding APEX does not set.
  */
 
 @layer apex.subtheme {
@@ -26,11 +20,7 @@
     padding-block: 0;
   }
 
-  /* The main content column: none above, 20px at the sides and 48px below; from the rail width 40px at the start and
-     56px below, as in the mockup (.rooms padding, every page). APEX pads both the main container and the content slot
-     (24px and 20px each, apex.layout) on other pages, and Paragraphs Bundles empties them with !important on its own
-     (paragraph_bundle_content/css/paragraph-bundle-content-apex.css), so both are emptied here and the padding is set
-     once, on the content region. */
+  /* Paragraphs Bundles empties both with !important, so the padding is set once on the content region. */
   .apex-cultural-shell__page .apex-main > .apex-main__inner,
   .apex-cultural-shell__page .apex-main .apex-main__slot-inner--content {
     padding: 0;
