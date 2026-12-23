@@ -1,0 +1,238 @@
+/**
+ * @file
+ * APEX Cultural: Articles, news and insights.
+ */
+
+/* Scoped to the page class and repeated where a Paragraphs Bundles rule wins at higher specificity. */
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-band-alert-docket {
+  margin-block-start: var(--apex-px32);
+}
+
+.hx-pg-article-announcement article.node > .hx-sc-band-alert-docket .pb-content__title {
+  margin-block-end: var(--apex-px4);
+  line-height: 1.1;
+}
+
+.hx-pg-article-announcement article.node > .hx-sc-band-alert-docket .paragraph--type--simple-bundle,
+.hx-pg-article-announcement article.node > .hx-sc-band-alert-docket .paragraph--type--simple-bundle p {
+  margin-block: 0;
+}
+
+.hx-pg-article-announcement article.node > .hx-sc-band-alert-docket .pb-pattern--alert-docket .pb-ui-inner,
+.hx-pg-article-announcement article.node > .hx-sc-band-alert-docket > .pb-ui-inner {
+  row-gap: 0;
+}
+
+.hx-pg-article-announcement.hx-pg-article-announcement .paragraphs-bundles.pb-pattern--simple-lead {
+  margin-block: var(--apex-px32) 0;
+}
+
+.hx-pg-article-announcement.hx-pg-article-announcement .paragraphs-bundles.pb-pattern--simple-lead > .pb-ui-inner {
+  padding: 0;
+}
+
+.hx-pg-article-announcement.hx-pg-article-announcement .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-lead .pb-content__full > .field,
+.hx-pg-article-announcement.hx-pg-article-announcement .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-lead .pb-content__full > .pb-content__title {
+  max-inline-size: none;
+}
+
+.hx-pg-article-announcement.hx-pg-article-announcement .paragraphs-bundles.pb-pattern--simple-lead .pb-content__title .field {
+  max-inline-size: none;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple:has(h2) {
+  margin-block-start: var(--apex-px48);
+  padding-block-start: var(--apex-px32);
+  border-block-start: var(--apex-border-thin) solid var(--r-border);
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple:has(h2) .pb-content__full {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--apex-px8) var(--apex-px24);
+  margin-block-end: var(--apex-px20);
+  padding-block-end: 14px;
+  border-block-end: 2px solid var(--apex-scheme-accent);
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple:has(h2) h2 {
+  margin: 0;
+  font-size: clamp(28px, 22.4px + 1.4vw, 38px);
+  line-height: 1.1;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple:has(h2) .field--name-pb-content-link {
+  margin: 0;
+  font-weight: 700;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 19.5px 0;
+  margin: 0;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl > dt,
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl > dd {
+  margin: 0;
+  padding-inline: 0;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl > dt {
+  padding-block: 10px;
+  border-block-start: var(--apex-border-thin) solid var(--r-border);
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl > dd {
+  padding-block: 0 10px;
+}
+
+@media (min-width: 40rem) {
+  .hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl {
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .hx-pg-article-announcement article.node > .paragraphs-bundles.hx-sc-prose-simple dl > dd {
+    padding-block: 10px;
+    border-block-start: var(--apex-border-thin) solid var(--r-border);
+  }
+}
+
+/* Scoped to the page class and repeated where a Paragraphs Bundles rule wins at higher specificity. */
+.hx-pg-article-announcement article.node > .paragraphs-bundles.pb-sl.hx-sc-rows-views-latest {
+  padding-block: 0;
+}
+
+.hx-pg-article-announcement article.node > .paragraphs-bundles.pb-sl.hx-sc-rows-views-latest .views-row .views-field {
+  margin-block-start: var(--apex-px8);
+}
+/* Contact page. */
+@media (min-width: 62rem) {
+  :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night).apex-article-page :is(.apex-breadcrumb, .apex-title, .apex-ct-article) {
+    max-inline-size: none;
+    margin-inline: 0;
+  }
+}
+
+/* Contact page. */
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.pb-sl {
+  margin: 0;
+  padding-block-end: 20px;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.pb-sl:first-of-type,
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-prose-simple-lead + .paragraphs-bundles.hx-sc-features-two-columns-media-row.pb-sl {
+  padding-block-start: 20px;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-simple__inner .apex-field--text-formatted p {
+  margin-block: 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-simple__inner .apex-field--text-formatted p + p {
+  margin-block-start: 14px;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night):is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-simple__inner .pb-content__title {
+  margin-block-end: 12px;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-svg--art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+:is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-svg--art > svg {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  width: 100%;
+  height: auto;
+  transform: translateY(-50%);
+}
+
+@media (min-width: 62rem) {
+  :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-col-right {
+    padding-inline-start: 32px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row .pb-two-columns > :has(.pb-image) {
+    order: -1;
+  }
+}
+
+/* Page not found. */
+.apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+  padding-inline: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-intro-simple-quote.hx-sc-intro-simple-quote blockquote {
+  max-inline-size: none;
+}
+
+.apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+  display: block;
+}
+
+.apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-svg--art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 45 / 32;
+}
+
+.apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-svg--art > svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper {
+    min-block-size: 0;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-end: 20px;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+    padding-block: clamp(1.25rem, 4cqi, 3rem);
+  }
+
+  .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-lead .pb-content__full > .field {
+    max-inline-size: none;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main :is(.hx-pg-article, .hx-pg-article-the-question, .hx-pg-article-welding-at-night) .hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-ui-inner {
+    padding-block: 1.25rem;
+  }
+}

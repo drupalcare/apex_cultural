@@ -1,0 +1,9 @@
+/**
+ * @file
+ * APEX Cultural: About pages.
+ */
+
+/* An empty label field prints an empty pill, so it is hidden. */
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  padding-block-start: 10rem;
+}
