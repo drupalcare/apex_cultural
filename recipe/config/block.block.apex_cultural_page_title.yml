@@ -26,7 +26,6 @@ visibility:
     negate: true
     pages: |-
       <front>
-      /not-found
       /search
       /sitemap
       /user/login

@@ -5,14 +5,15 @@
  *
  * Holds the logo, the opening hours and the main menu. Not the APEX
  * off-canvas panel: no script, nothing hidden. The apex-offcanvas class gives
- * the rail the scheme's region colors.
+ * the rail the scheme's region colors. It is the page's banner landmark, as
+ * the header region is empty on this theme.
  *
  * Variables:
  * - page.nav_offcanvas: The region's blocks.
  */
 #}
-<div class="apex-container apex-region--single apex-offcanvas apex-cultural-rail">
+<header class="apex-container apex-region--single apex-offcanvas apex-cultural-rail" aria-label="{{ 'Site header'|t }}">
   <div class="apex-container__inner apex-cultural-rail__inner">
     {{ page.nav_offcanvas }}
   </div>
-</div>
+</header>

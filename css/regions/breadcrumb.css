@@ -14,13 +14,13 @@
   }
 
   .apex-breadcrumb > .apex-container__inner {
-    padding-block: var(--apex-px16) 0;
+    padding-block: var(--apex-px16);
     padding-inline: var(--apex-px20);
   }
 
   @media (min-width: 62rem) {
     .apex-breadcrumb > .apex-container__inner {
-      padding-block-start: var(--apex-px20);
+      padding-block: var(--apex-px20);
       padding-inline-start: calc(var(--apex-px32) + var(--apex-px8));
     }
   }
