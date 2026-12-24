@@ -65,9 +65,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -84,9 +81,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>Object</p><h2>The shape a ship was cut from</h2><p>Kiln Lane Iron Works, painted pine, c. 1908</p><p>A knee is the bent piece that joins a ship's beam to its frame. This is the pine pattern the iron works used to cut the real one, painted so the foundry could read it in poor light.</p><p>The Kiln Lane Iron Works cut patterns like this for ships built in Eastport. A pattern had to be right the first time, because the iron was poured from it.</p><p>Look at the bracket's inside curve. It is the only line on the pattern that has to be exact.</p>"
@@ -119,9 +113,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_cultural:cultural-ships-knee-31bd2d'
@@ -197,9 +188,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>About this object</h2><dl><dt>Maker</dt><dd>Kiln Lane Iron Works</dd><dt>Date</dt><dd>About 1908</dd><dt>Material</dt><dd>Painted pine</dd><dt>Credit</dt><dd>Museum collection</dd></dl>'
@@ -225,9 +213,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h3>Where it was made</h3>'
@@ -259,9 +244,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -278,9 +260,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The inside line that has to be exact.</p>'
@@ -318,9 +297,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Red for the part to be cast, black for the rest.</p>'
@@ -358,9 +334,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A foundry mark in white paint.</p>'
@@ -398,9 +371,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Pine, chosen because it does not warp.</p>'
@@ -438,9 +408,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Rounded by hand so the iron would pour clean.</p>'
@@ -478,9 +445,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Flat, so it lay on the sand.</p>'
@@ -560,9 +524,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More from the collection</h2>'
@@ -594,9 +555,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -613,9 +571,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -656,9 +611,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -700,4 +652,4 @@ default:
       value: 'Kiln Lane Iron Works, painted pine, c. 1908'
   field_meta_tags:
     -
-      value: '{"description":"A painted pine pattern for a ship\u0027s knee, about 1908, from the Kiln Lane Iron Works: the shape a ship\u0027s iron bracket was cast from. In the museum collection."}'
+      value: '{"description":"A painted pine pattern for a ship\u0027s knee, about 1908, from the Kiln Lane Iron Works: the shape a ship\u0027s iron bracket was cast from."}'

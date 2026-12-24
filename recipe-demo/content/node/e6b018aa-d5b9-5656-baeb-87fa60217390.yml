@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -85,9 +82,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>Drawing</p><h2>A storm, a leaf at a time</h2><p>Ellen Marsh Cutler, 41 leaves, 1928</p><p>Forty-one leaves of pencil, mostly of clouds, drawn from a boat on the lake in 1928. The pages wobble where her own boat moved.</p><p>A year later she painted Squall Line over Fairport. You can see the storm's edge in the sketchbook before it is anywhere else.</p><p>The book is kept in the vault and opens only for shows. Cutler: Sketchbooks showed it one leaf at a time, from September 2026 to January 2027.</p>"
@@ -120,9 +114,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_cultural:cultural-sketchbook-5267ec'
@@ -198,9 +189,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>About this object</h2><dl><dt>Maker</dt><dd>Ellen Marsh Cutler</dd><dt>Date</dt><dd>1928</dd><dt>Material</dt><dd>Pencil on paper, 41 leaves</dd><dt>Credit</dt><dd>Museum collection</dd></dl>'
@@ -226,9 +214,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h3>See the painting</h3>'
@@ -260,9 +245,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -279,9 +261,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Six small clouds, numbered.</p>'
@@ -319,9 +298,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A sailboat drawn from another boat.</p>'
@@ -359,9 +335,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Rain on one side of the page.</p>'
@@ -399,9 +372,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The edge of a cloud, traced once.</p>'
@@ -439,9 +409,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A harbor lamp, with the time in the margin.</p>'
@@ -479,9 +446,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A horizon line and a note about the weather.</p>'
@@ -561,9 +525,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More from the collection</h2>'
@@ -595,9 +556,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -614,9 +572,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -657,9 +612,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -701,4 +653,4 @@ default:
       value: 'Ellen Marsh Cutler, 41 leaves, 1928'
   field_meta_tags:
     -
-      value: '{"description":"Ellen Marsh Cutler\u0027s 1928 sketchbook, forty-one leaves of clouds drawn from a boat, in the museum collection. The storm in it became a painting a year later."}'
+      value: '{"description":"Ellen Marsh Cutler\u0027s 1928 sketchbook, 41 leaves of clouds drawn from a boat. The storm in it became a painting a year later."}'

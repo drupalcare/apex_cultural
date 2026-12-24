@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Cultural is a free Drupal theme, shown here as an invented museum and theater. See how it is made and how to make it yours.","robots":"index, follow"}'
+      value: '{"description":"APEX Cultural is a free Drupal theme, shown here as an invented museum and theater. See how it is made and how to make it yours."}'
   pb_content_type_body:
     -
       entity:

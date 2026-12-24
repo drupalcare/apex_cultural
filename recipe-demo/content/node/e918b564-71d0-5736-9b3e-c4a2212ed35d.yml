@@ -45,7 +45,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Cultural is a museum and theater on the Eastport harbor: exhibitions, plays, family workshops, opening hours and tickets.","robots":"index, follow"}'
+      value: '{"description":"APEX Cultural is a museum and theater on the Eastport harbor: exhibitions, plays, family workshops, opening hours and tickets."}'
   pb_content_type_body:
     -
       entity:
