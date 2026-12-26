@@ -1,15 +1,15 @@
 _meta:
   version: '1.0'
   entity_type: path_alias
-  uuid: ec2b40d2-27ab-405c-8afe-2d607bf343c4
+  uuid: 11145fcf-2179-495a-bf4d-1815f9ab2b1e
   default_langcode: en
 default:
   path:
     -
-      value: /webform/fw_monthly/drafts
+      value: /webform/fw_monthly/submissions
   alias:
     -
-      value: /form/fw-monthly/drafts
+      value: /form/fw-monthly/submissions
   status:
     -
       value: true

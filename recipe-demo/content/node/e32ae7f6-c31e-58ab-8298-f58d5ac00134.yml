@@ -19,7 +19,7 @@ default:
       value: 'Bridge Gallery access update'
   created:
     -
-      value: 1797224059
+      value: 1798174614
   promote:
     -
       value: false
@@ -72,6 +72,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_alert_body:
             -
               entity:
@@ -88,6 +91,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>You can reach the Bridge Gallery only by stairs. If that would stop you, call the access line on <a href="tel:+12165550168">216-555-0168</a> first.</p>'
@@ -186,6 +192,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>At a glance</h2>'
@@ -211,6 +220,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<dl><dt>Date</dt><dd>February 16, 2027</dd><dt>Affects</dt><dd>Bridge Gallery, <a href="/harbor-street-building">Harbor Street Building</a>, and <a href="/events/iron-season">Nnenna Achebe: Iron Season</a></dd><dt>What to do</dt><dd>Call the access line on <a href="tel:+12165550168">216-555-0168</a>, or read about <a href="/access-services">access services</a></dd></dl>'
@@ -236,6 +248,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>Other news</h2>'
@@ -267,6 +282,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_views:
             -
               target_id: fw_cards_news

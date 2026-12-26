@@ -21,7 +21,7 @@ default:
       value: 'Schools and educators'
   created:
     -
-      value: 1797224059
+      value: 1798174614
   promote:
     -
       value: false
@@ -61,6 +61,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Led visits last 90 minutes. A self-guided visit is free. If the cost of the bus is what is stopping you, we will pay for it.</p>'
@@ -112,6 +115,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Choose a guide, or lead the visit yourself.</p>'
@@ -143,6 +149,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -159,6 +168,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A guide takes the class through the galleries for 90 minutes. The cost is 90 dollars a class.</p>'
@@ -214,6 +226,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Come on your own with the class. It is free, and the Level 1 desk will give you a map.</p>'
@@ -269,6 +284,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>If the cost of the bus is what is stopping you, we will pay for it. Ask when you call.</p>'
@@ -324,6 +342,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>How a Cherry Orchard Gets Built is a two-minute story for reading aloud before a theater visit.</p>'
@@ -394,6 +415,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>How to book a class</h2>'
@@ -419,6 +443,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<ol><li>Call the switchboard<p>Call 216-555-0100 and say the age of the children and how many are coming.</p></li><li>Choose led or self-guided<p>We suggest a date from the weekday calendar and say what the class will see.</p></li><li>Tell us what helps<p>Mention any access need when you call, or ring the access line on 216-555-0168.</p></li><li>Arrive at the Level 1 desk<p>Coats and large bags go to the desk, and the guide meets you there.</p></li></ol>'
@@ -444,6 +471,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>Questions from teachers</h2>'
@@ -475,6 +505,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_accordion_section:
             -
               entity:
@@ -491,6 +524,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -507,6 +543,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>A led visit lasts 90 minutes.</p>'
@@ -535,6 +574,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -551,6 +593,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>90 dollars a class. A self-guided visit is free.</p>'
@@ -579,6 +624,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -595,6 +643,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Yes. If the cost of the bus is what is stopping you, we will pay for it. Ask when you call.</p>'
@@ -623,6 +674,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -639,6 +693,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>No. Anyone under 18 comes into the museum free.</p>'
@@ -667,6 +724,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -683,6 +743,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>No. APEX Cultural is a fictional museum and theater in a theme demo, so nothing is booked here.</p>'
@@ -729,6 +792,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Tell us the grade and the date you have in mind, and we will say what the class can see.</p>'

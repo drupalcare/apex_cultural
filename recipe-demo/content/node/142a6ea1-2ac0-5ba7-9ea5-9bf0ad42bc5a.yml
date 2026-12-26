@@ -19,7 +19,7 @@ default:
       value: 'About this design'
   created:
     -
-      value: 1797224059
+      value: 1798174614
   promote:
     -
       value: false
@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Cultural is a free Drupal theme, shown here as an invented museum and theater. See how it is made and how to make it yours."}'
+      value: '{"description":"APEX Cultural is a free Drupal theme, shown here as an invented museum and theater. See how it is made and how to make it yours.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -55,6 +55,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>This site shows APEX Cultural, a free Drupal theme for museums, theaters and arts groups. We made up a museum and a theater in Eastport, Ohio, so that you can judge the theme on real pages. The people, prices, dates and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
@@ -89,6 +92,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>Make it your own</h2>'
@@ -114,6 +120,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<ol><li>Get the theme<p>Download <a href="https://www.drupal.org/project/apex_cultural">APEX Cultural</a>, free, from Drupal.org.</p></li><li>Set your colors<p>Trade our oxblood, harbor blue and ochre for your own.</p></li><li>Choose your sections<p>Pick the tabs, slideshows, cards and timetables you need.</p></li><li>Add your program<p>Put in your exhibitions, plays, people and opening hours.</p></li></ol>'
@@ -139,6 +148,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>What this site is made of</h2>'
@@ -164,6 +176,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<dl><dt>Theme</dt><dd><a href="https://www.drupal.org/project/apex_cultural">APEX Cultural</a>, for museums, theaters and arts groups</dd><dt>Made by</dt><dd><a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this</dd><dt>Colors</dt><dd>Oxblood red, harbor blue and ochre, the three colors of the logo</dd><dt>Letters</dt><dd>DM Serif Display for headings, Source Sans 3 for everything else</dd><dt>Pictures</dt><dd>Drawn for this demo: the harbor, the stage and the storms over the lake</dd></dl>'
@@ -189,6 +204,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Pretend you have a free Friday evening in Eastport, and see what you would do with it.</p>'

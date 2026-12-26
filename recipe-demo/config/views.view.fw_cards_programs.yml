@@ -135,7 +135,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: '<p class="vvj-title">{{ title }}</p><div class="vvj-back-text"><p>{{ summary }}</p></div>'
+            text: '<p class="vvj-title">{{ title }}</p><div class="vvj-back-text">{{ summary }}</div>'
           element_class: ''
           element_default_classes: false
           hide_empty: false

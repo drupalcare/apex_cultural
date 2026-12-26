@@ -21,7 +21,7 @@ default:
       value: 'Ash splint basket'
   created:
     -
-      value: 1797224059
+      value: 1798174614
   promote:
     -
       value: false
@@ -64,6 +64,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -80,6 +83,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Object</p><h2>A basket that carried the harbor home</h2><p>Maker unrecorded, black ash, c. 1910</p><p>Thin strips of black ash, split with a knife and woven over and under until they held. The handle is a single bent strip, and it has been worn smooth by a hand.</p><p>Nobody wrote down who made it. The weave is tight and even, and the maker left no mark except the work.</p><p>Walk around it: the bottom is woven in a different pattern from the sides, to take the weight of whatever it carried.</p>'
@@ -112,6 +118,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_cultural:cultural-ash-basket-05993f'
@@ -187,6 +196,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>About this object</h2><dl><dt>Maker</dt><dd>Unrecorded</dd><dt>Date</dt><dd>About 1910</dd><dt>Material</dt><dd>Black ash</dd><dt>Credit</dt><dd>Museum collection</dd></dl>'
@@ -212,6 +224,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h3>Things that did a job first</h3>'
@@ -243,6 +258,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -259,6 +277,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A single bent strip, worn smooth.</p>'
@@ -296,6 +317,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Two strips lashed together to hold the shape.</p>'
@@ -333,6 +357,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Over, under, and tight.</p>'
@@ -370,6 +397,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A different pattern to take the weight.</p>'
@@ -407,6 +437,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>One strip replaced, in a slightly paler ash.</p>'
@@ -444,6 +477,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A darker band where it sat on a hip.</p>'
@@ -523,6 +559,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>More from the collection</h2>'
@@ -554,6 +593,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_card_left:
             -
               entity:
@@ -570,6 +612,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -610,6 +655,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
